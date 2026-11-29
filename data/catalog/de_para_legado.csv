@@ -316,100 +316,100 @@ UC_V5,UC-ADM-007,"Administração, logística e apoio institucional",Demanda ins
 UC_V5,UC-ADM-008,"Administração, logística e apoio institucional",Evento institucional organizado ou apoiado,ENT-TIC-012,Entrega
 UC_V5,UC-ADM-009,"Administração, logística e apoio institucional",Apoio técnico ou administrativo a outra unidade organizacional prestado,ENT-ADM-007,Entrega
 GR_V4,GR-COAGR-001,,Informações orçamentárias consolidadas e disponibilizadas,ENT-FIN-020,uorg=COAGR; cobertura=Gap; petrvs=0
-GR_V4,GR-COAGR-002,,Monitoramento da execução orçamentária realizado,ENT-FIN-022,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-003,,Demandas administrativas de gestão de pessoas atendidas,ENT-PES-024,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-002,,Monitoramento da execução orçamentária realizado,ENT-FIN-022,uorg=COAGR; cobertura=Alta; petrvs=34
+GR_V4,GR-COAGR-003,,Demandas administrativas de gestão de pessoas atendidas,ENT-PES-024,uorg=COAGR; cobertura=Alta; petrvs=12
 GR_V4,GR-COAGR-004,,Registros e informações funcionais consolidados e atualizados,ENT-PES-059,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-005,,Subsídios para gestão de pessoas elaborados,ENT-PES-065,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-006,,Demandas relacionadas a benefícios processadas,ENT-PES-025,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-007,,Monitoramento da concessão e manutenção de benefícios realizado,ENT-PES-037,uorg=COAGR; cobertura=Gap; petrvs=0
-GR_V4,GR-COAGR-008,,Ações de capacitação e desenvolvimento executadas,ENT-PES-011,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-009,,Monitoramento dos resultados das ações de desenvolvimento realizado,ENT-PES-044,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-010,,Planejamento das ações de desenvolvimento institucional realizado,ENT-PES-047,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-011,,Gestão de convênios realizada,ENT-ADM-032,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-012,,Aplicação de sanções administrativas realizada,ENT-ADM-003,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-013,,Execução logística regional coordenada,ENT-ADM-029,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-014,,Conformidade contratual monitorada,ENT-PCI-005,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-015,,Contratos administrativos executados,ENT-ADM-020,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-016,,Fiscalização contratual realizada,ENT-ADM-030,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-017,,Obras e serviços de infraestrutura acompanhados,ENT-ADM-045,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-008,,Ações de capacitação e desenvolvimento executadas,ENT-PES-011,uorg=COAGR; cobertura=Média; petrvs=2
+GR_V4,GR-COAGR-009,,Monitoramento dos resultados das ações de desenvolvimento realizado,ENT-PES-044,uorg=COAGR; cobertura=Média; petrvs=2
+GR_V4,GR-COAGR-010,,Planejamento das ações de desenvolvimento institucional realizado,ENT-PES-047,uorg=COAGR; cobertura=Média; petrvs=1
+GR_V4,GR-COAGR-011,,Gestão de convênios realizada,ENT-ADM-032,uorg=COAGR; cobertura=Média; petrvs=1
+GR_V4,GR-COAGR-012,,Aplicação de sanções administrativas realizada,ENT-ADM-003,uorg=COAGR; cobertura=Média; petrvs=8
+GR_V4,GR-COAGR-013,,Execução logística regional coordenada,ENT-ADM-029,uorg=COAGR; cobertura=Alta; petrvs=47
+GR_V4,GR-COAGR-014,,Conformidade contratual monitorada,ENT-PCI-005,uorg=COAGR; cobertura=Alta; petrvs=12
+GR_V4,GR-COAGR-015,,Contratos administrativos executados,ENT-ADM-020,uorg=COAGR; cobertura=Alta; petrvs=32
+GR_V4,GR-COAGR-016,,Fiscalização contratual realizada,ENT-ADM-030,uorg=COAGR; cobertura=Alta; petrvs=15
+GR_V4,GR-COAGR-017,,Obras e serviços de infraestrutura acompanhados,ENT-ADM-045,uorg=COAGR; cobertura=Média; petrvs=5
 GR_V4,GR-COAGR-018,,Planejamento da infraestrutura regional realizado,ENT-ADM-048,uorg=COAGR; cobertura=Gap; petrvs=0
-GR_V4,GR-COAGR-019,,Demandas de contratação direta instruídas,ENT-ADM-027,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-019,,Demandas de contratação direta instruídas,ENT-ADM-027,uorg=COAGR; cobertura=Alta; petrvs=16
 GR_V4,GR-COAGR-020,,Ciclos de acompanhamento funcional executados,ENT-PES-019,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-021,,Monitoramento do desempenho institucional realizado,ENT-PES-043,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-022,,Subsídios para gestão do desempenho consolidados,ENT-PES-066,uorg=COAGR; cobertura=Gap; petrvs=0
-GR_V4,GR-COAGR-023,,Concessão e acompanhamento de suprimento de fundos realizados,ENT-FIN-003,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-024,,Prestação de contas de suprimento de fundos analisada,ENT-FIN-027,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-025,,Implementação e acompanhamento do Programa de Gestão e Desempenho realizados,ENT-PES-032,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-026,,Monitoramento dos resultados do PGD realizado,ENT-PES-045,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-027,,Conformidade da execução financeira monitorada,ENT-FIN-005,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-028,,Execução financeira regional realizada,ENT-FIN-013,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-029,,Informações financeiras consolidadas para suporte à gestão,ENT-FIN-018,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-030,,Controle patrimonial executado,ENT-ADM-021,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-031,,Inventário patrimonial atualizado,ENT-ADM-040,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-032,,Execução dos recursos externos acompanhada,ENT-FIN-011,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-033,,Informações gerenciais sobre recursos externos consolidadas,ENT-FIN-019,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-034,,Planejamento da execução dos recursos externos realizado,ENT-FIN-023,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-023,,Concessão e acompanhamento de suprimento de fundos realizados,ENT-FIN-003,uorg=COAGR; cobertura=Alta; petrvs=11
+GR_V4,GR-COAGR-024,,Prestação de contas de suprimento de fundos analisada,ENT-FIN-027,uorg=COAGR; cobertura=Alta; petrvs=12
+GR_V4,GR-COAGR-025,,Implementação e acompanhamento do Programa de Gestão e Desempenho realizados,ENT-PES-032,uorg=COAGR; cobertura=Média; petrvs=4
+GR_V4,GR-COAGR-026,,Monitoramento dos resultados do PGD realizado,ENT-PES-045,uorg=COAGR; cobertura=Média; petrvs=3
+GR_V4,GR-COAGR-027,,Conformidade da execução financeira monitorada,ENT-FIN-005,uorg=COAGR; cobertura=Alta; petrvs=22
+GR_V4,GR-COAGR-028,,Execução financeira regional realizada,ENT-FIN-013,uorg=COAGR; cobertura=Alta; petrvs=65
+GR_V4,GR-COAGR-029,,Informações financeiras consolidadas para suporte à gestão,ENT-FIN-018,uorg=COAGR; cobertura=Média; petrvs=3
+GR_V4,GR-COAGR-030,,Controle patrimonial executado,ENT-ADM-021,uorg=COAGR; cobertura=Alta; petrvs=15
+GR_V4,GR-COAGR-031,,Inventário patrimonial atualizado,ENT-ADM-040,uorg=COAGR; cobertura=Alta; petrvs=11
+GR_V4,GR-COAGR-032,,Execução dos recursos externos acompanhada,ENT-FIN-011,uorg=COAGR; cobertura=Alta; petrvs=17
+GR_V4,GR-COAGR-033,,Informações gerenciais sobre recursos externos consolidadas,ENT-FIN-019,uorg=COAGR; cobertura=Média; petrvs=2
+GR_V4,GR-COAGR-034,,Planejamento da execução dos recursos externos realizado,ENT-FIN-023,uorg=COAGR; cobertura=Média; petrvs=7
 GR_V4,GR-COAGR-035,,Informações territoriais consolidadas e disponibilizadas,ENT-PLG-016,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-036,,Monitoramento de indicadores territoriais realizado,ENT-PCI-031,uorg=COAGR; cobertura=Gap; petrvs=0
-GR_V4,GR-COAGR-037,,Subsídios gerenciais para tomada de decisão elaborados,ENT-PLG-028,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-038,,Planejamento anual de contratações elaborado,ENT-ADM-047,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-039,,Processos de aquisição instruídos,ENT-ADM-053,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-040,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-041,,Planejamento integrado de recursos territoriais elaborado,ENT-ADM-050,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-037,,Subsídios gerenciais para tomada de decisão elaborados,ENT-PLG-028,uorg=COAGR; cobertura=Média; petrvs=1
+GR_V4,GR-COAGR-038,,Planejamento anual de contratações elaborado,ENT-ADM-047,uorg=COAGR; cobertura=Alta; petrvs=49
+GR_V4,GR-COAGR-039,,Processos de aquisição instruídos,ENT-ADM-053,uorg=COAGR; cobertura=Alta; petrvs=87
+GR_V4,GR-COAGR-040,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=COAGR; cobertura=Média; petrvs=2
+GR_V4,GR-COAGR-041,,Planejamento integrado de recursos territoriais elaborado,ENT-ADM-050,uorg=COAGR; cobertura=Média; petrvs=5
 GR_V4,GR-COAGR-042,,Priorização e coordenação da alocação de recursos realizadas,ENT-ADM-052,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-COAGR-043,,Conformidade administrativa e financeira monitorada,ENT-FIN-004,uorg=COAGR; cobertura=Gap; petrvs=0
-GR_V4,GR-COAGR-044,,Prestação de contas consolidada e analisada,ENT-FIN-026,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-045,,Relatórios gerenciais elaborados para suporte à tomada de decisão,ENT-FIN-035,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-046,,Acompanhamento da execução orçamentária e financeira realizado,ENT-FIN-001,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-047,,Programação financeira regional elaborada,ENT-FIN-028,uorg=COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-COAGR-048,,Ações de promoção da qualidade de vida implementadas,ENT-PES-012,uorg=COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-COAGR-049,,Iniciativas de melhoria do ambiente organizacional apoiadas,ENT-PES-033,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-044,,Prestação de contas consolidada e analisada,ENT-FIN-026,uorg=COAGR; cobertura=Média; petrvs=1
+GR_V4,GR-COAGR-045,,Relatórios gerenciais elaborados para suporte à tomada de decisão,ENT-FIN-035,uorg=COAGR; cobertura=Média; petrvs=2
+GR_V4,GR-COAGR-046,,Acompanhamento da execução orçamentária e financeira realizado,ENT-FIN-001,uorg=COAGR; cobertura=Média; petrvs=5
+GR_V4,GR-COAGR-047,,Programação financeira regional elaborada,ENT-FIN-028,uorg=COAGR; cobertura=Média; petrvs=2
+GR_V4,GR-COAGR-048,,Ações de promoção da qualidade de vida implementadas,ENT-PES-012,uorg=COAGR; cobertura=Alta; petrvs=13
+GR_V4,GR-COAGR-049,,Iniciativas de melhoria do ambiente organizacional apoiadas,ENT-PES-033,uorg=COAGR; cobertura=Média; petrvs=7
 GR_V4,GR-COAGR-050,,Monitoramento das ações de qualidade de vida realizado,ENT-PES-040,uorg=COAGR; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-051,,Implementação de iniciativas sustentáveis acompanhada,ENT-SOC-025,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-052,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-052,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-053,,Planejamento das ações de desenvolvimento sustentável apoiado,ENT-SOC-047,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-054,,Monitoramento das ações territoriais realizado,ENT-PES-041,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-055,,Processos de ordenamento acompanhados,ENT-PES-055,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-055,,Processos de ordenamento acompanhados,ENT-PES-055,uorg=CT; cobertura=Alta; petrvs=55
 GR_V4,GR-CT-056,,Subsídios para ordenamento territorial elaborados,ENT-PES-067,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-057,,Acompanhamento das ações de ordenamento territorial realizado,ENT-PLG-002,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-058,,Informações territoriais para apoio à gestão consolidadas,ENT-PLG-017,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-057,,Acompanhamento das ações de ordenamento territorial realizado,ENT-PLG-002,uorg=CT; cobertura=Média; petrvs=2
+GR_V4,GR-CT-058,,Informações territoriais para apoio à gestão consolidadas,ENT-PLG-017,uorg=CT; cobertura=Alta; petrvs=14
 GR_V4,GR-CT-059,,Subsídios técnicos para ordenamento do uso produzidos,ENT-PLG-032,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-060,,Acompanhamento territorial das demandas fundiárias realizado,ENT-PLG-004,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-060,,Acompanhamento territorial das demandas fundiárias realizado,ENT-PLG-004,uorg=CT; cobertura=Média; petrvs=4
 GR_V4,GR-CT-061,,Informações fundiárias consolidadas para apoio à gestão,ENT-PLG-014,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-062,,Subsídios técnicos para regularização fundiária elaborados,ENT-PLG-033,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-062,,Subsídios técnicos para regularização fundiária elaborados,ENT-PLG-033,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-063,,Implementação das ações de restauração acompanhada,ENT-CON-011,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-064,,Planejamento das ações de restauração e recuperação apoiado,ENT-CON-021,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-065,,Resultados das ações de recuperação ambiental monitorados,ENT-PCI-044,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-066,,Estudos e análises territoriais elaborados,ENT-PES-028,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-067,,Monitoramento das informações territoriais realizado,ENT-PES-042,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-066,,Estudos e análises territoriais elaborados,ENT-PES-028,uorg=CT; cobertura=Média; petrvs=3
+GR_V4,GR-CT-067,,Monitoramento das informações territoriais realizado,ENT-PES-042,uorg=CT; cobertura=Média; petrvs=5
 GR_V4,GR-CT-068,,Informações para apoio à tomada de decisão consolidadas,ENT-CON-013,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-069,,Monitoramento das ações para conservação realizado,ENT-PCI-027,uorg=CT; cobertura=Alta; petrvs=0
-GR_V4,GR-CT-070,,Subsídios técnicos para conservação da biodiversidade elaborados,ENT-CON-044,uorg=CT; cobertura=Alta; petrvs=0
-GR_V4,GR-CT-071,,Ações de educação ambiental apoiadas,ENT-ADM-002,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-069,,Monitoramento das ações para conservação realizado,ENT-PCI-027,uorg=CT; cobertura=Alta; petrvs=45
+GR_V4,GR-CT-070,,Subsídios técnicos para conservação da biodiversidade elaborados,ENT-CON-044,uorg=CT; cobertura=Alta; petrvs=13
+GR_V4,GR-CT-071,,Ações de educação ambiental apoiadas,ENT-ADM-002,uorg=CT; cobertura=Alta; petrvs=97
 GR_V4,GR-CT-072,,Estratégias de disseminação de conteúdo socioambiental implementadas,ENT-SOC-021,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-073,,Resultados das ações de educação ambiental monitorados,ENT-PCI-043,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-073,,Resultados das ações de educação ambiental monitorados,ENT-PCI-043,uorg=CT; cobertura=Média; petrvs=5
 GR_V4,GR-CT-074,,Implementação das ações de uso sustentável acompanhada,ENT-SOC-024,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-075,,Planejamento das ações de uso sustentável apoiado,ENT-SOC-048,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-076,,Resultados das ações de uso sustentável monitorados,ENT-SOC-056,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-077,,Articulação territorial para compatibilização de interesses realizada,ENT-PLG-007,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-078,,Monitoramento das ações de gestão territorial realizado,ENT-PCI-025,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-079,,Subsídios técnicos para apoio à gestão participativa elaborados,ENT-PLG-030,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-080,,Informações para apoio à responsabilização ambiental consolidadas,ENT-PRO-011,uorg=CT; cobertura=Alta; petrvs=0
-GR_V4,GR-CT-081,,Subsídios técnicos para instrução processual elaborados,ENT-PRO-032,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-082,,Apoio às ações de inclusão social executado,ENT-ADM-006,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-080,,Informações para apoio à responsabilização ambiental consolidadas,ENT-PRO-011,uorg=CT; cobertura=Alta; petrvs=19
+GR_V4,GR-CT-081,,Subsídios técnicos para instrução processual elaborados,ENT-PRO-032,uorg=CT; cobertura=Média; petrvs=10
+GR_V4,GR-CT-082,,Apoio às ações de inclusão social executado,ENT-ADM-006,uorg=CT; cobertura=Média; petrvs=8
 GR_V4,GR-CT-083,,Articulação territorial para implementação de políticas públicas realizada,ENT-PLG-008,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-084,,Monitoramento dos resultados das ações territoriais realizado,ENT-PCI-033,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-085,,Monitoramento das ações de proteção ambiental realizado,ENT-PRO-016,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-086,,Planejamento e coordenação das ações de proteção ambiental realizados,ENT-PRO-021,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-084,,Monitoramento dos resultados das ações territoriais realizado,ENT-PCI-033,uorg=CT; cobertura=Média; petrvs=2
+GR_V4,GR-CT-085,,Monitoramento das ações de proteção ambiental realizado,ENT-PRO-016,uorg=CT; cobertura=Média; petrvs=1
+GR_V4,GR-CT-086,,Planejamento e coordenação das ações de proteção ambiental realizados,ENT-PRO-021,uorg=CT; cobertura=Média; petrvs=10
 GR_V4,GR-CT-087,,Subsídios técnicos para proteção territorial elaborados,ENT-PRO-033,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-088,,Ações de voluntariado coordenadas e apoiadas,ENT-SOC-006,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-089,,Participação social por meio do voluntariado promovida,ENT-SOC-045,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-090,,Coordenação territorial das ações de manejo do fogo realizada,ENT-MIF-008,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-088,,Ações de voluntariado coordenadas e apoiadas,ENT-SOC-006,uorg=CT; cobertura=Média; petrvs=1
+GR_V4,GR-CT-089,,Participação social por meio do voluntariado promovida,ENT-SOC-045,uorg=CT; cobertura=Média; petrvs=1
+GR_V4,GR-CT-090,,Coordenação territorial das ações de manejo do fogo realizada,ENT-MIF-008,uorg=CT; cobertura=Média; petrvs=2
 GR_V4,GR-CT-091,,Monitoramento dos resultados das ações de manejo realizado,ENT-MIF-010,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-092,,Planejamento das ações de manejo integrado do fogo realizado,ENT-MIF-014,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-093,,Planejamento dos instrumentos de gestão apoiado,ENT-PES-048,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-093,,Planejamento dos instrumentos de gestão apoiado,ENT-PES-048,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-094,,Subsídios técnicos para gestão das UCs elaborados,ENT-PES-068,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-095,,Demandas relacionadas ao uso público atendidas,ENT-SOC-019,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-095,,Demandas relacionadas ao uso público atendidas,ENT-SOC-019,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-096,,Estruturação das ações de visitação apoiada,ENT-SOC-023,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-097,,Informações sobre visitação sistematizadas,ENT-TIC-019,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-098,,Informações sobre biodiversidade consolidadas e disponibilizadas,ENT-PCI-020,uorg=CT; cobertura=Gap; petrvs=0
@@ -417,87 +417,87 @@ GR_V4,GR-CT-099,,Monitoramento das informações territoriais para apoio à gest
 GR_V4,GR-CT-100,,Subsídios técnicos para tomada de decisão elaborados,ENT-PCI-048,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-101,,Informações estratégicas para tomada de decisão disponibilizadas,ENT-PRO-009,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-102,,Informações territoriais para apoio à proteção consolidadas,ENT-PRO-012,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-103,,Inteligência territorial aplicada à proteção produzida,ENT-PRO-014,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-103,,Inteligência territorial aplicada à proteção produzida,ENT-PRO-014,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-104,,Informações sociais territorializadas consolidadas,ENT-PLG-015,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-105,,Monitoramento das informações para apoio à gestão realizado,ENT-PCI-028,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-106,,Subsídios para tomada de decisão elaborados,ENT-PLG-029,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-105,,Monitoramento das informações para apoio à gestão realizado,ENT-PCI-028,uorg=CT; cobertura=Média; petrvs=1
+GR_V4,GR-CT-106,,Subsídios para tomada de decisão elaborados,ENT-PLG-029,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-107,,Informações territoriais sobre serviços ambientais consolidadas,ENT-PLG-018,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-108,,Planejamento das ações relacionadas aos serviços ambientais realizado,ENT-PLG-022,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-109,,Articulação e apoio às instâncias participativas realizados,ENT-SOC-010,uorg=CT; cobertura=Alta; petrvs=0
-GR_V4,GR-CT-110,,Processos de governança territorial acompanhados,ENT-SOC-050,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-109,,Articulação e apoio às instâncias participativas realizados,ENT-SOC-010,uorg=CT; cobertura=Alta; petrvs=11
+GR_V4,GR-CT-110,,Processos de governança territorial acompanhados,ENT-SOC-050,uorg=CT; cobertura=Alta; petrvs=18
 GR_V4,GR-CT-111,,Subsídios para tomada de decisão colegiada elaborados,ENT-SOC-060,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-112,,Articulação entre unidades descentralizadas realizada,ENT-PES-014,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-113,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-112,,Articulação entre unidades descentralizadas realizada,ENT-PES-014,uorg=CT; cobertura=Média; petrvs=5
+GR_V4,GR-CT-113,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-114,,Monitoramento da integração territorial realizado,ENT-PES-039,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-115,,Informações para apoio à gestão das unidades consolidadas,ENT-PCI-018,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-116,,Monitoramento da biodiversidade realizado,ENT-PCI-022,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-115,,Informações para apoio à gestão das unidades consolidadas,ENT-PCI-018,uorg=CT; cobertura=Média; petrvs=1
+GR_V4,GR-CT-116,,Monitoramento da biodiversidade realizado,ENT-PCI-022,uorg=CT; cobertura=Alta; petrvs=14
 GR_V4,GR-CT-117,,Resultados do monitoramento sistematizados e acompanhados,ENT-TIC-026,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-118,,Informações sobre visitação consolidadas,ENT-SOC-026,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-119,,Monitoramento das atividades de uso público realizado,ENT-SOC-041,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-118,,Informações sobre visitação consolidadas,ENT-SOC-026,uorg=CT; cobertura=Média; petrvs=1
+GR_V4,GR-CT-119,,Monitoramento das atividades de uso público realizado,ENT-SOC-041,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-120,,Relatórios de acompanhamento territorial elaborados,ENT-SOC-055,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-121,,Informações geoespaciais para apoio à fiscalização consolidadas,ENT-PRO-010,uorg=CT; cobertura=Média; petrvs=0
-GR_V4,GR-CT-122,,Monitoramento territorial realizado,ENT-PRO-017,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-121,,Informações geoespaciais para apoio à fiscalização consolidadas,ENT-PRO-010,uorg=CT; cobertura=Média; petrvs=2
+GR_V4,GR-CT-122,,Monitoramento territorial realizado,ENT-PRO-017,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-123,,Subsídios para direcionamento das ações de proteção elaborados,ENT-PRO-031,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-CT-124,,Monitoramento da implementação do planejamento realizado,ENT-SOC-040,uorg=CT; cobertura=Alta; petrvs=0
-GR_V4,GR-CT-125,,Planejamento da visitação elaborado,ENT-SOC-046,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-124,,Monitoramento da implementação do planejamento realizado,ENT-SOC-040,uorg=CT; cobertura=Alta; petrvs=16
+GR_V4,GR-CT-125,,Planejamento da visitação elaborado,ENT-SOC-046,uorg=CT; cobertura=Média; petrvs=1
 GR_V4,GR-CT-126,,Subsídios técnicos para ordenamento da visitação produzidos,ENT-SOC-061,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-127,,Implementação das ações de mitigação acompanhada,ENT-PLG-012,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-128,,Planejamento das ações para redução de impactos ambientais realizado,ENT-PLG-021,uorg=CT; cobertura=Gap; petrvs=0
 GR_V4,GR-CT-129,,Resultados das ações territoriais monitorados,ENT-PCI-045,uorg=CT; cobertura=Gap; petrvs=0
-GR_V4,GR-DAS-130,,Demandas institucionais de comunicação atendidas,ENT-TIC-011,uorg=DAS; cobertura=Média; petrvs=0
+GR_V4,GR-DAS-130,,Demandas institucionais de comunicação atendidas,ENT-TIC-011,uorg=DAS; cobertura=Média; petrvs=3
 GR_V4,GR-DAS-131,,Informações institucionais consolidadas e divulgadas,ENT-TIC-017,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-132,,Atendimento às demandas dos órgãos de controle realizado,ENT-ADM-011,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-133,,Monitoramento das recomendações e encaminhamentos realizado,ENT-PCI-030,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-134,,Subsídios técnicos para respostas institucionais elaborados,ENT-ADM-055,uorg=DAS; cobertura=Gap; petrvs=0
-GR_V4,GR-DAS-135,,Demandas institucionais e de controle social atendidas,ENT-GOV-012,uorg=DAS; cobertura=Média; petrvs=0
+GR_V4,GR-DAS-135,,Demandas institucionais e de controle social atendidas,ENT-GOV-012,uorg=DAS; cobertura=Média; petrvs=2
 GR_V4,GR-DAS-136,,Informações institucionais consolidadas e disponibilizadas,ENT-GOV-017,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-137,,Monitoramento do atendimento institucional realizado,ENT-PCI-032,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-138,,Atendimento às demandas administrativas institucionais realizado,ENT-ADM-010,uorg=DAS; cobertura=Gap; petrvs=0
-GR_V4,GR-DAS-139,,Gestão documental e administrativa regional realizada,ENT-ADM-034,uorg=DAS; cobertura=Média; petrvs=0
+GR_V4,GR-DAS-139,,Gestão documental e administrativa regional realizada,ENT-ADM-034,uorg=DAS; cobertura=Média; petrvs=1
 GR_V4,GR-DAS-140,,Informações gerenciais consolidadas para suporte à gestão,ENT-ADM-036,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-141,,Atualização dos instrumentos de transparência realizada,ENT-ADM-014,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-142,,Informações para transparência ativa disponibilizadas,ENT-ADM-038,uorg=DAS; cobertura=Gap; petrvs=0
 GR_V4,GR-DAS-143,,Monitoramento das ações de transparência realizado,ENT-PCI-026,uorg=DAS; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-144,,Implementação das diretrizes de governança de dados apoiada,ENT-GOV-014,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-145,,Informações institucionais consolidadas para suporte à governança,ENT-GOV-018,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-146,,Monitoramento da gestão de dados e informações realizado,ENT-PCI-024,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-147,,Apoio à cooperação institucional executado,ENT-ADM-005,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-148,,Articulação institucional para apoio às ações regionais realizada,ENT-ADM-009,uorg=GR; cobertura=Alta; petrvs=0
+GR_V4,GR-GR-144,,Implementação das diretrizes de governança de dados apoiada,ENT-GOV-014,uorg=GR; cobertura=Média; petrvs=3
+GR_V4,GR-GR-145,,Informações institucionais consolidadas para suporte à governança,ENT-GOV-018,uorg=GR; cobertura=Média; petrvs=5
+GR_V4,GR-GR-146,,Monitoramento da gestão de dados e informações realizado,ENT-PCI-024,uorg=GR; cobertura=Média; petrvs=7
+GR_V4,GR-GR-147,,Apoio à cooperação institucional executado,ENT-ADM-005,uorg=GR; cobertura=Média; petrvs=2
+GR_V4,GR-GR-148,,Articulação institucional para apoio às ações regionais realizada,ENT-ADM-009,uorg=GR; cobertura=Alta; petrvs=15
 GR_V4,GR-GR-149,,Implementação das diretrizes de proteção e governança de dados apoiada,ENT-PRO-008,uorg=GR; cobertura=Gap; petrvs=0
 GR_V4,GR-GR-150,,Monitoramento da conformidade no tratamento das informações realizado,ENT-PRO-015,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-151,,Acompanhamento da utilização dos serviços digitais realizado,ENT-TIC-002,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-152,,Implementação de soluções digitais apoiada,ENT-TIC-014,uorg=GR; cobertura=Alta; petrvs=0
-GR_V4,GR-GR-153,,Subsídios para aprimoramento dos processos digitais elaborados,ENT-TIC-029,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-151,,Acompanhamento da utilização dos serviços digitais realizado,ENT-TIC-002,uorg=GR; cobertura=Média; petrvs=2
+GR_V4,GR-GR-152,,Implementação de soluções digitais apoiada,ENT-TIC-014,uorg=GR; cobertura=Alta; petrvs=41
+GR_V4,GR-GR-153,,Subsídios para aprimoramento dos processos digitais elaborados,ENT-TIC-029,uorg=GR; cobertura=Média; petrvs=2
 GR_V4,GR-GR-154,,Aplicação de soluções inovadoras para apoio à gestão incentivada,ENT-ADM-004,uorg=GR; cobertura=Gap; petrvs=0
 GR_V4,GR-GR-155,,Ações de disseminação da inovação institucional apoiadas,ENT-ADM-001,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-156,,Identificação e monitoramento dos riscos institucionais realizados,ENT-PCI-016,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-157,,Implementação das ações de tratamento dos riscos acompanhada,ENT-PCI-017,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-158,,Informações para suporte à gestão de riscos consolidadas,ENT-PCI-019,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-156,,Identificação e monitoramento dos riscos institucionais realizados,ENT-PCI-016,uorg=GR; cobertura=Média; petrvs=1
+GR_V4,GR-GR-157,,Implementação das ações de tratamento dos riscos acompanhada,ENT-PCI-017,uorg=GR; cobertura=Média; petrvs=1
+GR_V4,GR-GR-158,,Informações para suporte à gestão de riscos consolidadas,ENT-PCI-019,uorg=GR; cobertura=Média; petrvs=1
 GR_V4,GR-GR-159,,Implementação das diretrizes de governança da informação apoiada,ENT-TIC-013,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-160,,Informações institucionais consolidadas para suporte à decisão,ENT-TIC-018,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-160,,Informações institucionais consolidadas para suporte à decisão,ENT-TIC-018,uorg=GR; cobertura=Média; petrvs=5
 GR_V4,GR-GR-161,,Monitoramento da gestão da informação realizado,ENT-TIC-024,uorg=GR; cobertura=Gap; petrvs=0
 GR_V4,GR-GR-162,,Ações de modernização institucional apoiadas,ENT-TIC-001,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-163,,Integração de soluções para suporte à gestão promovida,ENT-TIC-023,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-163,,Integração de soluções para suporte à gestão promovida,ENT-TIC-023,uorg=GR; cobertura=Média; petrvs=7
 GR_V4,GR-GR-164,,Monitoramento das iniciativas de transformação institucional realizado,ENT-TIC-025,uorg=GR; cobertura=Gap; petrvs=0
 GR_V4,GR-GR-165,,Avaliação de desempenho das ações territoriais realizada,ENT-PCI-002,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-166,,Informações de resultados sistematizadas para suporte à gestão,ENT-TIC-015,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-167,,Monitoramento dos resultados institucionais realizado,ENT-PCI-035,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-168,,Informações gerenciais para apoio à tomada de decisão consolidadas,ENT-ADM-037,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-169,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-170,,Planejamento institucional regional elaborado,ENT-ADM-049,uorg=GR; cobertura=Média; petrvs=0
-GR_V4,GR-GR-171,,Monitoramento da execução dos planejamentos realizado,ENT-PES-038,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-166,,Informações de resultados sistematizadas para suporte à gestão,ENT-TIC-015,uorg=GR; cobertura=Média; petrvs=5
+GR_V4,GR-GR-167,,Monitoramento dos resultados institucionais realizado,ENT-PCI-035,uorg=GR; cobertura=Média; petrvs=3
+GR_V4,GR-GR-168,,Informações gerenciais para apoio à tomada de decisão consolidadas,ENT-ADM-037,uorg=GR; cobertura=Média; petrvs=2
+GR_V4,GR-GR-169,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=GR; cobertura=Média; petrvs=4
+GR_V4,GR-GR-170,,Planejamento institucional regional elaborado,ENT-ADM-049,uorg=GR; cobertura=Média; petrvs=1
+GR_V4,GR-GR-171,,Monitoramento da execução dos planejamentos realizado,ENT-PES-038,uorg=GR; cobertura=Média; petrvs=3
 GR_V4,GR-GR-172,,Planejamentos temáticos coordenados,ENT-PES-049,uorg=GR; cobertura=Gap; petrvs=0
 GR_V4,GR-GR-173,,Informações gerenciais para prestação de contas sistematizadas,ENT-TIC-016,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-174,,Monitoramento dos resultados e encaminhamentos realizado,ENT-PCI-034,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-174,,Monitoramento dos resultados e encaminhamentos realizado,ENT-PCI-034,uorg=GR; cobertura=Média; petrvs=1
 GR_V4,GR-GR-175,,Prestação de contas gerencial consolidada,ENT-ADM-051,uorg=GR; cobertura=Gap; petrvs=0
-GR_V4,GR-GR-176,,Atendimento às demandas institucionais de apoio administrativo realizado,ENT-GOV-005,uorg=GR / DAS / COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-GR-177,,Informações administrativas consolidadas para suporte à tomada de decisão,ENT-GOV-016,uorg=GR / DAS / COAGR; cobertura=Alta; petrvs=0
-GR_V4,GR-GR-178,,Subsídios técnicos para instrução dos processos administrativos elaborados,ENT-GOV-046,uorg=GR / DAS / COAGR; cobertura=Média; petrvs=0
-GR_V4,GR-SAT-179,,Acompanhamento territorial das demandas ambientais realizado,ENT-PLG-003,uorg=SAT; cobertura=Média; petrvs=0
+GR_V4,GR-GR-176,,Atendimento às demandas institucionais de apoio administrativo realizado,ENT-GOV-005,uorg=GR / DAS / COAGR; cobertura=Alta; petrvs=27
+GR_V4,GR-GR-177,,Informações administrativas consolidadas para suporte à tomada de decisão,ENT-GOV-016,uorg=GR / DAS / COAGR; cobertura=Alta; petrvs=15
+GR_V4,GR-GR-178,,Subsídios técnicos para instrução dos processos administrativos elaborados,ENT-GOV-046,uorg=GR / DAS / COAGR; cobertura=Média; petrvs=6
+GR_V4,GR-SAT-179,,Acompanhamento territorial das demandas ambientais realizado,ENT-PLG-003,uorg=SAT; cobertura=Média; petrvs=1
 GR_V4,GR-SAT-180,,Apoio técnico aos processos ambientais realizado,ENT-PLG-006,uorg=SAT; cobertura=Gap; petrvs=0
 GR_V4,GR-SAT-181,,Subsídios técnicos para avaliação de impactos ambientais produzidos,ENT-PLG-031,uorg=SAT; cobertura=Gap; petrvs=0
 GR_V4,GR-SAT-182,,Informações territoriais para subsidiar processos de licenciamento consolidadas,ENT-IMP-006,uorg=SAT; cobertura=Gap; petrvs=0
-GR_V4,GR-SAT-183,,Monitoramento das demandas relacionadas ao licenciamento realizado,ENT-IMP-010,uorg=SAT; cobertura=Média; petrvs=0
+GR_V4,GR-SAT-183,,Monitoramento das demandas relacionadas ao licenciamento realizado,ENT-IMP-010,uorg=SAT; cobertura=Média; petrvs=1
 GR_V4,GR-SAT-184,,Subsídios técnicos para instrução dos processos de licenciamento elaborados,ENT-IMP-019,uorg=SAT; cobertura=Gap; petrvs=0
 EQUALIZADOR,EQ-COAGR-001,,Execução logística regional coordenada,ENT-ADM-029,uorg=COAGR; cg=CGADM
 EQUALIZADOR,EQ-COAGR-002,,Planejamento da infraestrutura regional realizado,ENT-ADM-048,uorg=COAGR; cg=CGADM

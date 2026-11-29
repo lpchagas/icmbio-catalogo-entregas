@@ -163,7 +163,7 @@ def ler_aba_xlsx(
         if rnum < header_row:
             continue
         if rnum == header_row:
-            cabecalho = [v.strip() for v in vals]
+            cabecalho = [re.sub(r"\s+", " ", v).strip() for v in vals]
             continue
         if cabecalho is None:
             continue
