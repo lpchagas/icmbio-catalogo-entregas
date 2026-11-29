@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import importlib.util
+import subprocess
 import sys
 from pathlib import Path
 
@@ -21,6 +23,12 @@ from catalogo_icmbio.ingest import (
     resolver_caminhos_fase1,
     verificar_arquivos_manifesto,
 )
+from catalogo_icmbio.overrides import (
+    aplicar_overrides,
+    carregar_overrides,
+    importar_diff_planilha_cgov,
+)
+from catalogo_icmbio.publish import executar_publicacao_sei, planejar_publicacao_sei
 from catalogo_icmbio.schemas import TipologiaUORG
 from catalogo_icmbio.semantic import (
     CacheSemantico,
@@ -291,6 +299,156 @@ def cmd_export_all() -> int:
     return rc
 
 
+def cmd_import_overrides(
+    arquivo: str,
+    bloco: str,
+    papel: str,
+    aba: str | None,
+    aplicar: bool,
+    paths: ProjectPaths | None = None,
+) -> int:
+    paths = paths or ProjectPaths.default()
+    caminho_xlsx = Path(arquivo)
+    if not caminho_xlsx.exists():
+        raise FileNotFoundError(f"Planilha revisada não encontrada: {caminho_xlsx}")
+
+    arq_jsonl = paths.data_out / "auditoria" / f"alocacoes_{bloco}.jsonl"
+    if not arq_jsonl.exists():
+        raise FileNotFoundError(
+            f"Alocações base não encontradas: {arq_jsonl}. Execute 'catalogo run-semantic --bloco {bloco}' primeiro."
+        )
+
+    caminho_overrides = paths.data_overrides / "revisoes_humanas.jsonl"
+    alocacoes_base = carregar_alocacoes_jsonl(arq_jsonl)
+    alocacoes_atuais, _ = aplicar_overrides(alocacoes_base, carregar_overrides(caminho_overrides))
+    catalogo = carregar_catalogo_ssot(paths.data_catalog)
+
+    res = importar_diff_planilha_cgov(
+        caminho_xlsx,
+        bloco=bloco,
+        alocacoes_base=alocacoes_atuais,
+        catalogo=catalogo,
+        caminho_overrides=caminho_overrides,
+        papel_revisor=papel,  # type: ignore[arg-type]
+        aba=aba,
+        aplicar=aplicar,
+    )
+
+    modo_txt = "APLICADO" if res.aplicado else "DRY-RUN (nenhum arquivo alterado)"
+    print(f"=== Importação de Diff Excel ({bloco.upper()}) — {modo_txt} ===")
+    print(f"  Arquivo / Aba             : {caminho_xlsx.name} / {res.aba_lida}")
+    print(f"  Linhas lidas              : {res.linhas_lidas}")
+    print(f"  Casos com diff válido     : {res.casos_revisados} ({len(res.revisoes_prontas)} campo(s))")
+    print(f"  Conflitos bloqueados      : {len(res.conflitos)}")
+    print(f"  Erros de validação        : {len(res.erros_validacao)}")
+    print(f"  Violações LGPD            : {len(res.erros_lgpd)}")
+    if res.aplicado:
+        print(f"  Inseridos / Duplicados    : {res.inseridos} / {res.ignorados_duplicados}")
+
+    for item in res.itens_diff[:30]:
+        print(
+            f"  [DIFF] {item.caso_id}.{item.campo}: {item.valor_anterior!r} -> {item.valor_novo!r} "
+            f"({item.origem_deteccao})"
+        )
+    if len(res.itens_diff) > 30:
+        print(f"  ... (+{len(res.itens_diff) - 30} alteração(ões) omitida(s) na prévia)")
+    for conf in res.conflitos:
+        print(
+            f"  [CONFLITO] {conf.caso_id} (linhas {list(conf.linhas_excel)}): "
+            f"{' vs '.join(conf.propostas_divergentes)}"
+        )
+    for err in res.erros_validacao:
+        print(f"  [VALIDAÇÃO] {err}")
+    for err in res.erros_lgpd:
+        print(f"  [LGPD] {err}")
+
+    if res.bloqueado_por_lgpd:
+        return 2
+    if res.conflitos or res.erros_validacao:
+        return 1
+    return 0
+
+
+def cmd_app(port: int) -> int:
+    if importlib.util.find_spec("streamlit") is None:
+        print(
+            "Erro: 'streamlit' não está instalado. Instale com: pip install -e \".[app]\"",
+            file=sys.stderr,
+        )
+        return 1
+    script_path = Path(__file__).resolve().parent / "app" / "streamlit_app.py"
+    cmd = [
+        sys.executable,
+        "-m",
+        "streamlit",
+        "run",
+        str(script_path),
+        "--server.port",
+        str(port),
+    ]
+    return subprocess.call(cmd)
+
+
+def cmd_publish_sei(
+    versao: str,
+    aplicar: bool,
+    sobrescrever: bool,
+    auto_yes: bool,
+    paths: ProjectPaths | None = None,
+) -> int:
+    paths = paths or ProjectPaths.default()
+    plano = planejar_publicacao_sei(paths, versao=versao, validar_conteudo=True)
+
+    modo = "APLICAR CÓPIA" if aplicar else "DRY-RUN (nenhum arquivo será copiado)"
+    print(f"=== Publicação Controlada SEI ({versao}) — {modo} ===")
+    print(f"  Total de artefatos        : {len(plano.itens)}")
+    print(f"  Ausentes em data/out/     : {len(plano.ausentes)}")
+    print(f"  Conflitos no destino      : {len(plano.conflitos)}")
+    print(f"  Violações LGPD / Erros    : {len(plano.violacoes_lgpd)} / {len(plano.erros_validacao)}")
+    print("")
+    for idx, it in enumerate(plano.itens, start=1):
+        sha_curto = (it.sha256_origem or "AUSENTE")[:12]
+        print(
+            f"  {idx:02d}. [{it.status}] ({it.processo_sei}) {it.origem.name} "
+            f"| SHA256={sha_curto} | {it.tamanho_bytes} B"
+        )
+        print(f"      origem : {it.origem}")
+        print(f"      destino: {it.destino}")
+
+    for v in plano.violacoes_lgpd:
+        print(f"  [LGPD] {v}")
+    for e in plano.erros_validacao:
+        print(f"  [VALIDAÇÃO] {e}")
+
+    if plano.bloqueado_por_lgpd:
+        return 2
+    if not plano.pronto_para_aplicar:
+        return 1
+    if not aplicar:
+        print("\nModo dry-run concluído. Reexecute com '--apply' após conferência da lista acima.")
+        return 0
+
+    if not auto_yes:
+        resp = input("\nConfirmar cópia dos artefatos acima para as pastas SEI? [s/N]: ").strip().lower()
+        if resp not in {"s", "sim", "y", "yes"}:
+            print("Publicação cancelada pelo usuário. Nenhum arquivo foi copiado.")
+            return 0
+
+    res = executar_publicacao_sei(
+        paths,
+        versao=versao,
+        aplicar=True,
+        sobrescrever=sobrescrever,
+        validar_conteudo=False,  # já validado acima no plano
+    )
+    print("\n=== Resultado da Publicação SEI ===")
+    print(f"  Copiados                  : {res.copiados}")
+    print(f"  Ignorados (idênticos)     : {res.ignorados_identicos}")
+    print(f"  Bloqueados (conflito)     : {res.bloqueados_conflito}")
+    print(f"  Manifesto de auditoria    : {res.caminho_manifesto}")
+    return 0 if res.bloqueados_conflito == 0 else 1
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="catalogo",
@@ -340,6 +498,57 @@ def main(argv: list[str] | None = None) -> int:
     exp_sub.add_parser("cv-dft", help="Pacote Cadeia de Valor / DFT (RF-12)")
     exp_sub.add_parser("all", help="Executa todos os exportadores institucionais da Fase 3")
 
+    p_imp = sub.add_parser(
+        "import-overrides",
+        help="Importa diff de planilha Excel revisada para revisoes_humanas.jsonl (ADR-005)",
+    )
+    p_imp.add_argument("--arquivo", required=True, help="Caminho da planilha .xlsx revisada")
+    p_imp.add_argument("--bloco", choices=["cnpc", "uc"], required=True)
+    p_imp.add_argument(
+        "--papel",
+        choices=["analista_cgov", "coordenador_cgov", "gestor_unidade"],
+        default="analista_cgov",
+    )
+    p_imp.add_argument("--aba", default=None, help="Nome da aba (padrão: Alocacao ou Casos_unicos)")
+    p_imp.add_argument(
+        "--apply",
+        action="store_true",
+        help="Persiste os overrides em data/overrides/revisoes_humanas.jsonl (sem esta flag, executa dry-run)",
+    )
+
+    p_app = sub.add_parser(
+        "app",
+        help="Inicia o aplicativo local Streamlit de consulta e curadoria (ADR-008 / RF-14)",
+    )
+    p_app.add_argument("--port", type=int, default=8501, help="Porta HTTP local (padrão: 8501)")
+
+    p_pub = sub.add_parser(
+        "publish",
+        help="Publica de forma controlada e auditada os produtos finais validados para as pastas SEI (ADR-001)",
+    )
+    p_pub.add_argument(
+        "--sei",
+        action="store_true",
+        required=True,
+        help="Alvo de publicação: pastas oficiais SEI (02070.012071/2026-02 e 02070.009248/2026-85)",
+    )
+    p_pub.add_argument("--versao", default="v1.0-rc1", help="Rótulo de versão (padrão: v1.0-rc1)")
+    p_pub.add_argument(
+        "--apply",
+        action="store_true",
+        help="Executa a cópia física após confirmação (sem esta flag, executa dry-run)",
+    )
+    p_pub.add_argument(
+        "--overwrite",
+        action="store_true",
+        help="Permite sobrescrever arquivos já existentes com SHA-256 diferente",
+    )
+    p_pub.add_argument(
+        "--yes",
+        action="store_true",
+        help="Confirma automaticamente a cópia em modo não-interativo (somente com --apply)",
+    )
+
     args = parser.parse_args(argv)
     if args.command == "info":
         return cmd_info()
@@ -364,6 +573,12 @@ def main(argv: list[str] | None = None) -> int:
             return cmd_export_cv_dft()
         if args.export_target == "all":
             return cmd_export_all()
+    if args.command == "import-overrides":
+        return cmd_import_overrides(args.arquivo, args.bloco, args.papel, args.aba, args.apply)
+    if args.command == "app":
+        return cmd_app(args.port)
+    if args.command == "publish" and args.sei:
+        return cmd_publish_sei(args.versao, args.apply, args.overwrite, args.yes)
     return 1
 
 
