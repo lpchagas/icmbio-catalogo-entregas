@@ -33,7 +33,11 @@ class ProjectPaths:
         legacy_root = Path(
             os.getenv(
                 "ICMBIO_LEGACY_ROOT",
-                r"C:\Users\leand\My Drive\_projetos\01_ativos\cgov-catalogo-entregas-icmbio",
+                str(
+                    cgov_root
+                    / "99_arquivo"
+                    / "2026-11-29_legado-cgov-catalogo-entregas-icmbio"
+                ),
             )
         )
         return cls(

@@ -1,0 +1,2372 @@
+﻿id_entrega,dispositivo_ri,artigos,tipologia_aplicavel,bloco_origem
+ENT-ADM-007,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-007,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-008,"Art. 110, Parágrafo único, item I",110,cnpc_bases,CNPC_V4
+ENT-ADM-008,"Art. 110, Parágrafo único, item I",110,sede_diretorias,CNPC_V4
+ENT-ADM-008,Art. 9º,9,cnpc_bases,CNPC_V4
+ENT-ADM-008,Art. 9º,9,sede_diretorias,CNPC_V4
+ENT-ADM-012,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-012,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-013,"Art. 6º, Parágrafo único, item I",6,acadebio,CNPC_V4
+ENT-ADM-013,"Art. 6º, Parágrafo único, item I",6,sede_diretorias,CNPC_V4
+ENT-ADM-015,"Art. 42, Parágrafo único, item II",42,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 42, Parágrafo único, item II",42,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-015,Art. 72,72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,"Art. 72, Parágrafo único, item VII",72,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 72, Parágrafo único, item VII",72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,Art. 73,73,sede_diretorias,SEDE_V4
+ENT-ADM-015,Art. 73,73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,"Art. 73, Parágrafo único, item II",73,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 73, Parágrafo único, item II",73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,Art. 74,74,sede_diretorias,SEDE_V4
+ENT-ADM-015,Art. 74,74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item I",74,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item I",74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item II",74,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item II",74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item III",74,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item III",74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item IV",74,sede_diretorias,SEDE_V4
+ENT-ADM-015,"Art. 74, Parágrafo único, item IV",74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-015,Art. 75,75,sede_diretorias,SEDE_V4
+ENT-ADM-015,Art. 75,75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-016,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-016,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-017,"Art. 42, Parágrafo único, item II",42,sede_diretorias,SEDE_V4
+ENT-ADM-017,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-017,"Art. 72, Parágrafo único, item VI",72,sede_diretorias,SEDE_V4
+ENT-ADM-017,Art. 78,78,sede_diretorias,SEDE_V4
+ENT-ADM-017,Art. 79,79,sede_diretorias,SEDE_V4
+ENT-ADM-017,"Art. 79, Parágrafo único, item I",79,sede_diretorias,SEDE_V4
+ENT-ADM-017,"Art. 79, Parágrafo único, item II",79,sede_diretorias,SEDE_V4
+ENT-ADM-017,Art. 80,80,sede_diretorias,SEDE_V4
+ENT-ADM-017,Art. 81,81,sede_diretorias,SEDE_V4
+ENT-ADM-017,Art. 82,82,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 42, Parágrafo único, item II",42,sede_diretorias,SEDE_V4
+ENT-ADM-018,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 72, Parágrafo único, item I",72,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 72, Parágrafo único, item IV",72,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 72, Parágrafo único, item VI",72,sede_diretorias,SEDE_V4
+ENT-ADM-018,Art. 78,78,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 78, Parágrafo único, item I",78,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 78, Parágrafo único, item II",78,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 78, Parágrafo único, item III",78,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 78, Parágrafo único, item IV",78,sede_diretorias,SEDE_V4
+ENT-ADM-018,Art. 79,79,sede_diretorias,SEDE_V4
+ENT-ADM-018,Art. 80,80,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 80, Parágrafo único, item I",80,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 80, Parágrafo único, item II",80,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 80, Parágrafo único, item III",80,sede_diretorias,SEDE_V4
+ENT-ADM-018,Art. 81,81,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 81, Parágrafo único, item I",81,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 81, Parágrafo único, item II",81,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 81, Parágrafo único, item IV",81,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 81, Parágrafo único, item V",81,sede_diretorias,SEDE_V4
+ENT-ADM-018,"Art. 81, Parágrafo único, item VI",81,sede_diretorias,SEDE_V4
+ENT-ADM-018,Art. 82,82,sede_diretorias,SEDE_V4
+ENT-ADM-019,"Art. 65, Parágrafo único, item I",65,acadebio,CNPC_V4
+ENT-ADM-022,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 72, Parágrafo único, item I",72,sede_diretorias,SEDE_V4
+ENT-ADM-022,Art. 78,78,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 78, Parágrafo único, item I",78,sede_diretorias,SEDE_V4
+ENT-ADM-022,Art. 79,79,sede_diretorias,SEDE_V4
+ENT-ADM-022,Art. 80,80,sede_diretorias,SEDE_V4
+ENT-ADM-022,Art. 81,81,sede_diretorias,SEDE_V4
+ENT-ADM-022,Art. 82,82,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 82, Parágrafo único, item I",82,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 82, Parágrafo único, item II",82,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 82, Parágrafo único, item III",82,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 82, Parágrafo único, item IV",82,sede_diretorias,SEDE_V4
+ENT-ADM-022,"Art. 82, Parágrafo único, item V",82,sede_diretorias,SEDE_V4
+ENT-ADM-023,"Art. 6º, Parágrafo único, item II",6,acadebio,CNPC_V4
+ENT-ADM-023,"Art. 6º, Parágrafo único, item II",6,sede_diretorias,CNPC_V4
+ENT-ADM-023,"Art. 6º, Parágrafo único, item III",6,acadebio,CNPC_V4
+ENT-ADM-023,"Art. 6º, Parágrafo único, item III",6,sede_diretorias,CNPC_V4
+ENT-ADM-024,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-024,Art. 72,72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,Art. 73,73,sede_diretorias,SEDE_V4
+ENT-ADM-024,Art. 73,73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,"Art. 73, Parágrafo único, item I",73,sede_diretorias,SEDE_V4
+ENT-ADM-024,"Art. 73, Parágrafo único, item I",73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,Art. 74,74,sede_diretorias,SEDE_V4
+ENT-ADM-024,Art. 74,74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,"Art. 74, Parágrafo único, item III",74,sede_diretorias,SEDE_V4
+ENT-ADM-024,"Art. 74, Parágrafo único, item III",74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,Art. 75,75,sede_diretorias,SEDE_V4
+ENT-ADM-024,Art. 75,75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item I",75,sede_diretorias,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item I",75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item II",75,sede_diretorias,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item II",75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item III",75,sede_diretorias,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item III",75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item IV",75,sede_diretorias,SEDE_V4
+ENT-ADM-024,"Art. 75, Parágrafo único, item IV",75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-025,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-025,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-026,Art. 42,42,sede_diretorias,SEDE_V4
+ENT-ADM-026,Art. 42,42,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 42, Parágrafo único, item I",42,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 42, Parágrafo único, item I",42,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 42, Parágrafo único, item III",42,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 42, Parágrafo único, item III",42,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 42, Parágrafo único, item VIII",42,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-026,Art. 72,72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 72, Parágrafo único, item I",72,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 72, Parágrafo único, item I",72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 72, Parágrafo único, item II",72,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 72, Parágrafo único, item II",72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 72, Parágrafo único, item V",72,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 72, Parágrafo único, item V",72,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,Art. 73,73,sede_diretorias,SEDE_V4
+ENT-ADM-026,Art. 73,73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 73, Parágrafo único, item I",73,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 73, Parágrafo único, item I",73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 73, Parágrafo único, item II",73,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 73, Parágrafo único, item II",73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 73, Parágrafo único, item III",73,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 73, Parágrafo único, item III",73,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,Art. 74,74,sede_diretorias,SEDE_V4
+ENT-ADM-026,Art. 74,74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,"Art. 74, Parágrafo único, item VII",74,sede_diretorias,SEDE_V4
+ENT-ADM-026,"Art. 74, Parágrafo único, item VII",74,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-026,Art. 75,75,sede_diretorias,SEDE_V4
+ENT-ADM-026,Art. 75,75,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-028,Art. 24,24,sede_diretorias,SEDE_V4
+ENT-ADM-028,Art. 24,24,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-031,"Art. 66, item II",66,acadebio,CNPC_V4
+ENT-ADM-031,"Art. 66, item III",66,acadebio,CNPC_V4
+ENT-ADM-031,"Art. 66, item IV",66,acadebio,CNPC_V4
+ENT-ADM-033,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-033,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-035,"Art. 65, Parágrafo único, item II",65,acadebio,CNPC_V4
+ENT-ADM-039,Art. 24,24,sede_presidencia_seccionais,SEDE_V4
+ENT-ADM-041,"Art. 66, item I",66,acadebio,CNPC_V4
+ENT-ADM-042,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-042,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-043,"Art. 42, Parágrafo único, item IV",42,sede_diretorias,SEDE_V4
+ENT-ADM-043,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-ADM-043,"Art. 44, item I",44,sede_diretorias,SEDE_V4
+ENT-ADM-043,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-043,Art. 76,76,sede_diretorias,SEDE_V4
+ENT-ADM-043,"Art. 76, Parágrafo único, item III",76,sede_diretorias,SEDE_V4
+ENT-ADM-043,Art. 77,77,sede_diretorias,SEDE_V4
+ENT-ADM-044,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-044,Art. 76,76,sede_diretorias,SEDE_V4
+ENT-ADM-044,"Art. 76, Parágrafo único, item III",76,sede_diretorias,SEDE_V4
+ENT-ADM-044,Art. 77,77,sede_diretorias,SEDE_V4
+ENT-ADM-046,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-ADM-046,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-ADM-054,Art. 72,72,sede_diretorias,SEDE_V4
+ENT-ADM-054,Art. 76,76,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 76, Parágrafo único, item I",76,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 76, Parágrafo único, item II",76,sede_diretorias,SEDE_V4
+ENT-ADM-054,Art. 77,77,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 77, Parágrafo único, item I",77,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 77, Parágrafo único, item III",77,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 77, Parágrafo único, item IV",77,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 77, Parágrafo único, item V",77,sede_diretorias,SEDE_V4
+ENT-ADM-054,"Art. 77, Parágrafo único, item VII",77,sede_diretorias,SEDE_V4
+ENT-CON-001,"Art. 171, item VIII",171,cnpc_bases,CNPC_V4
+ENT-CON-001,"Art. 171, item VIII",171,sede_diretorias,CNPC_V4
+ENT-CON-002,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-CON-002,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-CON-003,"Art. 143, Parágrafo único, item IV",143,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-CON-003,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 146, Parágrafo único, item III",146,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 146, Parágrafo único, item VII",146,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 146, Parágrafo único, item VIII",146,sede_diretorias,SEDE_V4
+ENT-CON-003,Art. 151,151,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 151, Parágrafo único, item I",151,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 151, Parágrafo único, item II",151,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 151, Parágrafo único, item III",151,sede_diretorias,SEDE_V4
+ENT-CON-003,"Art. 151, Parágrafo único, item V",151,sede_diretorias,SEDE_V4
+ENT-CON-004,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-CON-004,"Art. 143, Parágrafo único, item XII",143,sede_diretorias,SEDE_V4
+ENT-CON-004,"Art. 144, Parágrafo único, item VI",144,sede_diretorias,SEDE_V4
+ENT-CON-004,"Art. 144, Parágrafo único, item VIII",144,sede_diretorias,SEDE_V4
+ENT-CON-004,"Art. 145, item I",145,sede_diretorias,SEDE_V4
+ENT-CON-004,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-004,"Art. 146, Parágrafo único, item IV",146,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 143, Parágrafo único, item IV",143,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 143, Parágrafo único, item VI",143,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 143, Parágrafo único, item VII",143,sede_diretorias,SEDE_V4
+ENT-CON-005,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 146, Parágrafo único, item I",146,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 146, Parágrafo único, item VI",146,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 146, Parágrafo único, item VII",146,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 146, Parágrafo único, item VIII",146,sede_diretorias,SEDE_V4
+ENT-CON-005,Art. 150,150,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 150, Parágrafo único, item I",150,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 150, Parágrafo único, item II",150,sede_diretorias,SEDE_V4
+ENT-CON-005,"Art. 150, Parágrafo único, item III",150,sede_diretorias,SEDE_V4
+ENT-CON-006,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-CON-006,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-CON-006,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-CON-006,"Art. 143, Parágrafo único, item XII",143,sede_diretorias,SEDE_V4
+ENT-CON-006,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-006,"Art. 146, Parágrafo único, item II",146,sede_diretorias,SEDE_V4
+ENT-CON-007,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-CON-007,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-007,"Art. 146, Parágrafo único, item II",146,sede_diretorias,SEDE_V4
+ENT-CON-007,Art. 147,147,sede_diretorias,SEDE_V4
+ENT-CON-007,"Art. 147, Parágrafo único, item II",147,sede_diretorias,SEDE_V4
+ENT-CON-007,"Art. 147, Parágrafo único, item III",147,sede_diretorias,SEDE_V4
+ENT-CON-007,"Art. 147, Parágrafo único, item IV",147,sede_diretorias,SEDE_V4
+ENT-CON-008,"Art. 161, item III",161,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 161, item III",161,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 162, item III",162,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 162, item III",162,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 163, item III",163,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 163, item III",163,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 164, item III",164,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 164, item III",164,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 165, item III",165,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 165, item III",165,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 166, item III",166,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 166, item III",166,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 167, item III",167,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 167, item III",167,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 168, Parágrafo único, item III",168,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 168, Parágrafo único, item III",168,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 168, Parágrafo único, item V",168,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 168, Parágrafo único, item V",168,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 169, item III",169,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 169, item III",169,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 170, item III",170,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 170, item III",170,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 171, item III",171,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 171, item III",171,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 172, item III",172,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 172, item III",172,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 173, item III",173,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 173, item III",173,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 174, item III",174,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 174, item III",174,sede_diretorias,CNPC_V4
+ENT-CON-008,"Art. 8º, Parágrafo único, item VI",8,cnpc_bases,CNPC_V4
+ENT-CON-008,"Art. 8º, Parágrafo único, item VI",8,sede_diretorias,CNPC_V4
+ENT-CON-009,"Art. 18, § 1º, item I",18,uc_ngi_bases,UC_V5
+ENT-CON-009,"Art. 19, § 1º, item I",19,uc_ngi_bases,UC_V5
+ENT-CON-010,"Art. 18, § 1º, item I",18,uc_ngi_bases,UC_V5
+ENT-CON-010,"Art. 19, § 1º, item I",19,uc_ngi_bases,UC_V5
+ENT-CON-012,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 143, Parágrafo único, item II",143,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 143, Parágrafo único, item VII",143,sede_diretorias,SEDE_V4
+ENT-CON-012,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 146, Parágrafo único, item I",146,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 146, Parágrafo único, item V",146,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 146, Parágrafo único, item VI",146,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 146, Parágrafo único, item VII",146,sede_diretorias,SEDE_V4
+ENT-CON-012,Art. 148,148,sede_diretorias,SEDE_V4
+ENT-CON-012,Art. 149,149,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 149, Parágrafo único, item I",149,sede_diretorias,SEDE_V4
+ENT-CON-012,"Art. 149, Parágrafo único, item III",149,sede_diretorias,SEDE_V4
+ENT-CON-014,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-CON-014,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-CON-015,"Art. 110, Parágrafo único, item VI",110,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 110, Parágrafo único, item VI",110,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 161, item XV",161,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 161, item XV",161,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 162, item XI",162,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 162, item XI",162,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 163, item XIII",163,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 163, item XIII",163,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 164, item XIV",164,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 164, item XIV",164,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 165, item XIII",165,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 165, item XIII",165,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 166, item XIII",166,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 166, item XIII",166,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 167, item XII",167,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 167, item XII",167,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 168, Parágrafo único, item X",168,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 168, Parágrafo único, item X",168,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 169, item XIII",169,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 169, item XIII",169,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 170, item XIV",170,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 170, item XIV",170,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 171, item XIV",171,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 171, item XIV",171,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 172, item XII",172,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 172, item XII",172,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 173, item XII",173,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 173, item XII",173,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 174, item XV",174,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 174, item XV",174,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 8º, Parágrafo único, item IX",8,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 8º, Parágrafo único, item IX",8,sede_diretorias,CNPC_V4
+ENT-CON-015,"Art. 8º, Parágrafo único, item VIII",8,cnpc_bases,CNPC_V4
+ENT-CON-015,"Art. 8º, Parágrafo único, item VIII",8,sede_diretorias,CNPC_V4
+ENT-CON-016,"Art. 18, § 1º, item III",18,uc_ngi_bases,UC_V5
+ENT-CON-016,"Art. 19, § 1º, item III",19,uc_ngi_bases,UC_V5
+ENT-CON-017,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-CON-017,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-CON-018,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-CON-018,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-CON-019,"Art. 18, § 1º, item III",18,uc_ngi_bases,UC_V5
+ENT-CON-019,"Art. 19, § 1º, item III",19,uc_ngi_bases,UC_V5
+ENT-CON-020,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-CON-020,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-CON-020,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-020,"Art. 146, Parágrafo único, item II",146,sede_diretorias,SEDE_V4
+ENT-CON-020,Art. 151,151,sede_diretorias,SEDE_V4
+ENT-CON-020,"Art. 151, Parágrafo único, item I",151,sede_diretorias,SEDE_V4
+ENT-CON-020,"Art. 151, Parágrafo único, item III",151,sede_diretorias,SEDE_V4
+ENT-CON-020,"Art. 151, Parágrafo único, item V",151,sede_diretorias,SEDE_V4
+ENT-CON-022,"Art. 18, § 1º, item I",18,uc_ngi_bases,UC_V5
+ENT-CON-022,"Art. 19, § 1º, item I",19,uc_ngi_bases,UC_V5
+ENT-CON-023,"Art. 174, item IV",174,cnpc_bases,CNPC_V4
+ENT-CON-023,"Art. 174, item IV",174,sede_diretorias,CNPC_V4
+ENT-CON-023,"Art. 8º, Parágrafo único, item II",8,cnpc_bases,CNPC_V4
+ENT-CON-023,"Art. 8º, Parágrafo único, item II",8,sede_diretorias,CNPC_V4
+ENT-CON-024,"Art. 174, item IV",174,cnpc_bases,CNPC_V4
+ENT-CON-024,"Art. 174, item IV",174,sede_diretorias,CNPC_V4
+ENT-CON-024,"Art. 8º, Parágrafo único, item II",8,cnpc_bases,CNPC_V4
+ENT-CON-024,"Art. 8º, Parágrafo único, item II",8,sede_diretorias,CNPC_V4
+ENT-CON-025,"Art. 174, item IV",174,cnpc_bases,CNPC_V4
+ENT-CON-025,"Art. 174, item IV",174,sede_diretorias,CNPC_V4
+ENT-CON-025,"Art. 8º, Parágrafo único, item II",8,cnpc_bases,CNPC_V4
+ENT-CON-025,"Art. 8º, Parágrafo único, item II",8,sede_diretorias,CNPC_V4
+ENT-CON-026,"Art. 142, Parágrafo único, item IV",142,sede_diretorias,SEDE_V4
+ENT-CON-026,"Art. 143, Parágrafo único, item II",143,sede_diretorias,SEDE_V4
+ENT-CON-026,"Art. 143, Parágrafo único, item VI",143,sede_diretorias,SEDE_V4
+ENT-CON-026,"Art. 143, Parágrafo único, item VII",143,sede_diretorias,SEDE_V4
+ENT-CON-026,"Art. 144, Parágrafo único, item VIII",144,sede_diretorias,SEDE_V4
+ENT-CON-026,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-026,"Art. 146, Parágrafo único, item V",146,sede_diretorias,SEDE_V4
+ENT-CON-026,"Art. 146, Parágrafo único, item VI",146,sede_diretorias,SEDE_V4
+ENT-CON-026,Art. 148,148,sede_diretorias,SEDE_V4
+ENT-CON-026,Art. 149,149,sede_diretorias,SEDE_V4
+ENT-CON-027,"Art. 18, § 1º, item I",18,uc_ngi_bases,UC_V5
+ENT-CON-027,"Art. 19, § 1º, item I",19,uc_ngi_bases,UC_V5
+ENT-CON-028,"Art. 18, § 1º, item I",18,uc_ngi_bases,UC_V5
+ENT-CON-028,"Art. 19, § 1º, item I",19,uc_ngi_bases,UC_V5
+ENT-CON-029,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-CON-029,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 146, Parágrafo único, item III",146,sede_diretorias,SEDE_V4
+ENT-CON-029,Art. 151,151,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 151, Parágrafo único, item I",151,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 151, Parágrafo único, item II",151,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 151, Parágrafo único, item III",151,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 151, Parágrafo único, item IV",151,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 151, Parágrafo único, item V",151,sede_diretorias,SEDE_V4
+ENT-CON-029,"Art. 151, Parágrafo único, item VI",151,sede_diretorias,SEDE_V4
+ENT-CON-030,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-CON-030,"Art. 143, Parágrafo único, item XII",143,sede_diretorias,SEDE_V4
+ENT-CON-030,"Art. 144, Parágrafo único, item VI",144,sede_diretorias,SEDE_V4
+ENT-CON-030,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-030,"Art. 146, Parágrafo único, item IV",146,sede_diretorias,SEDE_V4
+ENT-CON-031,"Art. 168, Parágrafo único, item II",168,cnpc_bases,CNPC_V4
+ENT-CON-031,"Art. 168, Parágrafo único, item II",168,sede_diretorias,CNPC_V4
+ENT-CON-032,"Art. 143, Parágrafo único, item IV",143,sede_diretorias,SEDE_V4
+ENT-CON-032,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-CON-032,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-032,"Art. 146, Parágrafo único, item VII",146,sede_diretorias,SEDE_V4
+ENT-CON-032,"Art. 148, Parágrafo único, item VI",148,sede_diretorias,SEDE_V4
+ENT-CON-032,Art. 149,149,sede_diretorias,SEDE_V4
+ENT-CON-032,"Art. 149, Parágrafo único, item II",149,sede_diretorias,SEDE_V4
+ENT-CON-032,"Art. 149, Parágrafo único, item III",149,sede_diretorias,SEDE_V4
+ENT-CON-033,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 144, Parágrafo único, item VII",144,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 145, item II",145,sede_diretorias,SEDE_V4
+ENT-CON-033,Art. 146,146,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 146, Parágrafo único, item II",146,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 146, Parágrafo único, item VII",146,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 148, Parágrafo único, item VI",148,sede_diretorias,SEDE_V4
+ENT-CON-033,Art. 149,149,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 149, Parágrafo único, item II",149,sede_diretorias,SEDE_V4
+ENT-CON-033,"Art. 149, Parágrafo único, item III",149,sede_diretorias,SEDE_V4
+ENT-CON-034,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-CON-034,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-CON-035,"Art. 18, § 1º, item I",18,uc_ngi_bases,UC_V5
+ENT-CON-035,"Art. 19, § 1º, item I",19,uc_ngi_bases,UC_V5
+ENT-CON-036,"Art. 171, item VIII",171,cnpc_bases,CNPC_V4
+ENT-CON-036,"Art. 171, item VIII",171,sede_diretorias,CNPC_V4
+ENT-CON-037,"Art. 171, item XIII",171,cnpc_bases,CNPC_V4
+ENT-CON-037,"Art. 171, item XIII",171,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 161, item IX",161,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 161, item IX",161,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 162, item VII",162,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 162, item VII",162,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 163, item VIII",163,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 163, item VIII",163,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 164, item VIII",164,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 164, item VIII",164,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 166, item VIII",166,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 166, item VIII",166,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 167, item VII",167,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 167, item VII",167,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 168, Parágrafo único, item III",168,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 168, Parágrafo único, item III",168,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 169, item VII",169,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 169, item VII",169,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 170, item VII",170,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 170, item VII",170,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 171, item VII",171,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 171, item VII",171,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 172, item VII",172,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 172, item VII",172,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 173, item VII",173,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 173, item VII",173,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 174, item VIII",174,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 174, item VIII",174,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 8º, Parágrafo único, item III",8,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 8º, Parágrafo único, item III",8,sede_diretorias,CNPC_V4
+ENT-CON-038,"Art. 8º, Parágrafo único, item IX",8,cnpc_bases,CNPC_V4
+ENT-CON-038,"Art. 8º, Parágrafo único, item IX",8,sede_diretorias,CNPC_V4
+ENT-CON-039,"Art. 6º, Parágrafo único, item II",6,cnpc_bases,CNPC_V4
+ENT-CON-039,"Art. 6º, Parágrafo único, item II",6,sede_diretorias,CNPC_V4
+ENT-CON-039,"Art. 8º, Parágrafo único, item IV",8,cnpc_bases,CNPC_V4
+ENT-CON-039,"Art. 8º, Parágrafo único, item IV",8,sede_diretorias,CNPC_V4
+ENT-CON-040,"Art. 165, item VIII",165,cnpc_bases,CNPC_V4
+ENT-CON-040,"Art. 165, item VIII",165,sede_diretorias,CNPC_V4
+ENT-CON-040,"Art. 8º, Parágrafo único, item IV",8,cnpc_bases,CNPC_V4
+ENT-CON-040,"Art. 8º, Parágrafo único, item IV",8,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 161, item X",161,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 161, item X",161,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 162, item VIII",162,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 162, item VIII",162,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 163, item IX",163,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 163, item IX",163,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 164, item IX",164,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 164, item IX",164,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 165, item IX",165,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 165, item IX",165,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 166, item IX",166,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 166, item IX",166,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 167, item VIII",167,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 167, item VIII",167,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 168, Parágrafo único, item I",168,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 168, Parágrafo único, item I",168,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 168, Parágrafo único, item III",168,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 168, Parágrafo único, item III",168,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 169, item VIII",169,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 169, item VIII",169,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 170, item VIII",170,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 170, item VIII",170,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 171, item IX",171,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 171, item IX",171,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 172, item VIII",172,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 172, item VIII",172,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 173, item VIII",173,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 173, item VIII",173,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 174, item IX",174,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 174, item IX",174,sede_diretorias,CNPC_V4
+ENT-CON-041,"Art. 8º, Parágrafo único, item III",8,cnpc_bases,CNPC_V4
+ENT-CON-041,"Art. 8º, Parágrafo único, item III",8,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 162, item VI",162,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 162, item VI",162,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 163, item VII",163,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 163, item VII",163,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 164, item VII",164,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 164, item VII",164,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 165, item VI",165,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 165, item VI",165,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 166, item VII",166,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 166, item VII",166,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 167, item VI",167,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 167, item VI",167,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 169, item VI",169,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 169, item VI",169,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 171, item VI",171,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 171, item VI",171,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 172, item VI",172,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 172, item VI",172,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 173, item VI",173,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 173, item VI",173,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 174, item VII",174,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 174, item VII",174,sede_diretorias,CNPC_V4
+ENT-CON-042,"Art. 8º, Parágrafo único, item III",8,cnpc_bases,CNPC_V4
+ENT-CON-042,"Art. 8º, Parágrafo único, item III",8,sede_diretorias,CNPC_V4
+ENT-CON-043,"Art. 174, item II",174,cnpc_bases,CNPC_V4
+ENT-CON-043,"Art. 174, item II",174,sede_diretorias,CNPC_V4
+ENT-CON-043,"Art. 8º, Parágrafo único, item VII",8,cnpc_bases,CNPC_V4
+ENT-CON-043,"Art. 8º, Parágrafo único, item VII",8,sede_diretorias,CNPC_V4
+ENT-FIN-002,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-002,Art. 84,84,sede_diretorias,SEDE_V4
+ENT-FIN-002,Art. 85,85,sede_diretorias,SEDE_V4
+ENT-FIN-002,"Art. 85, Parágrafo único, item III",85,sede_diretorias,SEDE_V4
+ENT-FIN-006,Art. 42,42,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 42, Parágrafo único, item IV",42,sede_diretorias,SEDE_V4
+ENT-FIN-006,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 83, Parágrafo único, item I",83,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 83, Parágrafo único, item III",83,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 83, Parágrafo único, item IV",83,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 83, Parágrafo único, item V",83,sede_diretorias,SEDE_V4
+ENT-FIN-006,Art. 84,84,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 84, Parágrafo único, item I",84,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 84, Parágrafo único, item XI",84,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 84, Parágrafo único, item XIII",84,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 84, Parágrafo único, item XIV",84,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 84, Parágrafo único, item XV",84,sede_diretorias,SEDE_V4
+ENT-FIN-006,Art. 85,85,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 85, Parágrafo único, item I",85,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 85, Parágrafo único, item II",85,sede_diretorias,SEDE_V4
+ENT-FIN-006,"Art. 85, Parágrafo único, item IV",85,sede_diretorias,SEDE_V4
+ENT-FIN-007,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-007,Art. 88,88,sede_diretorias,SEDE_V4
+ENT-FIN-007,"Art. 88, Parágrafo único, item I",88,sede_diretorias,SEDE_V4
+ENT-FIN-007,"Art. 88, Parágrafo único, item VII",88,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 42, Parágrafo único, item V",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-008,Art. 45,45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 45, Parágrafo único, item II",45,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 45, Parágrafo único, item II",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,Art. 49,49,sede_diretorias,SEDE_V4
+ENT-FIN-008,Art. 49,49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item I",49,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item I",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item II",49,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item II",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item III",49,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item III",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item IV",49,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item IV",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item V",49,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 49, Parágrafo único, item V",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,Art. 50,50,sede_diretorias,SEDE_V4
+ENT-FIN-008,Art. 50,50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item I",50,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item I",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item II",50,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item II",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item III",50,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item III",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item IV",50,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item IV",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item V",50,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item V",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item VI",50,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 50, Parágrafo único, item VI",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,Art. 51,51,sede_diretorias,SEDE_V4
+ENT-FIN-008,Art. 51,51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item I",51,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item I",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item II",51,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item II",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item III",51,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item III",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item IV",51,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item IV",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item V",51,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item V",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item VI",51,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 51, Parágrafo único, item VI",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 53, item II",53,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 53, item II",53,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-008,"Art. 53, item III",53,sede_diretorias,SEDE_V4
+ENT-FIN-008,"Art. 53, item III",53,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-009,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-009,"Art. 45, Parágrafo único, item IV",45,sede_diretorias,SEDE_V4
+ENT-FIN-009,Art. 52,52,sede_diretorias,SEDE_V4
+ENT-FIN-009,"Art. 52, Parágrafo único, item II",52,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 42, Parágrafo único, item IV",42,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 44, item I",44,sede_diretorias,SEDE_V4
+ENT-FIN-010,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 45, Parágrafo único, item I",45,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 45, Parágrafo único, item II",45,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 45, Parágrafo único, item III",45,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 45, Parágrafo único, item IV",45,sede_diretorias,SEDE_V4
+ENT-FIN-010,Art. 52,52,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 52, Parágrafo único, item I",52,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 52, Parágrafo único, item IV",52,sede_diretorias,SEDE_V4
+ENT-FIN-010,"Art. 52, Parágrafo único, item V",52,sede_diretorias,SEDE_V4
+ENT-FIN-012,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-012,Art. 83,83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-012,"Art. 83, Parágrafo único, item V",83,sede_diretorias,SEDE_V4
+ENT-FIN-012,"Art. 83, Parágrafo único, item V",83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-012,Art. 84,84,sede_diretorias,SEDE_V4
+ENT-FIN-012,Art. 84,84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-012,Art. 86,86,sede_diretorias,SEDE_V4
+ENT-FIN-012,Art. 86,86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-012,"Art. 86, Parágrafo único, item IV",86,sede_diretorias,SEDE_V4
+ENT-FIN-012,"Art. 86, Parágrafo único, item IV",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-012,Art. 87,87,sede_diretorias,SEDE_V4
+ENT-FIN-012,Art. 87,87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-012,"Art. 87, Parágrafo único, item II",87,sede_diretorias,SEDE_V4
+ENT-FIN-012,"Art. 87, Parágrafo único, item II",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,Art. 42,42,sede_diretorias,SEDE_V4
+ENT-FIN-014,Art. 42,42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 42, Parágrafo único, item IV",42,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 42, Parágrafo único, item IV",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 42, Parágrafo único, item V",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 42, Parágrafo único, item VIII",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 44, item I",44,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 44, item I",44,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 44, item II",44,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 44, item II",44,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-014,Art. 45,45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item I",45,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item I",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item II",45,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item II",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item III",45,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item III",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item IV",45,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item IV",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item V",45,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 45, Parágrafo único, item V",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,Art. 49,49,sede_diretorias,SEDE_V4
+ENT-FIN-014,Art. 49,49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item I",49,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item I",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item II",49,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item II",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item IV",49,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item IV",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item V",49,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 49, Parágrafo único, item V",49,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,Art. 50,50,sede_diretorias,SEDE_V4
+ENT-FIN-014,Art. 50,50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item I",50,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item I",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item II",50,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item II",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item III",50,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item III",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item IV",50,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item IV",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item V",50,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item V",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item VI",50,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 50, Parágrafo único, item VI",50,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,Art. 51,51,sede_diretorias,SEDE_V4
+ENT-FIN-014,Art. 51,51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item I",51,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item I",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item II",51,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item II",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item III",51,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item III",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item IV",51,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item IV",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item V",51,sede_diretorias,SEDE_V4
+ENT-FIN-014,"Art. 51, Parágrafo único, item V",51,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 42, Parágrafo único, item VI",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-015,Art. 83,83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 83, Parágrafo único, item IV",83,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 83, Parágrafo único, item IV",83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,Art. 84,84,sede_diretorias,SEDE_V4
+ENT-FIN-015,Art. 84,84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item II",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item II",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item IV",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item IV",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item IX",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item IX",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item V",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item V",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item X",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item X",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item XI",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item XI",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item XV",84,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 84, Parágrafo único, item XV",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,Art. 86,86,sede_diretorias,SEDE_V4
+ENT-FIN-015,Art. 86,86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 86, Parágrafo único, item II",86,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 86, Parágrafo único, item II",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 86, Parágrafo único, item VI",86,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 86, Parágrafo único, item VI",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,Art. 87,87,sede_diretorias,SEDE_V4
+ENT-FIN-015,Art. 87,87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 87, Parágrafo único, item I",87,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 87, Parágrafo único, item I",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 87, Parágrafo único, item III",87,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 87, Parágrafo único, item III",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-015,"Art. 87, Parágrafo único, item VI",87,sede_diretorias,SEDE_V4
+ENT-FIN-015,"Art. 87, Parágrafo único, item VI",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-021,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-021,Art. 46,46,sede_diretorias,SEDE_V4
+ENT-FIN-021,"Art. 46, § 2º",46,sede_diretorias,SEDE_V4
+ENT-FIN-021,"Art. 46, § 2º, item I",46,sede_diretorias,SEDE_V4
+ENT-FIN-021,"Art. 46, § 2º, item II",46,sede_diretorias,SEDE_V4
+ENT-FIN-021,"Art. 46, § 2º, item III",46,sede_diretorias,SEDE_V4
+ENT-FIN-024,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-FIN-024,"Art. 45, Parágrafo único, item IV",45,sede_diretorias,SEDE_V4
+ENT-FIN-024,Art. 52,52,sede_diretorias,SEDE_V4
+ENT-FIN-024,"Art. 52, Parágrafo único, item V",52,sede_diretorias,SEDE_V4
+ENT-FIN-025,Art. 42,42,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-025,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 45, Parágrafo único, item I",45,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 45, Parágrafo único, item III",45,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 45, Parágrafo único, item V",45,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 46, § 1º",46,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 47, Parágrafo único, item IV",47,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 47, Parágrafo único, item VII",47,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 48, item I",48,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 52, Parágrafo único, item III",52,sede_diretorias,SEDE_V4
+ENT-FIN-025,"Art. 52, Parágrafo único, item V",52,sede_diretorias,SEDE_V4
+ENT-FIN-025,Art. 53,53,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 42, Parágrafo único, item IV",42,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 44, item I",44,sede_diretorias,SEDE_V4
+ENT-FIN-029,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 45, Parágrafo único, item I",45,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 45, Parágrafo único, item II",45,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 45, Parágrafo único, item III",45,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 45, Parágrafo único, item IV",45,sede_diretorias,SEDE_V4
+ENT-FIN-029,Art. 46,46,sede_diretorias,SEDE_V4
+ENT-FIN-029,"Art. 46, § 1º, item VIII",46,sede_diretorias,SEDE_V4
+ENT-FIN-030,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-030,Art. 46,46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 42, Parágrafo único, item V",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-031,Art. 45,45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 45, Parágrafo único, item II",45,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 45, Parágrafo único, item II",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,Art. 46,46,sede_diretorias,SEDE_V4
+ENT-FIN-031,Art. 46,46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item I",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item I",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item II",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item II",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item III",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item III",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item IV",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item IV",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item V",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item V",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item VI",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item VI",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item VII",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item VII",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item VIII",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 1º, item VIII",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 2º",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 2º",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 2º, item II",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 2º, item II",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 46, § 2º, item III",46,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 46, § 2º, item III",46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,Art. 47,47,sede_diretorias,SEDE_V4
+ENT-FIN-031,Art. 47,47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item I",47,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item I",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item II",47,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item II",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item III",47,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item III",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item IV",47,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item IV",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item V",47,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item V",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item VII",47,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 47, Parágrafo único, item VII",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 53, item II",53,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 53, item II",53,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-031,"Art. 53, item III",53,sede_diretorias,SEDE_V4
+ENT-FIN-031,"Art. 53, item III",53,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 36, Parágrafo único, item III",36,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 36, Parágrafo único, item III",36,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 36, Parágrafo único, item IX",36,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 36, Parágrafo único, item IX",36,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 36, Parágrafo único, item VIII",36,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 36, Parágrafo único, item VIII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 42, Parágrafo único, item V",42,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 42, Parágrafo único, item V",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,Art. 45,45,sede_diretorias,SEDE_V4
+ENT-FIN-032,Art. 45,45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 45, Parágrafo único, item I",45,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 45, Parágrafo único, item I",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 45, Parágrafo único, item II",45,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 45, Parágrafo único, item II",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 45, Parágrafo único, item IV",45,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 45, Parágrafo único, item IV",45,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,Art. 46,46,sede_diretorias,SEDE_V4
+ENT-FIN-032,Art. 46,46,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,Art. 47,47,sede_diretorias,SEDE_V4
+ENT-FIN-032,Art. 47,47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 47, Parágrafo único, item VII",47,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 47, Parágrafo único, item VII",47,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-032,"Art. 53, item III",53,sede_diretorias,SEDE_V4
+ENT-FIN-032,"Art. 53, item III",53,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 42, Parágrafo único, item I",42,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 42, Parágrafo único, item I",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 42, Parágrafo único, item VIII",42,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-033,Art. 83,83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 83, Parágrafo único, item II",83,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 83, Parágrafo único, item II",83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 83, Parágrafo único, item IV",83,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 83, Parágrafo único, item IV",83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 83, Parágrafo único, item V",83,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 83, Parágrafo único, item V",83,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,Art. 84,84,sede_diretorias,SEDE_V4
+ENT-FIN-033,Art. 84,84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 84, Parágrafo único, item II",84,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 84, Parágrafo único, item II",84,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,Art. 86,86,sede_diretorias,SEDE_V4
+ENT-FIN-033,Art. 86,86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item I",86,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item I",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item II",86,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item II",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item III",86,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item III",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item IV",86,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 86, Parágrafo único, item IV",86,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,Art. 87,87,sede_diretorias,SEDE_V4
+ENT-FIN-033,Art. 87,87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 87, Parágrafo único, item II",87,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 87, Parágrafo único, item II",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-033,"Art. 87, Parágrafo único, item IV",87,sede_diretorias,SEDE_V4
+ENT-FIN-033,"Art. 87, Parágrafo único, item IV",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-034,"Art. 42, Parágrafo único, item III",42,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 42, Parágrafo único, item IV",42,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-FIN-034,Art. 83,83,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 83, Parágrafo único, item I",83,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 83, Parágrafo único, item IV",83,sede_diretorias,SEDE_V4
+ENT-FIN-034,Art. 88,88,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 88, Parágrafo único, item I",88,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 88, Parágrafo único, item II",88,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 88, Parágrafo único, item III",88,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 88, Parágrafo único, item IV",88,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 88, Parágrafo único, item IX",88,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 88, Parágrafo único, item VI",88,sede_diretorias,SEDE_V4
+ENT-FIN-034,Art. 89,89,sede_diretorias,SEDE_V4
+ENT-FIN-034,"Art. 89, item III",89,sede_diretorias,SEDE_V4
+ENT-GOV-001,Art. 28,28,sede_diretorias,SEDE_V4
+ENT-GOV-001,Art. 28,28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,"Art. 28, § 1º, item XIV",28,sede_diretorias,SEDE_V4
+ENT-GOV-001,"Art. 28, § 1º, item XIV",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,Art. 29,29,sede_diretorias,SEDE_V4
+ENT-GOV-001,Art. 29,29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,"Art. 29, Parágrafo único, item I",29,sede_diretorias,SEDE_V4
+ENT-GOV-001,"Art. 29, Parágrafo único, item I",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,Art. 30,30,sede_diretorias,SEDE_V4
+ENT-GOV-001,Art. 30,30,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,"Art. 30, Parágrafo único, item V",30,sede_diretorias,SEDE_V4
+ENT-GOV-001,"Art. 30, Parágrafo único, item V",30,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,"Art. 30, Parágrafo único, item VII",30,sede_diretorias,SEDE_V4
+ENT-GOV-001,"Art. 30, Parágrafo único, item VII",30,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,"Art. 31, Parágrafo único, item IV",31,sede_diretorias,SEDE_V4
+ENT-GOV-001,"Art. 31, Parágrafo único, item IV",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-001,"Art. 72, Parágrafo único, item X",72,sede_diretorias,SEDE_V4
+ENT-GOV-001,"Art. 72, Parágrafo único, item X",72,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 29, Parágrafo único, item VII",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,Art. 36,36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 36, Parágrafo único, item III",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 36, Parágrafo único, item IX",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 36, Parágrafo único, item VIII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 37, Parágrafo único, item I",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 37, Parágrafo único, item II",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 37, Parágrafo único, item VI",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-002,"Art. 37, Parágrafo único, item VII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-003,Art. 25,25,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-003,"Art. 25, Parágrafo único, item V",25,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-003,"Art. 25, Parágrafo único, item VI",25,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-003,"Art. 25, Parágrafo único, item VII",25,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-004,Art. 22,22,sede_diretorias,SEDE_V4
+ENT-GOV-004,Art. 22,22,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,Art. 36,36,sede_diretorias,SEDE_V4
+ENT-GOV-006,Art. 36,36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item III",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item III",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item IV",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item IV",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item IX",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item IX",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item V",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item V",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item VII",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item VII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item VIII",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item VIII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item X",36,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 36, Parágrafo único, item X",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item II",37,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item II",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item IV",37,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item IV",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item VI",37,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item VI",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item VIII",37,sede_diretorias,SEDE_V4
+ENT-GOV-006,"Art. 37, Parágrafo único, item VIII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item III",5,acadebio,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item III",5,sede_diretorias,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item III",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item V",5,acadebio,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item V",5,sede_diretorias,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item V",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VI",5,acadebio,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VI",5,sede_diretorias,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VI",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VII",5,acadebio,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VII",5,sede_diretorias,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VIII",5,acadebio,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VIII",5,sede_diretorias,SEDE_V4
+ENT-GOV-007,"Art. 5º, Parágrafo único, item VIII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-007,"Art. 6º, Parágrafo único, item III",6,acadebio,SEDE_V4
+ENT-GOV-007,"Art. 6º, Parágrafo único, item III",6,sede_diretorias,SEDE_V4
+ENT-GOV-007,"Art. 6º, Parágrafo único, item III",6,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-008,Art. 35,35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-008,"Art. 35, § 1º, item I",35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-008,"Art. 35, § 2º",35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-009,Art. 35,35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-009,"Art. 35, § 1º, item I",35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-009,"Art. 35, § 2º",35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-011,Art. 26,26,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-011,"Art. 26, Parágrafo único, item II",26,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-011,"Art. 26, Parágrafo único, item III",26,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-011,"Art. 26, Parágrafo único, item IV",26,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-013,Art. 37,37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-013,"Art. 37, Parágrafo único, item II",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-013,"Art. 37, Parágrafo único, item VI",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-015,Art. 38,38,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-015,"Art. 38, Parágrafo único, item II",38,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-019,"Art. 39, Parágrafo único, item V",39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-020,Art. 25,25,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-020,"Art. 25, Parágrafo único, item III",25,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-021,Art. 37,37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-021,"Art. 37, Parágrafo único, item IX",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-022,Art. 39,39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-022,"Art. 39, Parágrafo único, item II",39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-022,"Art. 39, Parágrafo único, item VI",39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-023,"Art. 29, Parágrafo único, item VII",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-023,Art. 36,36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-023,"Art. 36, Parágrafo único, item XI",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-023,"Art. 36, Parágrafo único, item XII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-023,"Art. 37, Parágrafo único, item IX",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-024,"Art. 37, Parágrafo único, item X",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-025,Art. 38,38,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-025,"Art. 38, Parágrafo único, item II",38,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item III",5,acadebio,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item III",5,sede_diretorias,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item III",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item V",5,acadebio,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item V",5,sede_diretorias,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item V",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VI",5,acadebio,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VI",5,sede_diretorias,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VI",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VII",5,acadebio,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VII",5,sede_diretorias,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VIII",5,acadebio,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VIII",5,sede_diretorias,SEDE_V4
+ENT-GOV-026,"Art. 5º, Parágrafo único, item VIII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-026,"Art. 6º, Parágrafo único, item III",6,acadebio,SEDE_V4
+ENT-GOV-026,"Art. 6º, Parágrafo único, item III",6,sede_diretorias,SEDE_V4
+ENT-GOV-026,"Art. 6º, Parágrafo único, item III",6,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-027,"Art. 109, Parágrafo único, item II",109,cnpc_bases,CNPC_V4
+ENT-GOV-027,"Art. 109, Parágrafo único, item II",109,sede_diretorias,CNPC_V4
+ENT-GOV-027,"Art. 110, Parágrafo único, item III",110,cnpc_bases,CNPC_V4
+ENT-GOV-027,"Art. 110, Parágrafo único, item III",110,sede_diretorias,CNPC_V4
+ENT-GOV-027,"Art. 8º, Parágrafo único, item I",8,cnpc_bases,CNPC_V4
+ENT-GOV-027,"Art. 8º, Parágrafo único, item I",8,sede_diretorias,CNPC_V4
+ENT-GOV-028,"Art. 109, Parágrafo único, item II",109,cnpc_bases,CNPC_V4
+ENT-GOV-028,"Art. 109, Parágrafo único, item II",109,sede_diretorias,CNPC_V4
+ENT-GOV-028,"Art. 110, Parágrafo único, item III",110,cnpc_bases,CNPC_V4
+ENT-GOV-028,"Art. 110, Parágrafo único, item III",110,sede_diretorias,CNPC_V4
+ENT-GOV-028,"Art. 8º, Parágrafo único, item I",8,cnpc_bases,CNPC_V4
+ENT-GOV-028,"Art. 8º, Parágrafo único, item I",8,sede_diretorias,CNPC_V4
+ENT-GOV-029,Art. 35,35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-029,"Art. 35, § 1º, item I",35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-029,"Art. 35, § 2º",35,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 100, Parágrafo único, item VII",100,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 100, Parágrafo único, item VII",100,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 102, Parágrafo único, item III",102,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 102, Parágrafo único, item III",102,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,Art. 31,31,sede_diretorias,SEDE_V4
+ENT-GOV-030,Art. 31,31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 31, Parágrafo único, item IX",31,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 31, Parágrafo único, item IX",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 31, Parágrafo único, item V",31,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 31, Parágrafo único, item V",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 31, Parágrafo único, item VIII",31,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 31, Parágrafo único, item VIII",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,Art. 32,32,sede_diretorias,SEDE_V4
+ENT-GOV-030,Art. 32,32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item I",32,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item I",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item II",32,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item II",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item III",32,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item III",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item V",32,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item V",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item VI",32,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item VI",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item VII",32,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 32, Parágrafo único, item VII",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-030,"Art. 72, Parágrafo único, item X",72,sede_diretorias,SEDE_V4
+ENT-GOV-030,"Art. 72, Parágrafo único, item X",72,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-031,"Art. 161, item XIV",161,cnpc_bases,CNPC_V4
+ENT-GOV-031,"Art. 161, item XIV",161,sede_diretorias,CNPC_V4
+ENT-GOV-031,"Art. 169, item XI",169,cnpc_bases,CNPC_V4
+ENT-GOV-031,"Art. 169, item XI",169,sede_diretorias,CNPC_V4
+ENT-GOV-031,"Art. 170, item XI",170,cnpc_bases,CNPC_V4
+ENT-GOV-031,"Art. 170, item XI",170,sede_diretorias,CNPC_V4
+ENT-GOV-031,"Art. 171, item XII",171,cnpc_bases,CNPC_V4
+ENT-GOV-031,"Art. 171, item XII",171,sede_diretorias,CNPC_V4
+ENT-GOV-031,"Art. 174, item XIII",174,cnpc_bases,CNPC_V4
+ENT-GOV-031,"Art. 174, item XIII",174,sede_diretorias,CNPC_V4
+ENT-GOV-031,"Art. 8º, Parágrafo único, item XII",8,cnpc_bases,CNPC_V4
+ENT-GOV-031,"Art. 8º, Parágrafo único, item XII",8,sede_diretorias,CNPC_V4
+ENT-GOV-032,Art. 28,28,sede_diretorias,SEDE_V4
+ENT-GOV-032,Art. 28,28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item I",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item I",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item II",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item II",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item IV",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item IV",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item IX",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item IX",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item V",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item V",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item VII",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item VII",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item VIII",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item VIII",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item X",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item X",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item XIII",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item XIII",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item XIV",28,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 28, § 1º, item XIV",28,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,Art. 29,29,sede_diretorias,SEDE_V4
+ENT-GOV-032,Art. 29,29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item I",29,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item I",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item II",29,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item II",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item III",29,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item III",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item V",29,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item V",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item VI",29,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item VI",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item VII",29,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 29, Parágrafo único, item VII",29,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,Art. 30,30,sede_diretorias,SEDE_V4
+ENT-GOV-032,Art. 30,30,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 30, Parágrafo único, item V",30,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 30, Parágrafo único, item V",30,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 30, Parágrafo único, item VII",30,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 30, Parágrafo único, item VII",30,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 31, Parágrafo único, item IV",31,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 31, Parágrafo único, item IV",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-032,"Art. 72, Parágrafo único, item X",72,sede_diretorias,SEDE_V4
+ENT-GOV-032,"Art. 72, Parágrafo único, item X",72,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-033,Art. 37,37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-033,"Art. 37, Parágrafo único, item VI",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-033,"Art. 37, Parágrafo único, item VII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-034,Art. 39,39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 32, Parágrafo único, item VI",32,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 32, Parágrafo único, item VI",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 36, Parágrafo único, item IX",36,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 36, Parágrafo único, item IX",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 36, Parágrafo único, item X",36,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 36, Parágrafo único, item X",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 37, Parágrafo único, item VII",37,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 37, Parágrafo único, item VII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 37, Parágrafo único, item VIII",37,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 37, Parágrafo único, item VIII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 54, Parágrafo único, item IV",54,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 54, Parágrafo único, item IV",54,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-035,"Art. 57, Parágrafo único, item XI",57,sede_diretorias,SEDE_V4
+ENT-GOV-035,"Art. 57, Parágrafo único, item XI",57,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 32, Parágrafo único, item VI",32,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 32, Parágrafo único, item VI",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 36, Parágrafo único, item IX",36,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 36, Parágrafo único, item IX",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 36, Parágrafo único, item X",36,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 36, Parágrafo único, item X",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 37, Parágrafo único, item VII",37,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 37, Parágrafo único, item VII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 37, Parágrafo único, item VIII",37,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 37, Parágrafo único, item VIII",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 54, Parágrafo único, item IV",54,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 54, Parágrafo único, item IV",54,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-036,"Art. 57, Parágrafo único, item XI",57,sede_diretorias,SEDE_V4
+ENT-GOV-036,"Art. 57, Parágrafo único, item XI",57,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-037,"Art. 109, Parágrafo único, item II",109,cnpc_bases,CNPC_V4
+ENT-GOV-037,"Art. 109, Parágrafo único, item II",109,sede_diretorias,CNPC_V4
+ENT-GOV-037,"Art. 110, Parágrafo único, item III",110,cnpc_bases,CNPC_V4
+ENT-GOV-037,"Art. 110, Parágrafo único, item III",110,sede_diretorias,CNPC_V4
+ENT-GOV-037,"Art. 8º, Parágrafo único, item I",8,cnpc_bases,CNPC_V4
+ENT-GOV-037,"Art. 8º, Parágrafo único, item I",8,sede_diretorias,CNPC_V4
+ENT-GOV-038,"Art. 109, Parágrafo único, item II",109,cnpc_bases,CNPC_V4
+ENT-GOV-038,"Art. 109, Parágrafo único, item II",109,sede_diretorias,CNPC_V4
+ENT-GOV-038,"Art. 110, Parágrafo único, item III",110,cnpc_bases,CNPC_V4
+ENT-GOV-038,"Art. 110, Parágrafo único, item III",110,sede_diretorias,CNPC_V4
+ENT-GOV-038,"Art. 8º, Parágrafo único, item I",8,cnpc_bases,CNPC_V4
+ENT-GOV-038,"Art. 8º, Parágrafo único, item I",8,sede_diretorias,CNPC_V4
+ENT-GOV-039,Art. 36,36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 36, Parágrafo único, item III",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 36, Parágrafo único, item V",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 36, Parágrafo único, item VI",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 36, Parágrafo único, item VII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 36, Parágrafo único, item VIII",36,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 37, Parágrafo único, item II",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 37, Parágrafo único, item IV",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 37, Parágrafo único, item V",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-039,"Art. 37, Parágrafo único, item VI",37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 100, Parágrafo único, item VII",100,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 100, Parágrafo único, item VII",100,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 102, Parágrafo único, item III",102,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 102, Parágrafo único, item III",102,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,Art. 31,31,sede_diretorias,SEDE_V4
+ENT-GOV-040,Art. 31,31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 31, Parágrafo único, item IX",31,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 31, Parágrafo único, item IX",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 31, Parágrafo único, item V",31,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 31, Parágrafo único, item V",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 31, Parágrafo único, item VIII",31,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 31, Parágrafo único, item VIII",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,Art. 32,32,sede_diretorias,SEDE_V4
+ENT-GOV-040,Art. 32,32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item I",32,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item I",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item II",32,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item II",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item III",32,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item III",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item V",32,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item V",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item VI",32,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item VI",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item VII",32,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 32, Parágrafo único, item VII",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-040,"Art. 72, Parágrafo único, item X",72,sede_diretorias,SEDE_V4
+ENT-GOV-040,"Art. 72, Parágrafo único, item X",72,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-041,"Art. 171, item XIII",171,cnpc_bases,CNPC_V4
+ENT-GOV-041,"Art. 171, item XIII",171,sede_diretorias,CNPC_V4
+ENT-GOV-042,Art. 37,37,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 100, Parágrafo único, item VII",100,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 100, Parágrafo único, item VII",100,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 102, Parágrafo único, item III",102,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 102, Parágrafo único, item III",102,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,Art. 31,31,sede_diretorias,SEDE_V4
+ENT-GOV-043,Art. 31,31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 31, Parágrafo único, item IX",31,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 31, Parágrafo único, item IX",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 31, Parágrafo único, item V",31,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 31, Parágrafo único, item V",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 31, Parágrafo único, item VIII",31,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 31, Parágrafo único, item VIII",31,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,Art. 32,32,sede_diretorias,SEDE_V4
+ENT-GOV-043,Art. 32,32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item I",32,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item I",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item II",32,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item II",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item III",32,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item III",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item V",32,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item V",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item VI",32,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item VI",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item VII",32,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 32, Parágrafo único, item VII",32,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-043,"Art. 72, Parágrafo único, item X",72,sede_diretorias,SEDE_V4
+ENT-GOV-043,"Art. 72, Parágrafo único, item X",72,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-044,Art. 39,39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-044,"Art. 39, Parágrafo único, item V",39,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item III",5,acadebio,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item III",5,sede_diretorias,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item III",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item V",5,acadebio,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item V",5,sede_diretorias,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item V",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VI",5,acadebio,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VI",5,sede_diretorias,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VI",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VII",5,acadebio,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VII",5,sede_diretorias,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VIII",5,acadebio,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VIII",5,sede_diretorias,SEDE_V4
+ENT-GOV-045,"Art. 5º, Parágrafo único, item VIII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-GOV-045,"Art. 6º, Parágrafo único, item III",6,acadebio,SEDE_V4
+ENT-GOV-045,"Art. 6º, Parágrafo único, item III",6,sede_diretorias,SEDE_V4
+ENT-GOV-045,"Art. 6º, Parágrafo único, item III",6,sede_presidencia_seccionais,SEDE_V4
+ENT-IMP-001,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-IMP-001,Art. 152,152,sede_diretorias,SEDE_V4
+ENT-IMP-001,"Art. 152, Parágrafo único, item VI",152,sede_diretorias,SEDE_V4
+ENT-IMP-001,Art. 154,154,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-IMP-002,Art. 152,152,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 152, Parágrafo único, item I",152,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 152, Parágrafo único, item III",152,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 152, Parágrafo único, item IX",152,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 152, Parágrafo único, item VII",152,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 152, Parágrafo único, item VIII",152,sede_diretorias,SEDE_V4
+ENT-IMP-002,Art. 155,155,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 155, Parágrafo único, item I",155,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 155, Parágrafo único, item II",155,sede_diretorias,SEDE_V4
+ENT-IMP-002,"Art. 155, Parágrafo único, item III",155,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-IMP-003,Art. 152,152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item I",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item II",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item III",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item IX",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item V",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item VI",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 152, Parágrafo único, item VIII",152,sede_diretorias,SEDE_V4
+ENT-IMP-003,Art. 153,153,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 153, Parágrafo único, item I",153,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 153, Parágrafo único, item II",153,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 153, Parágrafo único, item III",153,sede_diretorias,SEDE_V4
+ENT-IMP-003,"Art. 153, Parágrafo único, item IV",153,sede_diretorias,SEDE_V4
+ENT-IMP-004,"Art. 170, item XV",170,cnpc_bases,CNPC_V4
+ENT-IMP-004,"Art. 170, item XV",170,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 161, item XI",161,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 161, item XI",161,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 162, item IX",162,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 162, item IX",162,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 163, item X",163,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 163, item X",163,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 164, item X",164,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 164, item X",164,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 165, item X",165,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 165, item X",165,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 166, item X",166,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 166, item X",166,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 167, item IX",167,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 167, item IX",167,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 168, Parágrafo único, item VIII",168,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 168, Parágrafo único, item VIII",168,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 169, item IX",169,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 169, item IX",169,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 170, item IX",170,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 170, item IX",170,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 171, item X",171,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 171, item X",171,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 172, item IX",172,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 172, item IX",172,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 173, item IX",173,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 173, item IX",173,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 174, item X",174,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 174, item X",174,sede_diretorias,CNPC_V4
+ENT-IMP-005,"Art. 8º, Parágrafo único, item IV",8,cnpc_bases,CNPC_V4
+ENT-IMP-005,"Art. 8º, Parágrafo único, item IV",8,sede_diretorias,CNPC_V4
+ENT-IMP-007,"Art. 18, § 1º, item IX",18,uc_ngi_bases,UC_V5
+ENT-IMP-007,"Art. 19, § 1º, item IX",19,uc_ngi_bases,UC_V5
+ENT-IMP-008,"Art. 143, Parágrafo único, item XI",143,sede_diretorias,SEDE_V4
+ENT-IMP-008,Art. 152,152,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 152, Parágrafo único, item I",152,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 152, Parágrafo único, item II",152,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 152, Parágrafo único, item III",152,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 152, Parágrafo único, item IX",152,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 152, Parágrafo único, item V",152,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 152, Parágrafo único, item VIII",152,sede_diretorias,SEDE_V4
+ENT-IMP-008,Art. 154,154,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 154, Parágrafo único, item I",154,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 154, Parágrafo único, item II",154,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 154, Parágrafo único, item III",154,sede_diretorias,SEDE_V4
+ENT-IMP-008,"Art. 154, Parágrafo único, item VI",154,sede_diretorias,SEDE_V4
+ENT-IMP-009,"Art. 18, § 1º, item IX",18,uc_ngi_bases,UC_V5
+ENT-IMP-009,"Art. 19, § 1º, item IX",19,uc_ngi_bases,UC_V5
+ENT-IMP-011,"Art. 109, Parágrafo único, item III",109,cnpc_bases,CNPC_V4
+ENT-IMP-011,"Art. 109, Parágrafo único, item III",109,sede_diretorias,CNPC_V4
+ENT-IMP-011,"Art. 109, Parágrafo único, item VIII",109,cnpc_bases,CNPC_V4
+ENT-IMP-011,"Art. 109, Parágrafo único, item VIII",109,sede_diretorias,CNPC_V4
+ENT-IMP-011,"Art. 8º, Parágrafo único, item I",8,cnpc_bases,CNPC_V4
+ENT-IMP-011,"Art. 8º, Parágrafo único, item I",8,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 110, Parágrafo único, item V",110,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 110, Parágrafo único, item V",110,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 161, item XII",161,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 161, item XII",161,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 162, item X",162,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 162, item X",162,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 163, item XI",163,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 163, item XI",163,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 164, item XI",164,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 164, item XI",164,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 165, item XI",165,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 165, item XI",165,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 166, item XI",166,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 166, item XI",166,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 167, item X",167,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 167, item X",167,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 168, Parágrafo único, item IX",168,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 168, Parágrafo único, item IX",168,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 169, item X",169,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 169, item X",169,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 170, item X",170,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 170, item X",170,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 171, item XI",171,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 171, item XI",171,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 172, item X",172,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 172, item X",172,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 173, item X",173,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 173, item X",173,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 174, item XI",174,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 174, item XI",174,sede_diretorias,CNPC_V4
+ENT-IMP-012,"Art. 8º, Parágrafo único, item XI",8,cnpc_bases,CNPC_V4
+ENT-IMP-012,"Art. 8º, Parágrafo único, item XI",8,sede_diretorias,CNPC_V4
+ENT-IMP-013,"Art. 8º, Parágrafo único, item IV",8,cnpc_bases,CNPC_V4
+ENT-IMP-013,"Art. 8º, Parágrafo único, item IV",8,sede_diretorias,CNPC_V4
+ENT-IMP-014,"Art. 174, item XVI",174,cnpc_bases,CNPC_V4
+ENT-IMP-014,"Art. 174, item XVI",174,sede_diretorias,CNPC_V4
+ENT-IMP-014,"Art. 174, item XVII",174,cnpc_bases,CNPC_V4
+ENT-IMP-014,"Art. 174, item XVII",174,sede_diretorias,CNPC_V4
+ENT-IMP-015,"Art. 170, item XIII",170,cnpc_bases,CNPC_V4
+ENT-IMP-015,"Art. 170, item XIII",170,sede_diretorias,CNPC_V4
+ENT-IMP-015,"Art. 8º, Parágrafo único, item IV",8,cnpc_bases,CNPC_V4
+ENT-IMP-015,"Art. 8º, Parágrafo único, item IV",8,sede_diretorias,CNPC_V4
+ENT-IMP-016,"Art. 165, item XII",165,cnpc_bases,CNPC_V4
+ENT-IMP-016,"Art. 165, item XII",165,sede_diretorias,CNPC_V4
+ENT-IMP-017,"Art. 165, item VII",165,cnpc_bases,CNPC_V4
+ENT-IMP-017,"Art. 165, item VII",165,sede_diretorias,CNPC_V4
+ENT-IMP-018,"Art. 173, item XI",173,cnpc_bases,CNPC_V4
+ENT-IMP-018,"Art. 173, item XI",173,sede_diretorias,CNPC_V4
+ENT-IMP-018,"Art. 174, item XIV",174,cnpc_bases,CNPC_V4
+ENT-IMP-018,"Art. 174, item XIV",174,sede_diretorias,CNPC_V4
+ENT-MIF-001,"Art. 109, Parágrafo único, item X",109,sede_diretorias,CNPC_V4
+ENT-MIF-001,"Art. 109, Parágrafo único, item XI",109,sede_diretorias,CNPC_V4
+ENT-MIF-002,"Art. 109, Parágrafo único, item I",109,sede_diretorias,CNPC_V4
+ENT-MIF-003,"Art. 109, Parágrafo único, item I",109,sede_diretorias,CNPC_V4
+ENT-MIF-004,"Art. 109, Parágrafo único, item I",109,sede_diretorias,CNPC_V4
+ENT-MIF-004,"Art. 109, Parágrafo único, item V",109,sede_diretorias,CNPC_V4
+ENT-MIF-005,"Art. 109, Parágrafo único, item XVI",109,sede_diretorias,CNPC_V4
+ENT-MIF-006,"Art. 109, Parágrafo único, item XIV",109,sede_diretorias,CNPC_V4
+ENT-MIF-006,"Art. 110, Parágrafo único, item II",110,sede_diretorias,CNPC_V4
+ENT-MIF-007,"Art. 109, Parágrafo único, item XIII",109,sede_diretorias,CNPC_V4
+ENT-MIF-009,"Art. 109, Parágrafo único, item IV",109,sede_diretorias,CNPC_V4
+ENT-MIF-011,"Art. 109, Parágrafo único, item XVIII",109,sede_diretorias,CNPC_V4
+ENT-MIF-012,"Art. 18, § 1º, item III",18,uc_ngi_bases,UC_V5
+ENT-MIF-012,"Art. 19, § 1º, item III",19,uc_ngi_bases,UC_V5
+ENT-MIF-013,"Art. 109, Parágrafo único, item IX",109,sede_diretorias,CNPC_V4
+ENT-MIF-015,"Art. 110, Parágrafo único, item IV",110,sede_diretorias,CNPC_V4
+ENT-MIF-016,"Art. 110, Parágrafo único, item IV",110,sede_diretorias,CNPC_V4
+ENT-MIF-017,"Art. 109, Parágrafo único, item VII",109,sede_diretorias,CNPC_V4
+ENT-MIF-018,"Art. 109, Parágrafo único, item XII",109,sede_diretorias,CNPC_V4
+ENT-MIF-019,"Art. 109, Parágrafo único, item VI",109,sede_diretorias,CNPC_V4
+ENT-MIF-020,"Art. 109, Parágrafo único, item XV",109,sede_diretorias,CNPC_V4
+ENT-MIF-020,"Art. 110, Parágrafo único, item II",110,sede_diretorias,CNPC_V4
+ENT-PCI-001,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 143, Parágrafo único, item I",143,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 143, Parágrafo único, item III",143,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 143, Parágrafo único, item XII",143,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 144, Parágrafo único, item XIII",144,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 145, item I",145,sede_diretorias,SEDE_V4
+ENT-PCI-001,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 156, Parágrafo único, item IV",156,sede_diretorias,SEDE_V4
+ENT-PCI-001,Art. 157,157,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 157, Parágrafo único, item I",157,sede_diretorias,SEDE_V4
+ENT-PCI-001,"Art. 157, Parágrafo único, item II",157,sede_diretorias,SEDE_V4
+ENT-PCI-003,"Art. 109, Parágrafo único, item XVII",109,sede_diretorias,CNPC_V4
+ENT-PCI-004,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-PCI-004,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-004,Art. 159,159,sede_diretorias,SEDE_V4
+ENT-PCI-004,"Art. 159, Parágrafo único, item I",159,sede_diretorias,SEDE_V4
+ENT-PCI-004,"Art. 159, Parágrafo único, item II",159,sede_diretorias,SEDE_V4
+ENT-PCI-004,"Art. 159, Parágrafo único, item III",159,sede_diretorias,SEDE_V4
+ENT-PCI-006,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-PCI-006,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-PCI-007,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-PCI-007,"Art. 143, Parágrafo único, item III",143,sede_diretorias,SEDE_V4
+ENT-PCI-007,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-PCI-007,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-007,Art. 159,159,sede_diretorias,SEDE_V4
+ENT-PCI-007,"Art. 159, Parágrafo único, item I",159,sede_diretorias,SEDE_V4
+ENT-PCI-007,"Art. 159, Parágrafo único, item II",159,sede_diretorias,SEDE_V4
+ENT-PCI-007,"Art. 159, Parágrafo único, item III",159,sede_diretorias,SEDE_V4
+ENT-PCI-008,"Art. 6º, Parágrafo único, item II",6,acadebio,CNPC_V4
+ENT-PCI-008,"Art. 6º, Parágrafo único, item II",6,cnpc_bases,CNPC_V4
+ENT-PCI-008,"Art. 6º, Parágrafo único, item II",6,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 161, item VII",161,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 161, item VII",161,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 162, item V",162,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 162, item V",162,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 163, item VI",163,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 163, item VI",163,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 164, item V",164,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 164, item V",164,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 164, item VI",164,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 164, item VI",164,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 165, item V",165,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 165, item V",165,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 166, item VI",166,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 166, item VI",166,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 167, item V",167,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 167, item V",167,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 168, Parágrafo único, item VII",168,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 168, Parágrafo único, item VII",168,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 169, item V",169,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 169, item V",169,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 170, item V",170,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 170, item V",170,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 171, item V",171,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 171, item V",171,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 172, item V",172,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 172, item V",172,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 173, item V",173,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 173, item V",173,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 174, item V",174,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 174, item V",174,sede_diretorias,CNPC_V4
+ENT-PCI-009,"Art. 8º, Parágrafo único, item V",8,cnpc_bases,CNPC_V4
+ENT-PCI-009,"Art. 8º, Parágrafo único, item V",8,sede_diretorias,CNPC_V4
+ENT-PCI-010,"Art. 8º, Parágrafo único, item V",8,cnpc_bases,CNPC_V4
+ENT-PCI-010,"Art. 8º, Parágrafo único, item V",8,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 109, Parágrafo único, item XIX",109,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 109, Parágrafo único, item XIX",109,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 161, item VII",161,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 161, item VII",161,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 162, item V",162,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 162, item V",162,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 163, item VI",163,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 163, item VI",163,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 164, item VI",164,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 164, item VI",164,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 165, item V",165,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 165, item V",165,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 166, item VI",166,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 166, item VI",166,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 167, item V",167,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 167, item V",167,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 168, Parágrafo único, item VII",168,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 168, Parágrafo único, item VII",168,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 169, item V",169,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 169, item V",169,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 170, item V",170,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 170, item V",170,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 171, item V",171,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 171, item V",171,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 172, item V",172,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 172, item V",172,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 173, item V",173,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 173, item V",173,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 174, item V",174,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 174, item V",174,sede_diretorias,CNPC_V4
+ENT-PCI-011,"Art. 8º, Parágrafo único, item V",8,cnpc_bases,CNPC_V4
+ENT-PCI-011,"Art. 8º, Parágrafo único, item V",8,sede_diretorias,CNPC_V4
+ENT-PCI-012,"Art. 109, Parágrafo único, item XIX",109,sede_diretorias,CNPC_V4
+ENT-PCI-013,"Art. 62, Parágrafo único, item III",62,acadebio,CNPC_V4
+ENT-PCI-014,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-PCI-014,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-PCI-014,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-014,Art. 160,160,sede_diretorias,SEDE_V4
+ENT-PCI-014,"Art. 160, Parágrafo único, item II",160,sede_diretorias,SEDE_V4
+ENT-PCI-015,"Art. 109, Parágrafo único, item XX",109,sede_diretorias,CNPC_V4
+ENT-PCI-021,"Art. 171, item I",171,cnpc_bases,CNPC_V4
+ENT-PCI-021,"Art. 171, item I",171,sede_diretorias,CNPC_V4
+ENT-PCI-036,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-PCI-036,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-PCI-037,"Art. 110, Parágrafo único, item III",110,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 110, Parágrafo único, item III",110,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 161, item I",161,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 161, item I",161,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 162, item I",162,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 162, item I",162,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 163, item I",163,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 163, item I",163,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 164, item I",164,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 164, item I",164,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 165, item I",165,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 165, item I",165,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 166, item I",166,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 166, item I",166,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 167, item I",167,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 167, item I",167,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 168, Parágrafo único, item I",168,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 168, Parágrafo único, item I",168,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 169, item I",169,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 169, item I",169,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 170, item I",170,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 170, item I",170,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 171, item I",171,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 171, item I",171,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 172, item I",172,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 172, item I",172,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 173, item I",173,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 173, item I",173,sede_diretorias,CNPC_V4
+ENT-PCI-037,"Art. 174, item I",174,cnpc_bases,CNPC_V4
+ENT-PCI-037,"Art. 174, item I",174,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 110, Parágrafo único, item III",110,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 110, Parágrafo único, item III",110,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 161, item I",161,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 161, item I",161,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 162, item I",162,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 162, item I",162,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 163, item I",163,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 163, item I",163,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 164, item I",164,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 164, item I",164,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 165, item I",165,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 165, item I",165,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 166, item I",166,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 166, item I",166,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 167, item I",167,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 167, item I",167,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 168, Parágrafo único, item I",168,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 168, Parágrafo único, item I",168,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 169, item I",169,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 169, item I",169,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 170, item I",170,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 170, item I",170,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 171, item I",171,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 171, item I",171,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 172, item I",172,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 172, item I",172,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 173, item I",173,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 173, item I",173,sede_diretorias,CNPC_V4
+ENT-PCI-038,"Art. 174, item I",174,cnpc_bases,CNPC_V4
+ENT-PCI-038,"Art. 174, item I",174,sede_diretorias,CNPC_V4
+ENT-PCI-039,"Art. 18, § 1º, item IV",18,uc_ngi_bases,UC_V5
+ENT-PCI-039,"Art. 19, § 1º, item IV",19,uc_ngi_bases,UC_V5
+ENT-PCI-040,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-040,"Art. 156, Parágrafo único, item V",156,sede_diretorias,SEDE_V4
+ENT-PCI-040,Art. 160,160,sede_diretorias,SEDE_V4
+ENT-PCI-040,"Art. 160, Parágrafo único, item I",160,sede_diretorias,SEDE_V4
+ENT-PCI-040,"Art. 160, Parágrafo único, item II",160,sede_diretorias,SEDE_V4
+ENT-PCI-040,"Art. 160, Parágrafo único, item III",160,sede_diretorias,SEDE_V4
+ENT-PCI-041,Art. 143,143,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 143, Parágrafo único, item I",143,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 143, Parágrafo único, item V",143,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 143, Parágrafo único, item VI",143,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 143, Parágrafo único, item VII",143,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 143, Parágrafo único, item XII",143,sede_diretorias,SEDE_V4
+ENT-PCI-041,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 156, Parágrafo único, item I",156,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 156, Parágrafo único, item II",156,sede_diretorias,SEDE_V4
+ENT-PCI-041,Art. 157,157,sede_diretorias,SEDE_V4
+ENT-PCI-041,"Art. 157, Parágrafo único, item III",157,sede_diretorias,SEDE_V4
+ENT-PCI-042,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-042,"Art. 156, Parágrafo único, item V",156,sede_diretorias,SEDE_V4
+ENT-PCI-042,Art. 160,160,sede_diretorias,SEDE_V4
+ENT-PCI-042,"Art. 160, Parágrafo único, item I",160,sede_diretorias,SEDE_V4
+ENT-PCI-042,"Art. 160, Parágrafo único, item II",160,sede_diretorias,SEDE_V4
+ENT-PCI-042,"Art. 160, Parágrafo único, item III",160,sede_diretorias,SEDE_V4
+ENT-PCI-046,"Art. 161, item VI",161,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 161, item VI",161,sede_diretorias,CNPC_V4
+ENT-PCI-046,"Art. 163, item V",163,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 163, item V",163,sede_diretorias,CNPC_V4
+ENT-PCI-046,"Art. 164, item V",164,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 164, item V",164,sede_diretorias,CNPC_V4
+ENT-PCI-046,"Art. 164, item XIII",164,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 164, item XIII",164,sede_diretorias,CNPC_V4
+ENT-PCI-046,"Art. 165, item V",165,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 165, item V",165,sede_diretorias,CNPC_V4
+ENT-PCI-046,"Art. 170, item V",170,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 170, item V",170,sede_diretorias,CNPC_V4
+ENT-PCI-046,"Art. 171, item V",171,cnpc_bases,CNPC_V4
+ENT-PCI-046,"Art. 171, item V",171,sede_diretorias,CNPC_V4
+ENT-PCI-047,"Art. 143, Parágrafo único, item I",143,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 143, Parágrafo único, item II",143,sede_diretorias,SEDE_V4
+ENT-PCI-047,Art. 156,156,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 156, Parágrafo único, item IV",156,sede_diretorias,SEDE_V4
+ENT-PCI-047,Art. 157,157,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 157, Parágrafo único, item I",157,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 157, Parágrafo único, item V",157,sede_diretorias,SEDE_V4
+ENT-PCI-047,Art. 158,158,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 158, Parágrafo único, item I",158,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 158, Parágrafo único, item II",158,sede_diretorias,SEDE_V4
+ENT-PCI-047,"Art. 158, Parágrafo único, item III",158,sede_diretorias,SEDE_V4
+ENT-PES-001,Art. 54,54,acadebio,SEDE_V4
+ENT-PES-001,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-001,"Art. 54, Parágrafo único, item I",54,acadebio,SEDE_V4
+ENT-PES-001,"Art. 54, Parágrafo único, item I",54,sede_diretorias,SEDE_V4
+ENT-PES-001,"Art. 57, Parágrafo único, item X",57,acadebio,SEDE_V4
+ENT-PES-001,"Art. 57, Parágrafo único, item X",57,sede_diretorias,SEDE_V4
+ENT-PES-002,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-002,"Art. 42, Parágrafo único, item VII",42,sede_diretorias,SEDE_V4
+ENT-PES-002,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-002,"Art. 54, Parágrafo único, item I",54,sede_diretorias,SEDE_V4
+ENT-PES-002,Art. 57,57,sede_diretorias,SEDE_V4
+ENT-PES-002,"Art. 57, Parágrafo único, item III",57,sede_diretorias,SEDE_V4
+ENT-PES-002,"Art. 57, Parágrafo único, item X",57,sede_diretorias,SEDE_V4
+ENT-PES-003,"Art. 64, item I",64,acadebio,CNPC_V4
+ENT-PES-004,"Art. 63, Parágrafo único, item VIII",63,acadebio,CNPC_V4
+ENT-PES-005,"Art. 64, item I",64,acadebio,CNPC_V4
+ENT-PES-006,"Art. 62, Parágrafo único, item XV",62,acadebio,CNPC_V4
+ENT-PES-007,"Art. 62, Parágrafo único, item XV",62,acadebio,CNPC_V4
+ENT-PES-007,"Art. 63, Parágrafo único, item X",63,acadebio,CNPC_V4
+ENT-PES-008,"Art. 63, Parágrafo único, item IV",63,acadebio,CNPC_V4
+ENT-PES-009,"Art. 42, Parágrafo único",42,sede_diretorias,SEDE_V4
+ENT-PES-009,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-009,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-009,"Art. 54, Parágrafo único, item I",54,sede_diretorias,SEDE_V4
+ENT-PES-009,Art. 56,56,sede_diretorias,SEDE_V4
+ENT-PES-009,"Art. 56, item I",56,sede_diretorias,SEDE_V4
+ENT-PES-009,"Art. 56, item II",56,sede_diretorias,SEDE_V4
+ENT-PES-009,"Art. 57, Parágrafo único, item X",57,sede_diretorias,SEDE_V4
+ENT-PES-009,"Art. 57, Parágrafo único, item XI",57,sede_diretorias,SEDE_V4
+ENT-PES-010,"Art. 62, Parágrafo único, item III",62,acadebio,CNPC_V4
+ENT-PES-013,"Art. 64, item II",64,acadebio,CNPC_V4
+ENT-PES-015,"Art. 62, Parágrafo único, item XIII",62,acadebio,CNPC_V4
+ENT-PES-016,"Art. 42, Parágrafo único, item VI",42,acadebio,SEDE_V4
+ENT-PES-016,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-016,Art. 54,54,acadebio,SEDE_V4
+ENT-PES-016,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 54, Parágrafo único, item IV",54,acadebio,SEDE_V4
+ENT-PES-016,"Art. 54, Parágrafo único, item IV",54,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 54, Parágrafo único, item V",54,acadebio,SEDE_V4
+ENT-PES-016,"Art. 54, Parágrafo único, item V",54,sede_diretorias,SEDE_V4
+ENT-PES-016,Art. 58,58,acadebio,SEDE_V4
+ENT-PES-016,Art. 58,58,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 58, Parágrafo único, item I",58,acadebio,SEDE_V4
+ENT-PES-016,"Art. 58, Parágrafo único, item I",58,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 58, Parágrafo único, item II",58,acadebio,SEDE_V4
+ENT-PES-016,"Art. 58, Parágrafo único, item II",58,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 58, Parágrafo único, item III",58,acadebio,SEDE_V4
+ENT-PES-016,"Art. 58, Parágrafo único, item III",58,sede_diretorias,SEDE_V4
+ENT-PES-016,Art. 59,59,acadebio,SEDE_V4
+ENT-PES-016,Art. 59,59,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 59, Parágrafo único, item I",59,acadebio,SEDE_V4
+ENT-PES-016,"Art. 59, Parágrafo único, item I",59,sede_diretorias,SEDE_V4
+ENT-PES-016,Art. 60,60,acadebio,SEDE_V4
+ENT-PES-016,Art. 60,60,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 60, Parágrafo único, item IX",60,acadebio,SEDE_V4
+ENT-PES-016,"Art. 60, Parágrafo único, item IX",60,sede_diretorias,SEDE_V4
+ENT-PES-016,Art. 61,61,acadebio,SEDE_V4
+ENT-PES-016,Art. 61,61,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 61, Parágrafo único, item I",61,acadebio,SEDE_V4
+ENT-PES-016,"Art. 61, Parágrafo único, item I",61,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 61, Parágrafo único, item III",61,acadebio,SEDE_V4
+ENT-PES-016,"Art. 61, Parágrafo único, item III",61,sede_diretorias,SEDE_V4
+ENT-PES-016,"Art. 61, Parágrafo único, item V",61,acadebio,SEDE_V4
+ENT-PES-016,"Art. 61, Parágrafo único, item V",61,sede_diretorias,SEDE_V4
+ENT-PES-017,"Art. 62, Parágrafo único, item VIII",62,acadebio,CNPC_V4
+ENT-PES-018,"Art. 63, Parágrafo único, item IX",63,acadebio,CNPC_V4
+ENT-PES-020,"Art. 43, Parágrafo único, item II",43,sede_diretorias,SEDE_V4
+ENT-PES-020,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-020,Art. 57,57,sede_diretorias,SEDE_V4
+ENT-PES-020,"Art. 57, Parágrafo único, item I",57,sede_diretorias,SEDE_V4
+ENT-PES-020,"Art. 57, Parágrafo único, item III",57,sede_diretorias,SEDE_V4
+ENT-PES-021,"Art. 63, Parágrafo único, item V",63,acadebio,CNPC_V4
+ENT-PES-022,"Art. 62, Parágrafo único, item XII",62,acadebio,CNPC_V4
+ENT-PES-023,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-023,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-023,Art. 56,56,sede_diretorias,SEDE_V4
+ENT-PES-023,"Art. 56, item I",56,sede_diretorias,SEDE_V4
+ENT-PES-023,"Art. 56, item II",56,sede_diretorias,SEDE_V4
+ENT-PES-023,"Art. 56, item VI",56,sede_diretorias,SEDE_V4
+ENT-PES-023,"Art. 56, item VII",56,sede_diretorias,SEDE_V4
+ENT-PES-026,"Art. 37, Parágrafo único, item VI",37,sede_diretorias,SEDE_V4
+ENT-PES-026,"Art. 37, Parágrafo único, item VI",37,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-026,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-026,Art. 54,54,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-026,"Art. 54, Parágrafo único, item V",54,sede_diretorias,SEDE_V4
+ENT-PES-026,"Art. 54, Parágrafo único, item V",54,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-026,Art. 55,55,sede_diretorias,SEDE_V4
+ENT-PES-026,Art. 55,55,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-026,"Art. 57, Parágrafo único, item VI",57,sede_diretorias,SEDE_V4
+ENT-PES-026,"Art. 57, Parágrafo único, item VI",57,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-027,"Art. 62, Parágrafo único, item IX",62,acadebio,CNPC_V4
+ENT-PES-029,"Art. 62, Parágrafo único, item IV",62,acadebio,CNPC_V4
+ENT-PES-030,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-030,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-030,Art. 58,58,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 58, Parágrafo único, item I",58,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 58, Parágrafo único, item II",58,sede_diretorias,SEDE_V4
+ENT-PES-030,Art. 59,59,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 59, Parágrafo único, item IV",59,sede_diretorias,SEDE_V4
+ENT-PES-030,Art. 60,60,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 60, Parágrafo único, item I",60,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 60, Parágrafo único, item II",60,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 60, Parágrafo único, item III",60,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 60, Parágrafo único, item IV",60,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 60, Parágrafo único, item IX",60,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 60, Parágrafo único, item X",60,sede_diretorias,SEDE_V4
+ENT-PES-030,Art. 61,61,sede_diretorias,SEDE_V4
+ENT-PES-030,"Art. 61, Parágrafo único, item I",61,sede_diretorias,SEDE_V4
+ENT-PES-031,"Art. 62, Parágrafo único, item XI",62,acadebio,CNPC_V4
+ENT-PES-034,"Art. 62, Parágrafo único, item X",62,acadebio,CNPC_V4
+ENT-PES-034,"Art. 64, item III",64,acadebio,CNPC_V4
+ENT-PES-035,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-035,Art. 54,54,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-035,Art. 55,55,sede_diretorias,SEDE_V4
+ENT-PES-035,Art. 55,55,sede_presidencia_seccionais,SEDE_V4
+ENT-PES-036,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-036,Art. 57,57,sede_diretorias,SEDE_V4
+ENT-PES-036,"Art. 57, Parágrafo único, item XI",57,sede_diretorias,SEDE_V4
+ENT-PES-046,"Art. 62, Parágrafo único, item XIV",62,acadebio,CNPC_V4
+ENT-PES-050,"Art. 62, Parágrafo único, item I",62,acadebio,CNPC_V4
+ENT-PES-050,"Art. 62, Parágrafo único, item II",62,acadebio,CNPC_V4
+ENT-PES-050,"Art. 62, Parágrafo único, item V",62,acadebio,CNPC_V4
+ENT-PES-050,"Art. 62, Parágrafo único, item VI",62,acadebio,CNPC_V4
+ENT-PES-050,"Art. 62, Parágrafo único, item XV",62,acadebio,CNPC_V4
+ENT-PES-051,Art. 54,54,acadebio,SEDE_V4
+ENT-PES-051,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-052,"Art. 44, item II",44,acadebio,SEDE_V4
+ENT-PES-052,"Art. 44, item II",44,sede_diretorias,SEDE_V4
+ENT-PES-052,Art. 54,54,acadebio,SEDE_V4
+ENT-PES-052,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-052,"Art. 54, Parágrafo único, item IV",54,acadebio,SEDE_V4
+ENT-PES-052,"Art. 54, Parágrafo único, item IV",54,sede_diretorias,SEDE_V4
+ENT-PES-052,"Art. 54, Parágrafo único, item V",54,acadebio,SEDE_V4
+ENT-PES-052,"Art. 54, Parágrafo único, item V",54,sede_diretorias,SEDE_V4
+ENT-PES-052,"Art. 57, Parágrafo único, item IV",57,acadebio,SEDE_V4
+ENT-PES-052,"Art. 57, Parágrafo único, item IV",57,sede_diretorias,SEDE_V4
+ENT-PES-052,"Art. 57, Parágrafo único, item IX",57,acadebio,SEDE_V4
+ENT-PES-052,"Art. 57, Parágrafo único, item IX",57,sede_diretorias,SEDE_V4
+ENT-PES-053,Art. 42,42,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-053,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-053,Art. 57,57,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 57, Parágrafo único, item I",57,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 57, Parágrafo único, item IV",57,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 57, Parágrafo único, item V",57,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 57, Parágrafo único, item VII",57,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 57, Parágrafo único, item VIII",57,sede_diretorias,SEDE_V4
+ENT-PES-053,"Art. 57, Parágrafo único, item X",57,sede_diretorias,SEDE_V4
+ENT-PES-054,"Art. 63, Parágrafo único, item XI",63,acadebio,CNPC_V4
+ENT-PES-056,"Art. 63, Parágrafo único, item III",63,acadebio,CNPC_V4
+ENT-PES-057,"Art. 63, Parágrafo único, item I",63,acadebio,CNPC_V4
+ENT-PES-058,"Art. 63, Parágrafo único, item I",63,acadebio,CNPC_V4
+ENT-PES-060,"Art. 63, Parágrafo único, item VI",63,acadebio,CNPC_V4
+ENT-PES-061,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-PES-061,Art. 54,54,sede_diretorias,SEDE_V4
+ENT-PES-061,Art. 58,58,sede_diretorias,SEDE_V4
+ENT-PES-061,Art. 59,59,sede_diretorias,SEDE_V4
+ENT-PES-061,Art. 60,60,sede_diretorias,SEDE_V4
+ENT-PES-061,Art. 61,61,sede_diretorias,SEDE_V4
+ENT-PES-062,"Art. 63, Parágrafo único, item VII",63,acadebio,CNPC_V4
+ENT-PES-063,"Art. 63, Parágrafo único, item XII",63,acadebio,CNPC_V4
+ENT-PES-064,"Art. 63, Parágrafo único, item II",63,acadebio,CNPC_V4
+ENT-PES-069,"Art. 62, Parágrafo único, item VII",62,acadebio,CNPC_V4
+ENT-PES-070,"Art. 8º, Parágrafo único, item I",8,cnpc_bases,CNPC_V4
+ENT-PES-070,"Art. 8º, Parágrafo único, item I",8,sede_diretorias,CNPC_V4
+ENT-PLG-001,Art. 123,123,sede_diretorias,SEDE_V4
+ENT-PLG-001,"Art. 123, Parágrafo único, item III",123,sede_diretorias,SEDE_V4
+ENT-PLG-001,"Art. 124, item II",124,sede_diretorias,SEDE_V4
+ENT-PLG-005,Art. 93,93,sede_diretorias,SEDE_V4
+ENT-PLG-005,Art. 95,95,sede_diretorias,SEDE_V4
+ENT-PLG-009,"Art. 18, § 1º, item V",18,uc_ngi_bases,UC_V5
+ENT-PLG-009,"Art. 19, § 1º, item V",19,uc_ngi_bases,UC_V5
+ENT-PLG-010,Art. 90,90,sede_diretorias,SEDE_V4
+ENT-PLG-010,"Art. 90, Parágrafo único, item I",90,sede_diretorias,SEDE_V4
+ENT-PLG-010,"Art. 90, Parágrafo único, item II",90,sede_diretorias,SEDE_V4
+ENT-PLG-010,Art. 96,96,sede_diretorias,SEDE_V4
+ENT-PLG-010,"Art. 96, Parágrafo único, item I",96,sede_diretorias,SEDE_V4
+ENT-PLG-010,"Art. 96, Parágrafo único, item II",96,sede_diretorias,SEDE_V4
+ENT-PLG-010,"Art. 96, Parágrafo único, item III",96,sede_diretorias,SEDE_V4
+ENT-PLG-010,"Art. 96, Parágrafo único, item V",96,sede_diretorias,SEDE_V4
+ENT-PLG-013,Art. 123,123,sede_diretorias,SEDE_V4
+ENT-PLG-013,"Art. 123, Parágrafo único, item V",123,sede_diretorias,SEDE_V4
+ENT-PLG-013,"Art. 123, Parágrafo único, item X",123,sede_diretorias,SEDE_V4
+ENT-PLG-013,Art. 126,126,sede_diretorias,SEDE_V4
+ENT-PLG-013,"Art. 126, Parágrafo único, item II",126,sede_diretorias,SEDE_V4
+ENT-PLG-013,"Art. 126, Parágrafo único, item III",126,sede_diretorias,SEDE_V4
+ENT-PLG-013,"Art. 126, Parágrafo único, item VII",126,sede_diretorias,SEDE_V4
+ENT-PLG-019,"Art. 90, Parágrafo único, item II",90,sede_diretorias,SEDE_V4
+ENT-PLG-019,Art. 93,93,sede_diretorias,SEDE_V4
+ENT-PLG-019,Art. 99,99,sede_diretorias,SEDE_V4
+ENT-PLG-019,"Art. 99, § 1º, item I",99,sede_diretorias,SEDE_V4
+ENT-PLG-019,"Art. 99, § 1º, item III",99,sede_diretorias,SEDE_V4
+ENT-PLG-019,"Art. 99, § 1º, item VI",99,sede_diretorias,SEDE_V4
+ENT-PLG-020,Art. 93,93,sede_diretorias,SEDE_V4
+ENT-PLG-020,Art. 99,99,sede_diretorias,SEDE_V4
+ENT-PLG-020,"Art. 99, § 1º, item II",99,sede_diretorias,SEDE_V4
+ENT-PLG-020,"Art. 99, § 1º, item IV",99,sede_diretorias,SEDE_V4
+ENT-PLG-020,"Art. 99, § 1º, item VII",99,sede_diretorias,SEDE_V4
+ENT-PLG-023,Art. 93,93,sede_diretorias,SEDE_V4
+ENT-PLG-023,Art. 97,97,sede_diretorias,SEDE_V4
+ENT-PLG-023,Art. 98,98,sede_diretorias,SEDE_V4
+ENT-PLG-024,"Art. 90, Parágrafo único, item I",90,sede_diretorias,SEDE_V4
+ENT-PLG-024,"Art. 90, Parágrafo único, item II",90,sede_diretorias,SEDE_V4
+ENT-PLG-024,Art. 97,97,sede_diretorias,SEDE_V4
+ENT-PLG-024,"Art. 97, Parágrafo único, item I",97,sede_diretorias,SEDE_V4
+ENT-PLG-024,"Art. 97, Parágrafo único, item II",97,sede_diretorias,SEDE_V4
+ENT-PLG-024,"Art. 97, Parágrafo único, item III",97,sede_diretorias,SEDE_V4
+ENT-PLG-025,Art. 123,123,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 123, Parágrafo único, item II",123,sede_diretorias,SEDE_V4
+ENT-PLG-025,Art. 127,127,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 127, Parágrafo único, item II",127,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 127, Parágrafo único, item III",127,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 127, Parágrafo único, item V",127,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 127, Parágrafo único, item VI",127,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 127, Parágrafo único, item VII",127,sede_diretorias,SEDE_V4
+ENT-PLG-025,"Art. 127, Parágrafo único, item XI",127,sede_diretorias,SEDE_V4
+ENT-PLG-026,Art. 123,123,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 123, Parágrafo único, item II",123,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 123, Parágrafo único, item IV",123,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 124, item II",124,sede_diretorias,SEDE_V4
+ENT-PLG-026,Art. 128,128,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 128, Parágrafo único, item II",128,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 128, Parágrafo único, item III",128,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 128, Parágrafo único, item IV",128,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 128, Parágrafo único, item V",128,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 128, Parágrafo único, item VIII",128,sede_diretorias,SEDE_V4
+ENT-PLG-026,Art. 129,129,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 129, Parágrafo único, item II",129,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 129, Parágrafo único, item III",129,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 129, Parágrafo único, item IV",129,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 129, Parágrafo único, item V",129,sede_diretorias,SEDE_V4
+ENT-PLG-026,"Art. 129, Parágrafo único, item VI",129,sede_diretorias,SEDE_V4
+ENT-PLG-027,"Art. 18, § 1º, item V",18,uc_ngi_bases,UC_V5
+ENT-PLG-027,"Art. 19, § 1º, item V",19,uc_ngi_bases,UC_V5
+ENT-PLG-034,Art. 93,93,sede_diretorias,SEDE_V4
+ENT-PLG-034,Art. 97,97,sede_diretorias,SEDE_V4
+ENT-PLG-034,"Art. 97, Parágrafo único, item IV",97,sede_diretorias,SEDE_V4
+ENT-PRO-001,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-001,"Art. 100, Parágrafo único, item III",100,sede_diretorias,SEDE_V4
+ENT-PRO-001,"Art. 102, Parágrafo único, item II",102,sede_diretorias,SEDE_V4
+ENT-PRO-001,"Art. 90, Parágrafo único, item III",90,sede_diretorias,SEDE_V4
+ENT-PRO-002,"Art. 171, item XVI",171,cnpc_bases,CNPC_V4
+ENT-PRO-002,"Art. 171, item XVI",171,sede_diretorias,CNPC_V4
+ENT-PRO-003,"Art. 171, item XV",171,cnpc_bases,CNPC_V4
+ENT-PRO-003,"Art. 171, item XV",171,sede_diretorias,CNPC_V4
+ENT-PRO-004,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-004,Art. 105,105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item II",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item IV",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item IX",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item V",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item VI",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item VII",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item VIII",105,sede_diretorias,SEDE_V4
+ENT-PRO-004,"Art. 105, Parágrafo único, item X",105,sede_diretorias,SEDE_V4
+ENT-PRO-005,"Art. 8º, Parágrafo único, item X",8,cnpc_bases,CNPC_V4
+ENT-PRO-005,"Art. 8º, Parágrafo único, item X",8,sede_diretorias,CNPC_V4
+ENT-PRO-006,"Art. 171, item XVI",171,cnpc_bases,CNPC_V4
+ENT-PRO-006,"Art. 171, item XVI",171,sede_diretorias,CNPC_V4
+ENT-PRO-006,"Art. 8º, Parágrafo único, item X",8,cnpc_bases,CNPC_V4
+ENT-PRO-006,"Art. 8º, Parágrafo único, item X",8,sede_diretorias,CNPC_V4
+ENT-PRO-007,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-007,Art. 107,107,sede_diretorias,SEDE_V4
+ENT-PRO-007,"Art. 107, Parágrafo único, item III",107,sede_diretorias,SEDE_V4
+ENT-PRO-007,"Art. 107, Parágrafo único, item IV",107,sede_diretorias,SEDE_V4
+ENT-PRO-007,"Art. 107, Parágrafo único, item IX",107,sede_diretorias,SEDE_V4
+ENT-PRO-007,"Art. 107, Parágrafo único, item VII",107,sede_diretorias,SEDE_V4
+ENT-PRO-007,"Art. 107, Parágrafo único, item VIII",107,sede_diretorias,SEDE_V4
+ENT-PRO-007,Art. 108,108,sede_diretorias,SEDE_V4
+ENT-PRO-007,"Art. 108, Parágrafo único, item VI",108,sede_diretorias,SEDE_V4
+ENT-PRO-013,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 102, Parágrafo único, item X",102,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 104, item II",104,sede_diretorias,SEDE_V4
+ENT-PRO-013,Art. 105,105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item II",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item III",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item IV",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item IX",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item V",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item VI",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item VII",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item VIII",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,"Art. 105, Parágrafo único, item X",105,sede_diretorias,SEDE_V4
+ENT-PRO-013,Art. 90,90,sede_diretorias,SEDE_V4
+ENT-PRO-018,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-018,"Art. 100, Parágrafo único, item III",100,sede_diretorias,SEDE_V4
+ENT-PRO-018,"Art. 102, Parágrafo único, item II",102,sede_diretorias,SEDE_V4
+ENT-PRO-018,"Art. 90, Parágrafo único, item III",90,sede_diretorias,SEDE_V4
+ENT-PRO-019,"Art. 18, § 1º, item III",18,uc_ngi_bases,UC_V5
+ENT-PRO-019,"Art. 19, § 1º, item III",19,uc_ngi_bases,UC_V5
+ENT-PRO-020,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-020,"Art. 100, Parágrafo único, item VII",100,sede_diretorias,SEDE_V4
+ENT-PRO-020,"Art. 102, Parágrafo único, item III",102,sede_diretorias,SEDE_V4
+ENT-PRO-020,Art. 103,103,sede_diretorias,SEDE_V4
+ENT-PRO-020,"Art. 103, Parágrafo único, item II",103,sede_diretorias,SEDE_V4
+ENT-PRO-020,"Art. 103, Parágrafo único, item III",103,sede_diretorias,SEDE_V4
+ENT-PRO-020,"Art. 103, Parágrafo único, item VI",103,sede_diretorias,SEDE_V4
+ENT-PRO-020,"Art. 103, Parágrafo único, item VII",103,sede_diretorias,SEDE_V4
+ENT-PRO-022,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-022,"Art. 100, Parágrafo único, item III",100,sede_diretorias,SEDE_V4
+ENT-PRO-022,"Art. 102, Parágrafo único, item II",102,sede_diretorias,SEDE_V4
+ENT-PRO-022,"Art. 90, Parágrafo único, item III",90,sede_diretorias,SEDE_V4
+ENT-PRO-023,"Art. 18, § 1º, item III",18,uc_ngi_bases,UC_V5
+ENT-PRO-023,"Art. 19, § 1º, item III",19,uc_ngi_bases,UC_V5
+ENT-PRO-024,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 100, Parágrafo único, item II",100,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 100, Parágrafo único, item VI",100,sede_diretorias,SEDE_V4
+ENT-PRO-024,Art. 107,107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item I",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item II",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item IV",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item IX",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item VI",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item VII",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 107, Parágrafo único, item VIII",107,sede_diretorias,SEDE_V4
+ENT-PRO-024,Art. 108,108,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 108, Parágrafo único, item VI",108,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 90, Parágrafo único, item III",90,sede_diretorias,SEDE_V4
+ENT-PRO-024,"Art. 92, item I",92,sede_diretorias,SEDE_V4
+ENT-PRO-025,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 100, Parágrafo único, item IV",100,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 105, Parágrafo único, item XI",105,sede_diretorias,SEDE_V4
+ENT-PRO-025,Art. 106,106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item I",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item II",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item III",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item IV",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item IX",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item V",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item VI",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item VII",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item X",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 106, Parágrafo único, item XII",106,sede_diretorias,SEDE_V4
+ENT-PRO-025,"Art. 90, Parágrafo único, item III",90,sede_diretorias,SEDE_V4
+ENT-PRO-026,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-026,Art. 101,101,sede_diretorias,SEDE_V4
+ENT-PRO-027,"Art. 18, § 1º, item III",18,uc_ngi_bases,UC_V5
+ENT-PRO-027,"Art. 19, § 1º, item III",19,uc_ngi_bases,UC_V5
+ENT-PRO-028,Art. 100,100,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 104, item II",104,sede_diretorias,SEDE_V4
+ENT-PRO-028,Art. 105,105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item II",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item IV",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item IX",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item V",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item VI",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item VII",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item VIII",105,sede_diretorias,SEDE_V4
+ENT-PRO-028,"Art. 105, Parágrafo único, item X",105,sede_diretorias,SEDE_V4
+ENT-PRO-029,"Art. 161, item XIII",161,cnpc_bases,CNPC_V4
+ENT-PRO-029,"Art. 161, item XIII",161,sede_diretorias,CNPC_V4
+ENT-PRO-029,"Art. 163, item XII",163,cnpc_bases,CNPC_V4
+ENT-PRO-029,"Art. 163, item XII",163,sede_diretorias,CNPC_V4
+ENT-PRO-029,"Art. 164, item XII",164,cnpc_bases,CNPC_V4
+ENT-PRO-029,"Art. 164, item XII",164,sede_diretorias,CNPC_V4
+ENT-PRO-029,"Art. 8º, Parágrafo único, item III",8,cnpc_bases,CNPC_V4
+ENT-PRO-029,"Art. 8º, Parágrafo único, item III",8,sede_diretorias,CNPC_V4
+ENT-PRO-030,"Art. 174, item XII",174,cnpc_bases,CNPC_V4
+ENT-PRO-030,"Art. 174, item XII",174,sede_diretorias,CNPC_V4
+ENT-SOC-001,"Art. 120, Parágrafo único, item V",120,sede_diretorias,SEDE_V4
+ENT-SOC-001,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 130, Parágrafo único, item V",130,sede_diretorias,SEDE_V4
+ENT-SOC-001,Art. 136,136,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 136, Parágrafo único, item I",136,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 136, Parágrafo único, item II",136,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 136, Parágrafo único, item IV",136,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 136, Parágrafo único, item V",136,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 136, Parágrafo único, item VI",136,sede_diretorias,SEDE_V4
+ENT-SOC-001,"Art. 136, Parágrafo único, item VIII",136,sede_diretorias,SEDE_V4
+ENT-SOC-002,"Art. 120, Parágrafo único, item III",120,sede_diretorias,SEDE_V4
+ENT-SOC-002,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-002,Art. 131,131,sede_diretorias,SEDE_V4
+ENT-SOC-002,"Art. 131, Parágrafo único, item II",131,sede_diretorias,SEDE_V4
+ENT-SOC-002,"Art. 131, Parágrafo único, item IV",131,sede_diretorias,SEDE_V4
+ENT-SOC-002,"Art. 131, Parágrafo único, item X",131,sede_diretorias,SEDE_V4
+ENT-SOC-003,"Art. 120, Parágrafo único, item IV",120,sede_diretorias,SEDE_V4
+ENT-SOC-003,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-003,"Art. 137, Parágrafo único, item V",137,sede_diretorias,SEDE_V4
+ENT-SOC-003,"Art. 137, Parágrafo único, item VII",137,sede_diretorias,SEDE_V4
+ENT-SOC-003,"Art. 138, Parágrafo único, item III",138,sede_diretorias,SEDE_V4
+ENT-SOC-003,Art. 140,140,sede_diretorias,SEDE_V4
+ENT-SOC-003,Art. 142,142,sede_diretorias,SEDE_V4
+ENT-SOC-004,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-004,Art. 131,131,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 131, Parágrafo único, item VII",131,sede_diretorias,SEDE_V4
+ENT-SOC-004,Art. 132,132,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 132, Parágrafo único, item I",132,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 132, Parágrafo único, item II",132,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 132, Parágrafo único, item III",132,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 132, Parágrafo único, item IV",132,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 132, Parágrafo único, item V",132,sede_diretorias,SEDE_V4
+ENT-SOC-004,"Art. 132, Parágrafo único, item VI",132,sede_diretorias,SEDE_V4
+ENT-SOC-005,"Art. 18, § 1º, item VIII",18,uc_ngi_bases,UC_V5
+ENT-SOC-005,"Art. 19, § 1º, item VIII",19,uc_ngi_bases,UC_V5
+ENT-SOC-007,"Art. 121, Parágrafo único, item VI",121,sede_diretorias,SEDE_V4
+ENT-SOC-007,"Art. 121, Parágrafo único, item VII",121,sede_diretorias,SEDE_V4
+ENT-SOC-007,"Art. 122, item II",122,sede_diretorias,SEDE_V4
+ENT-SOC-007,Art. 135,135,sede_diretorias,SEDE_V4
+ENT-SOC-007,"Art. 135, Parágrafo único, item I",135,sede_diretorias,SEDE_V4
+ENT-SOC-007,"Art. 135, Parágrafo único, item II",135,sede_diretorias,SEDE_V4
+ENT-SOC-007,"Art. 135, Parágrafo único, item IV",135,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 122, item III",122,sede_diretorias,SEDE_V4
+ENT-SOC-008,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-008,Art. 134,134,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 134, Parágrafo único, item II",134,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 134, Parágrafo único, item IV",134,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 134, Parágrafo único, item V",134,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 134, Parágrafo único, item VI",134,sede_diretorias,SEDE_V4
+ENT-SOC-008,Art. 135,135,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 135, Parágrafo único, item I",135,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 135, Parágrafo único, item III",135,sede_diretorias,SEDE_V4
+ENT-SOC-008,"Art. 135, Parágrafo único, item V",135,sede_diretorias,SEDE_V4
+ENT-SOC-009,"Art. 18, § 1º, item VII",18,uc_ngi_bases,UC_V5
+ENT-SOC-009,"Art. 19, § 1º, item VII",19,uc_ngi_bases,UC_V5
+ENT-SOC-011,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
+ENT-SOC-011,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
+ENT-SOC-012,"Art. 18, § 1º, itens VII e VIII",18,uc_ngi_bases,UC_V5
+ENT-SOC-012,"Art. 19, § 1º, itens VII e VIII",19,uc_ngi_bases,UC_V5
+ENT-SOC-013,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 137, Parágrafo único, item V",137,sede_diretorias,SEDE_V4
+ENT-SOC-013,Art. 138,138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item I",138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item II",138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item III",138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item IV",138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item V",138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item VI",138,sede_diretorias,SEDE_V4
+ENT-SOC-013,"Art. 138, Parágrafo único, item VII",138,sede_diretorias,SEDE_V4
+ENT-SOC-014,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-014,"Art. 137, Parágrafo único, item VII",137,sede_diretorias,SEDE_V4
+ENT-SOC-014,Art. 142,142,sede_diretorias,SEDE_V4
+ENT-SOC-014,"Art. 142, Parágrafo único, item II",142,sede_diretorias,SEDE_V4
+ENT-SOC-014,"Art. 142, Parágrafo único, item III",142,sede_diretorias,SEDE_V4
+ENT-SOC-014,"Art. 142, Parágrafo único, item V",142,sede_diretorias,SEDE_V4
+ENT-SOC-014,"Art. 142, Parágrafo único, item VI",142,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 120, Parágrafo único, item II",120,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 120, Parágrafo único, item IV",120,sede_diretorias,SEDE_V4
+ENT-SOC-015,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 130, Parágrafo único, item II",130,sede_diretorias,SEDE_V4
+ENT-SOC-015,Art. 133,133,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 133, Parágrafo único, item I",133,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 133, Parágrafo único, item III",133,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 133, Parágrafo único, item IV",133,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 133, Parágrafo único, item VI",133,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 133, Parágrafo único, item VII",133,sede_diretorias,SEDE_V4
+ENT-SOC-015,"Art. 133, Parágrafo único, item VIII",133,sede_diretorias,SEDE_V4
+ENT-SOC-016,"Art. 18, § 1º, item VII",18,uc_ngi_bases,UC_V5
+ENT-SOC-016,"Art. 19, § 1º, item VII",19,uc_ngi_bases,UC_V5
+ENT-SOC-017,"Art. 18, § 1º, item II",18,uc_ngi_bases,UC_V5
+ENT-SOC-017,"Art. 19, § 1º, item II",19,uc_ngi_bases,UC_V5
+ENT-SOC-018,"Art. 120, Parágrafo único, item III",120,sede_diretorias,SEDE_V4
+ENT-SOC-018,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-018,Art. 131,131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item I",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item II",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item III",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item IV",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item IX",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item V",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item VI",131,sede_diretorias,SEDE_V4
+ENT-SOC-018,"Art. 131, Parágrafo único, item X",131,sede_diretorias,SEDE_V4
+ENT-SOC-020,"Art. 121, Parágrafo único, item VI",121,sede_diretorias,SEDE_V4
+ENT-SOC-020,"Art. 122, item VI",122,sede_diretorias,SEDE_V4
+ENT-SOC-020,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-020,"Art. 137, Parágrafo único, item II",137,sede_diretorias,SEDE_V4
+ENT-SOC-020,"Art. 137, Parágrafo único, item V",137,sede_diretorias,SEDE_V4
+ENT-SOC-020,"Art. 137, Parágrafo único, item VII",137,sede_diretorias,SEDE_V4
+ENT-SOC-020,"Art. 138, Parágrafo único, item III",138,sede_diretorias,SEDE_V4
+ENT-SOC-020,Art. 140,140,sede_diretorias,SEDE_V4
+ENT-SOC-020,Art. 142,142,sede_diretorias,SEDE_V4
+ENT-SOC-022,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 111, Parágrafo único, item I",111,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 111, Parágrafo único, item II",111,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 111, Parágrafo único, item III",111,sede_diretorias,SEDE_V4
+ENT-SOC-022,Art. 112,112,sede_diretorias,SEDE_V4
+ENT-SOC-022,Art. 113,113,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 113, Parágrafo único, item II",113,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 113, Parágrafo único, item IV",113,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 113, Parágrafo único, item IX",113,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 113, Parágrafo único, item VII",113,sede_diretorias,SEDE_V4
+ENT-SOC-022,Art. 114,114,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 114, Parágrafo único, item II",114,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 114, Parágrafo único, item III",114,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 114, Parágrafo único, item IV",114,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 114, Parágrafo único, item V",114,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 114, Parágrafo único, item VII",114,sede_diretorias,SEDE_V4
+ENT-SOC-022,Art. 115,115,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 115, Parágrafo único, item II",115,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 115, Parágrafo único, item III",115,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 115, Parágrafo único, item VII",115,sede_diretorias,SEDE_V4
+ENT-SOC-022,"Art. 90, Parágrafo único, item V",90,sede_diretorias,SEDE_V4
+ENT-SOC-028,"Art. 121, Parágrafo único, item IX",121,sede_diretorias,SEDE_V4
+ENT-SOC-028,"Art. 121, Parágrafo único, item VII",121,sede_diretorias,SEDE_V4
+ENT-SOC-028,"Art. 122, item V",122,sede_diretorias,SEDE_V4
+ENT-SOC-028,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-028,"Art. 137, Parágrafo único, item V",137,sede_diretorias,SEDE_V4
+ENT-SOC-028,"Art. 137, Parágrafo único, item VII",137,sede_diretorias,SEDE_V4
+ENT-SOC-028,Art. 139,139,sede_diretorias,SEDE_V4
+ENT-SOC-028,"Art. 139, Parágrafo único, item III",139,sede_diretorias,SEDE_V4
+ENT-SOC-029,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
+ENT-SOC-029,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
+ENT-SOC-030,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
+ENT-SOC-030,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
+ENT-SOC-031,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-031,"Art. 111, Parágrafo único, item I",111,sede_diretorias,SEDE_V4
+ENT-SOC-031,Art. 112,112,sede_diretorias,SEDE_V4
+ENT-SOC-031,Art. 113,113,sede_diretorias,SEDE_V4
+ENT-SOC-031,Art. 114,114,sede_diretorias,SEDE_V4
+ENT-SOC-031,"Art. 114, Parágrafo único, item II",114,sede_diretorias,SEDE_V4
+ENT-SOC-031,"Art. 114, Parágrafo único, item IV",114,sede_diretorias,SEDE_V4
+ENT-SOC-031,Art. 115,115,sede_diretorias,SEDE_V4
+ENT-SOC-031,"Art. 90, Parágrafo único, item V",90,sede_diretorias,SEDE_V4
+ENT-SOC-032,Art. 120,120,sede_diretorias,SEDE_V4
+ENT-SOC-032,"Art. 120, Parágrafo único, item IV",120,sede_diretorias,SEDE_V4
+ENT-SOC-032,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-032,"Art. 137, Parágrafo único, item I",137,sede_diretorias,SEDE_V4
+ENT-SOC-032,"Art. 137, Parágrafo único, item III",137,sede_diretorias,SEDE_V4
+ENT-SOC-032,"Art. 137, Parágrafo único, item IV",137,sede_diretorias,SEDE_V4
+ENT-SOC-032,"Art. 137, Parágrafo único, item V",137,sede_diretorias,SEDE_V4
+ENT-SOC-032,Art. 140,140,sede_diretorias,SEDE_V4
+ENT-SOC-033,"Art. 120, Parágrafo único, item III",120,sede_diretorias,SEDE_V4
+ENT-SOC-033,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-033,Art. 142,142,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 120, Parágrafo único, item V",120,sede_diretorias,SEDE_V4
+ENT-SOC-034,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 130, Parágrafo único, item V",130,sede_diretorias,SEDE_V4
+ENT-SOC-034,Art. 136,136,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 136, Parágrafo único, item I",136,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 136, Parágrafo único, item II",136,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 136, Parágrafo único, item IV",136,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 136, Parágrafo único, item VI",136,sede_diretorias,SEDE_V4
+ENT-SOC-034,"Art. 136, Parágrafo único, item VIII",136,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 111, Parágrafo único, item I",111,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 111, Parágrafo único, item II",111,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 111, Parágrafo único, item III",111,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 112,112,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 112, Parágrafo único, item III",112,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 112, Parágrafo único, item IV",112,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 113,113,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 113, Parágrafo único, item II",113,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 113, Parágrafo único, item III",113,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 113, Parágrafo único, item IV",113,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 113, Parágrafo único, item V",113,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 113, Parágrafo único, item VI",113,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 113, Parágrafo único, item VII",113,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 114,114,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 114, Parágrafo único, item II",114,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 114, Parágrafo único, item III",114,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 114, Parágrafo único, item IV",114,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 114, Parágrafo único, item V",114,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 114, Parágrafo único, item VII",114,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 116,116,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 116, Parágrafo único, item II",116,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 116, Parágrafo único, item III",116,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 116, Parágrafo único, item IV",116,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 119,119,sede_diretorias,SEDE_V4
+ENT-SOC-035,Art. 90,90,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 90, Parágrafo único, item IV",90,sede_diretorias,SEDE_V4
+ENT-SOC-035,"Art. 90, Parágrafo único, item V",90,sede_diretorias,SEDE_V4
+ENT-SOC-036,"Art. 121, Parágrafo único, item VI",121,sede_diretorias,SEDE_V4
+ENT-SOC-036,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-036,"Art. 137, Parágrafo único, item VI",137,sede_diretorias,SEDE_V4
+ENT-SOC-036,Art. 140,140,sede_diretorias,SEDE_V4
+ENT-SOC-037,"Art. 121, Parágrafo único, item VI",121,sede_diretorias,SEDE_V4
+ENT-SOC-037,"Art. 121, Parágrafo único, item VIII",121,sede_diretorias,SEDE_V4
+ENT-SOC-037,"Art. 122, item I",122,sede_diretorias,SEDE_V4
+ENT-SOC-037,"Art. 122, item III",122,sede_diretorias,SEDE_V4
+ENT-SOC-037,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-037,"Art. 137, Parágrafo único, item VI",137,sede_diretorias,SEDE_V4
+ENT-SOC-037,Art. 140,140,sede_diretorias,SEDE_V4
+ENT-SOC-037,Art. 141,141,sede_diretorias,SEDE_V4
+ENT-SOC-038,Art. 33,33,sede_diretorias,SEDE_V4
+ENT-SOC-038,Art. 33,33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item I",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item I",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item II",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item II",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item III",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item III",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item V",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item V",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item VI",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item VI",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item VIII",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item VIII",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item X",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item X",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XI",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XI",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XII",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XII",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XIV",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XIV",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XIX",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XIX",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XV",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XV",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XVI",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 1º, item XVI",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 33, § 3º",33,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 33, § 3º",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,Art. 34,34,sede_diretorias,SEDE_V4
+ENT-SOC-038,Art. 34,34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 34, Parágrafo único, item I",34,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 34, Parágrafo único, item I",34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 34, Parágrafo único, item II",34,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 34, Parágrafo único, item II",34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 34, Parágrafo único, item XV",34,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 34, Parágrafo único, item XV",34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-038,"Art. 68, Parágrafo único, item XVI",68,sede_diretorias,SEDE_V4
+ENT-SOC-038,"Art. 68, Parágrafo único, item XVI",68,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-039,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-039,"Art. 111, Parágrafo único, item I",111,sede_diretorias,SEDE_V4
+ENT-SOC-039,Art. 117,117,sede_diretorias,SEDE_V4
+ENT-SOC-039,"Art. 117, Parágrafo único, item I",117,sede_diretorias,SEDE_V4
+ENT-SOC-039,"Art. 117, Parágrafo único, item II",117,sede_diretorias,SEDE_V4
+ENT-SOC-039,"Art. 117, Parágrafo único, item III",117,sede_diretorias,SEDE_V4
+ENT-SOC-039,"Art. 117, Parágrafo único, item IV",117,sede_diretorias,SEDE_V4
+ENT-SOC-042,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-042,Art. 118,118,sede_diretorias,SEDE_V4
+ENT-SOC-042,"Art. 118, § 1º, item V",118,sede_diretorias,SEDE_V4
+ENT-SOC-043,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-043,"Art. 111, Parágrafo único, item II",111,sede_diretorias,SEDE_V4
+ENT-SOC-043,Art. 118,118,sede_diretorias,SEDE_V4
+ENT-SOC-044,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
+ENT-SOC-044,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
+ENT-SOC-049,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-049,Art. 140,140,sede_diretorias,SEDE_V4
+ENT-SOC-049,Art. 141,141,sede_diretorias,SEDE_V4
+ENT-SOC-049,"Art. 141, Parágrafo único, item I",141,sede_diretorias,SEDE_V4
+ENT-SOC-049,"Art. 141, Parágrafo único, item III",141,sede_diretorias,SEDE_V4
+ENT-SOC-051,"Art. 18, § 1º, item VII",18,uc_ngi_bases,UC_V5
+ENT-SOC-051,"Art. 19, § 1º, item VII",19,uc_ngi_bases,UC_V5
+ENT-SOC-052,Art. 130,130,sede_diretorias,SEDE_V4
+ENT-SOC-052,Art. 131,131,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 131, Parágrafo único, item VII",131,sede_diretorias,SEDE_V4
+ENT-SOC-052,Art. 132,132,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 132, Parágrafo único, item I",132,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 132, Parágrafo único, item II",132,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 132, Parágrafo único, item III",132,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 132, Parágrafo único, item IV",132,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 132, Parágrafo único, item V",132,sede_diretorias,SEDE_V4
+ENT-SOC-052,"Art. 132, Parágrafo único, item VI",132,sede_diretorias,SEDE_V4
+ENT-SOC-053,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-053,"Art. 111, Parágrafo único, item II",111,sede_diretorias,SEDE_V4
+ENT-SOC-053,Art. 117,117,sede_diretorias,SEDE_V4
+ENT-SOC-053,"Art. 117, Parágrafo único, item IV",117,sede_diretorias,SEDE_V4
+ENT-SOC-054,Art. 33,33,sede_diretorias,SEDE_V4
+ENT-SOC-054,Art. 33,33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item I",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item I",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item IV",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item IV",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item VIII",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item VIII",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item X",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item X",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XI",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XI",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XII",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XII",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XIV",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XIV",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XIX",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XIX",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XV",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XV",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XVI",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 1º, item XVI",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 33, § 3º",33,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 33, § 3º",33,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,Art. 34,34,sede_diretorias,SEDE_V4
+ENT-SOC-054,Art. 34,34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 34, Parágrafo único, item I",34,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 34, Parágrafo único, item I",34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 34, Parágrafo único, item II",34,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 34, Parágrafo único, item II",34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 34, Parágrafo único, item XV",34,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 34, Parágrafo único, item XV",34,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-054,"Art. 68, Parágrafo único, item XVI",68,sede_diretorias,SEDE_V4
+ENT-SOC-054,"Art. 68, Parágrafo único, item XVI",68,sede_presidencia_seccionais,SEDE_V4
+ENT-SOC-057,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
+ENT-SOC-057,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
+ENT-SOC-058,"Art. 18, § 1º, item VII",18,uc_ngi_bases,UC_V5
+ENT-SOC-058,"Art. 19, § 1º, item VII",19,uc_ngi_bases,UC_V5
+ENT-SOC-059,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
+ENT-SOC-059,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
+ENT-SOC-063,"Art. 121, Parágrafo único, item VI",121,sede_diretorias,SEDE_V4
+ENT-SOC-063,Art. 137,137,sede_diretorias,SEDE_V4
+ENT-SOC-063,"Art. 137, Parágrafo único, item VI",137,sede_diretorias,SEDE_V4
+ENT-SOC-063,Art. 142,142,sede_diretorias,SEDE_V4
+ENT-SOC-063,"Art. 142, Parágrafo único, item I",142,sede_diretorias,SEDE_V4
+ENT-SOC-063,"Art. 142, Parágrafo único, item IV",142,sede_diretorias,SEDE_V4
+ENT-SOC-064,Art. 111,111,sede_diretorias,SEDE_V4
+ENT-SOC-064,"Art. 111, Parágrafo único, item II",111,sede_diretorias,SEDE_V4
+ENT-SOC-064,Art. 113,113,sede_diretorias,SEDE_V4
+ENT-SOC-064,"Art. 113, Parágrafo único, item V",113,sede_diretorias,SEDE_V4
+ENT-SOC-064,"Art. 113, Parágrafo único, item VI",113,sede_diretorias,SEDE_V4
+ENT-SOC-064,Art. 115,115,sede_diretorias,SEDE_V4
+ENT-SOC-064,"Art. 115, Parágrafo único, item II",115,sede_diretorias,SEDE_V4
+ENT-TIC-003,"Art. 68, Parágrafo único, item XV",68,sede_diretorias,SEDE_V4
+ENT-TIC-003,"Art. 68, Parágrafo único, item XVIII",68,sede_diretorias,SEDE_V4
+ENT-TIC-004,Art. 40,40,sede_diretorias,SEDE_V4
+ENT-TIC-004,Art. 40,40,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-004,Art. 41,41,sede_diretorias,SEDE_V4
+ENT-TIC-004,Art. 41,41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-004,"Art. 41, Parágrafo único, item III",41,sede_diretorias,SEDE_V4
+ENT-TIC-004,"Art. 41, Parágrafo único, item III",41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-004,"Art. 41, Parágrafo único, item V",41,sede_diretorias,SEDE_V4
+ENT-TIC-004,"Art. 41, Parágrafo único, item V",41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-005,Art. 40,40,sede_diretorias,SEDE_V4
+ENT-TIC-005,Art. 40,40,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-005,"Art. 40, Parágrafo único, item VI",40,sede_diretorias,SEDE_V4
+ENT-TIC-005,"Art. 40, Parágrafo único, item VI",40,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-005,Art. 41,41,sede_diretorias,SEDE_V4
+ENT-TIC-005,Art. 41,41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-005,"Art. 41, Parágrafo único, item VI",41,sede_diretorias,SEDE_V4
+ENT-TIC-005,"Art. 41, Parágrafo único, item VI",41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-006,"Art. 42, Parágrafo único, item II",42,sede_diretorias,SEDE_V4
+ENT-TIC-006,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-007,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-007,"Art. 67, Parágrafo único, item III",67,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item III",5,acadebio,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item III",5,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item III",5,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item V",5,acadebio,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item V",5,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item V",5,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VI",5,acadebio,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VI",5,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VI",5,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VII",5,acadebio,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VII",5,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VIII",5,acadebio,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VIII",5,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 5º, Parágrafo único, item VIII",5,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-008,"Art. 6º, Parágrafo único, item III",6,acadebio,SEDE_V4
+ENT-TIC-008,"Art. 6º, Parágrafo único, item III",6,sede_diretorias,SEDE_V4
+ENT-TIC-008,"Art. 6º, Parágrafo único, item III",6,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-009,Art. 40,40,sede_diretorias,SEDE_V4
+ENT-TIC-009,Art. 40,40,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-009,"Art. 41, Parágrafo único, item III",41,sede_diretorias,SEDE_V4
+ENT-TIC-009,"Art. 41, Parágrafo único, item III",41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-009,"Art. 41, Parágrafo único, item IV",41,sede_diretorias,SEDE_V4
+ENT-TIC-009,"Art. 41, Parágrafo único, item IV",41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-010,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-010,Art. 70,70,sede_diretorias,SEDE_V4
+ENT-TIC-012,"Art. 18, § 1º, item X",18,uc_ngi_bases,UC_V5
+ENT-TIC-012,"Art. 19, § 1º, item X",19,uc_ngi_bases,UC_V5
+ENT-TIC-012,Art. 40,40,sede_diretorias,SEDE_V4
+ENT-TIC-012,Art. 40,40,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-012,"Art. 40, Parágrafo único, item V",40,sede_diretorias,SEDE_V4
+ENT-TIC-012,"Art. 40, Parágrafo único, item V",40,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-012,"Art. 41, Parágrafo único, item IV",41,sede_diretorias,SEDE_V4
+ENT-TIC-012,"Art. 41, Parágrafo único, item IV",41,sede_presidencia_seccionais,SEDE_V4
+ENT-TIC-020,"Art. 42, Parágrafo único, item II",42,sede_diretorias,SEDE_V4
+ENT-TIC-020,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 67, Parágrafo único, item IX",67,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 67, Parágrafo único, item XIV",67,sede_diretorias,SEDE_V4
+ENT-TIC-020,Art. 68,68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item II",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item IV",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item V",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item VI",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item X",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item XI",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item XIII",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item XIX",68,sede_diretorias,SEDE_V4
+ENT-TIC-020,"Art. 68, Parágrafo único, item XVII",68,sede_diretorias,SEDE_V4
+ENT-TIC-021,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-TIC-021,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-022,"Art. 42, Parágrafo único, item II",42,sede_diretorias,SEDE_V4
+ENT-TIC-022,"Art. 42, Parágrafo único, item III",42,sede_diretorias,SEDE_V4
+ENT-TIC-022,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-022,"Art. 67, Parágrafo único, item VIII",67,sede_diretorias,SEDE_V4
+ENT-TIC-022,"Art. 67, Parágrafo único, item XIV",67,sede_diretorias,SEDE_V4
+ENT-TIC-027,"Art. 42, Parágrafo único, item III",42,sede_diretorias,SEDE_V4
+ENT-TIC-027,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-027,"Art. 67, Parágrafo único, item I",67,sede_diretorias,SEDE_V4
+ENT-TIC-027,"Art. 67, Parágrafo único, item II",67,sede_diretorias,SEDE_V4
+ENT-TIC-027,"Art. 67, Parágrafo único, item VIII",67,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 42, Parágrafo único, item I",42,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 42, Parágrafo único, item VI",42,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 42, Parágrafo único, item VII",42,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 42, Parágrafo único, item VIII",42,sede_diretorias,SEDE_V4
+ENT-TIC-028,Art. 67,67,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 67, Parágrafo único, item II",67,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 67, Parágrafo único, item XIV",67,sede_diretorias,SEDE_V4
+ENT-TIC-028,Art. 70,70,sede_diretorias,SEDE_V4
+ENT-TIC-028,"Art. 70, Parágrafo único, item I",70,sede_diretorias,SEDE_V4

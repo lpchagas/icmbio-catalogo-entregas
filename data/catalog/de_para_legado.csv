@@ -1,0 +1,685 @@
+﻿bloco,codigo_legado,familia_legada,nome_legado,id_entrega_mestre,observacao
+SEDE_V4,SED-ADM-001,Gestão administrativa,"Documento ou processo institucional organizado, classificado e arquivado",ENT-ADM-028,RI; CV; DFT
+SEDE_V4,SED-ADM-002,Gestão administrativa,Instrumento de gestão documental e arquivística elaborado ou atualizado,ENT-ADM-039,RI; CV
+SEDE_V4,SED-REL-001,"Relações institucionais, federativas e internacionais",Demanda parlamentar instruída ou respondida,ENT-GOV-011,RI; CV; DFT
+SEDE_V4,SED-REL-002,"Relações institucionais, federativas e internacionais",Agenda ou manifestação institucional internacional conduzida,ENT-GOV-003,RI; CV; DFT
+SEDE_V4,SED-REL-003,"Relações institucionais, federativas e internacionais",Instrumento de cooperação internacional elaborado ou acompanhado,ENT-GOV-020,RI; CV; DFT
+SEDE_V4,SED-REL-004,"Relações institucionais, federativas e internacionais","Articulação institucional, federativa ou interinstitucional realizada com encaminhamentos registrados",ENT-GOV-004,RI; CV; DFT
+SEDE_V4,SED-ACO-001,Avaliação e controle,Demanda judicial instruída ou subsidiada,ENT-GOV-010,CV; DFT
+SEDE_V4,SED-ACO-002,Avaliação e controle,Procedimento correcional ou disciplinar instruído ou concluído,ENT-GOV-032,RI; CV; DFT
+SEDE_V4,SED-ACO-003,Avaliação e controle,Ação de prevenção e orientação correcional realizada,ENT-GOV-001,RI; CV; DFT
+SEDE_V4,SED-ACO-004,Avaliação e controle,"Serviço de auditoria, avaliação ou consultoria realizado",ENT-GOV-043,RI; CV; DFT
+SEDE_V4,SED-ACO-005,Avaliação e controle,Recomendação de auditoria ou de órgão de controle monitorada,ENT-GOV-040,RI; CV; DFT
+SEDE_V4,SED-ACO-006,Avaliação e controle,Plano ou relatório anual de auditoria elaborado,ENT-GOV-030,RI; CV; DFT
+SEDE_V4,SED-ACO-007,Avaliação e controle,Instrumento de integridade elaborado ou atualizado,ENT-GOV-023,RI; CV; DFT
+SEDE_V4,SED-ACO-008,Avaliação e controle,Ação ou risco de integridade monitorado,ENT-GOV-002,RI; CV; DFT
+SEDE_V4,SED-ACO-009,Avaliação e controle,Consulta ou procedimento sobre gestão da ética instruído,ENT-GOV-008,RI; CV
+SEDE_V4,SED-ACO-010,Avaliação e controle,Plano de trabalho da gestão da ética elaborado,ENT-GOV-029,RI; CV
+SEDE_V4,SED-ACO-011,Avaliação e controle,Cumprimento do plano de trabalho da gestão da ética monitorado,ENT-GOV-009,RI; CV
+SEDE_V4,SED-PCS-001,Participação e controle social,Manifestação de ouvidoria ou pedido de acesso à informação tratado,ENT-SOC-038,RI; CV; DFT
+SEDE_V4,SED-PCS-002,Participação e controle social,Relatório ou informação gerencial de ouvidoria e transparência produzido,ENT-SOC-054,RI; CV; DFT
+SEDE_V4,SED-GOV-001,Governança e gestão estratégica,"Processo organizacional mapeado, modelado ou atualizado",ENT-GOV-033,RI; CV; DFT
+SEDE_V4,SED-GOV-002,Governança e gestão estratégica,Desempenho de processo organizacional monitorado ou avaliado,ENT-GOV-013,RI; CV; DFT
+SEDE_V4,SED-GOV-003,Governança e gestão estratégica,Instrumento de gestão de riscos elaborado ou atualizado,ENT-GOV-021,RI; CV; DFT
+SEDE_V4,SED-GOV-004,Governança e gestão estratégica,Risco institucional e medida de tratamento monitorados,ENT-GOV-042,RI; CV; DFT
+SEDE_V4,SED-GOV-005,Governança e gestão estratégica,Instrumento de planejamento estratégico elaborado ou atualizado,ENT-GOV-025,RI; CV; DFT
+SEDE_V4,SED-GOV-006,Governança e gestão estratégica,"Indicador, meta ou iniciativa estratégica monitorado e avaliado",ENT-GOV-015,RI; CV; DFT
+SEDE_V4,SED-GOV-007,Governança e gestão estratégica,Produto de conhecimento ou informação institucional sistematizado e disponibilizado,ENT-GOV-034,RI; CV; DFT
+SEDE_V4,SED-GOV-008,Governança e gestão estratégica,Instrumento de governança de dados e informação elaborado ou atualizado,ENT-GOV-022,RI; CV; DFT
+SEDE_V4,SED-GOV-009,Governança e gestão estratégica,Proposta de modernização da estrutura ou do modelo de gestão institucional elaborada,ENT-GOV-039,RI; CV; DFT
+SEDE_V4,SED-GOV-010,Governança e gestão estratégica,Ato ou instrumento de organização institucional elaborado ou atualizado,ENT-GOV-006,RI; CV; DFT
+SEDE_V4,SED-GOV-011,Governança e gestão estratégica,"Solução de inovação, dados ou transformação digital desenvolvida ou implementada",ENT-GOV-044,RI; CV; DFT
+SEDE_V4,SED-GOV-012,Governança e gestão estratégica,Iniciativa de inovação ou transformação digital monitorada e avaliada,ENT-GOV-019,RI; CV; DFT
+SEDE_V4,SED-COM-001,Comunicação institucional,Conteúdo ou campanha de comunicação interna produzido e divulgado,ENT-TIC-004,RI; CV; DFT
+SEDE_V4,SED-COM-002,Comunicação institucional,"Conteúdo publicitário, audiovisual ou de mídia institucional produzido e divulgado",ENT-TIC-005,RI; CV; DFT
+SEDE_V4,SED-COM-003,Comunicação institucional,Demanda de imprensa atendida ou conteúdo jornalístico produzido,ENT-TIC-009,RI; CV; DFT
+SEDE_V4,SED-COM-004,Comunicação institucional,Evento institucional organizado ou apoiado,ENT-TIC-012,RI; CV; DFT
+SEDE_V4,SED-REX-001,Planejamento e gestão de recursos externos,"Projeto, parceria ou instrumento de cooperação institucional estruturado e formalizado",ENT-FIN-031,RI; CV; DFT
+SEDE_V4,SED-REX-002,Planejamento e gestão de recursos externos,"Projeto, parceria ou instrumento de cooperação institucional monitorado",ENT-FIN-032,RI; CV; DFT
+SEDE_V4,SED-REX-003,Planejamento e gestão de recursos externos,Instrumento ou demanda relacionada a fundação de apoio à pesquisa analisado e acompanhado,ENT-FIN-021,RI; CV; DFT
+SEDE_V4,SED-REX-004,Planejamento e gestão de recursos externos,Destinação ou instrumento de compensação ambiental aprovado ou formalizado,ENT-FIN-008,RI; CV; DFT
+SEDE_V4,SED-REX-005,Planejamento e gestão de recursos externos,Execução física ou financeira da compensação ambiental monitorada,ENT-FIN-014,RI; CV; DFT
+SEDE_V4,SED-REX-006,Planejamento e gestão de recursos externos,Efetividade de gestão de unidade de conservação avaliada,ENT-FIN-009,RI; CV; DFT
+SEDE_V4,SED-REX-007,Planejamento e gestão de recursos externos,Planejamento financeiro e territorial integrado elaborado ou atualizado,ENT-FIN-024,RI; CV; DFT
+SEDE_V4,SED-REX-008,Planejamento e gestão de recursos externos,Execução do planejamento financeiro e territorial monitorada,ENT-FIN-010,RI; CV
+SEDE_V4,SED-REX-009,Planejamento e gestão de recursos externos,Projeto ou instrumento de conversão de multas estruturado e aprovado,ENT-FIN-030,RI; CV; DFT
+SEDE_V4,SED-REX-010,Planejamento e gestão de recursos externos,Projeto de conversão de multas monitorado,ENT-FIN-029,RI; CV
+SEDE_V4,SED-GEP-001,Carreira e gestão estratégica de pessoas,Dimensionamento ou planejamento da força de trabalho realizado,ENT-PES-026,RI; CV
+SEDE_V4,SED-GEP-002,Carreira e gestão estratégica de pessoas,Instrumento de gestão da força de trabalho elaborado ou atualizado,ENT-PES-035,RI; CV
+SEDE_V4,SED-GEP-003,Carreira e gestão estratégica de pessoas,"Demanda de benefício, saúde ou qualidade de vida no trabalho analisada e processada",ENT-PES-023,RI; CV; DFT
+SEDE_V4,SED-GEP-004,Carreira e gestão estratégica de pessoas,Ação de promoção da saúde e qualidade de vida no trabalho realizada,ENT-PES-009,RI; CV; DFT
+SEDE_V4,SED-GEP-005,Carreira e gestão estratégica de pessoas,"Processo de carreira, progressão ou desempenho funcional analisado e processado",ENT-PES-053,RI; CV; DFT
+SEDE_V4,SED-GEP-006,Carreira e gestão estratégica de pessoas,Instrumento de gestão de carreira e desempenho elaborado ou atualizado,ENT-PES-036,RI; CV
+SEDE_V4,SED-GEP-007,Carreira e gestão estratégica de pessoas,Competências organizacionais ou profissionais mapeadas e avaliadas,ENT-PES-020,RI; CV; DFT
+SEDE_V4,SED-GEP-008,Carreira e gestão estratégica de pessoas,Ação de desenvolvimento de competências realizada,ENT-PES-002,RI; CV
+SEDE_V4,SED-GEP-009,Carreira e gestão estratégica de pessoas,"Ato, cadastro ou ocorrência funcional analisado, registrado ou atualizado",ENT-PES-016,RI; CV; DFT
+SEDE_V4,SED-GEP-010,Carreira e gestão estratégica de pessoas,"Folha, pagamento ou obrigação de pessoal processado e conferido",ENT-PES-030,RI; CV; DFT
+SEDE_V4,SED-GEP-011,Carreira e gestão estratégica de pessoas,"Seleção, contratação ou gestão de agente temporário ambiental processada",ENT-PES-061,RI; CV
+SEDE_V4,SED-GEP-012,Carreira e gestão estratégica de pessoas,"Plano, trilha ou solução de desenvolvimento de pessoas elaborado ou atualizado",ENT-PES-051,RI; CV; DFT
+SEDE_V4,SED-GEP-013,Carreira e gestão estratégica de pessoas,Ação de capacitação ou desenvolvimento de pessoas realizada,ENT-PES-001,RI; CV; DFT
+SEDE_V4,SED-GEP-014,Carreira e gestão estratégica de pessoas,Política ou ação de desenvolvimento de pessoas monitorada e avaliada,ENT-PES-052,RI; CV
+SEDE_V4,SED-CPT-001,Criação e planejamento territorial de UCs,"Estudo ou proposta de criação, ampliação, recategorização ou alteração de limites de unidade de conservação elaborado",ENT-PLG-010,RI; CV; DFT
+SEDE_V4,SED-CPT-002,Criação e planejamento territorial de UCs,Planejamento temático ou específico de unidade de conservação articulado e monitorado,ENT-PLG-023,RI; CV; DFT
+SEDE_V4,SED-CPT-003,Criação e planejamento territorial de UCs,"Plano de Manejo de unidade de conservação elaborado, revisado ou atualizado",ENT-PLG-024,RI; CV; DFT
+SEDE_V4,SED-CPT-004,Criação e planejamento territorial de UCs,Zona de amortecimento de unidade de conservação delimitada ou normatizada,ENT-PLG-034,RI; CV; DFT
+SEDE_V4,SED-CPT-005,Criação e planejamento territorial de UCs,Instrumento de conectividade ou gestão territorial integrada elaborado ou reconhecido,ENT-PLG-019,RI; CV; DFT
+SEDE_V4,SED-CPT-006,Criação e planejamento territorial de UCs,Mecanismo de valorização ou reconhecimento nacional ou internacional de unidade de conservação obtido ou mantido,ENT-PLG-020,RI; CV
+SEDE_V4,SED-CPT-007,Criação e planejamento territorial de UCs,Análise de sobreposição territorial ou interesse concorrente em unidade de conservação elaborada,ENT-PLG-005,RI; CV; DFT
+SEDE_V4,SED-PRO-001,Proteção,Produto de monitoramento geoespacial da proteção ambiental elaborado e disponibilizado,ENT-PRO-026,RI; CV; DFT
+SEDE_V4,SED-PRO-002,Proteção,Operação ou missão aérea institucional planejada e apoiada,ENT-PRO-020,RI; CV; DFT
+SEDE_V4,SED-PRO-003,Proteção,"Instrumento, ação ou operação de fiscalização ambiental planejado, elaborado ou atualizado",ENT-PRO-013,RI; CV; DFT
+SEDE_V4,SED-PRO-004,Proteção,Ação ou operação de fiscalização ambiental executada ou apoiada,ENT-PRO-004,RI; CV; DFT
+SEDE_V4,SED-PRO-005,Proteção,Resultado ou execução de fiscalização ambiental monitorado e avaliado,ENT-PRO-028,RI; CV; DFT
+SEDE_V4,SED-PRO-006,Proteção,Produto de inteligência ambiental elaborado e difundido,ENT-PRO-025,RI; CV; DFT
+SEDE_V4,SED-PRO-007,Proteção,Processo de apuração de infração ambiental instruído ou julgado,ENT-PRO-024,RI; CV; DFT
+SEDE_V4,SED-PRO-008,Proteção,Desempenho ou passivo da apuração de infrações ambientais monitorado,ENT-PRO-007,RI; CV; DFT
+SEDE_V4,SED-PRO-009,Proteção,"Plano de Manejo Integrado do Fogo elaborado, revisado ou atualizado",ENT-PRO-022,RI; CV; DFT
+SEDE_V4,SED-PRO-010,Proteção,"Ação de prevenção, manejo ou combate ao fogo apoiada ou executada",ENT-PRO-001,RI; CV; DFT
+SEDE_V4,SED-PRO-011,Proteção,Ocorrência e resultado do manejo integrado do fogo monitorados e avaliados,ENT-PRO-018,RI; CV; DFT
+SEDE_V4,SED-VIS-001,Visitação,Instrumento ou estratégia de planejamento da visitação elaborado ou atualizado,ENT-SOC-035,RI; CV; DFT
+SEDE_V4,SED-VIS-002,Visitação,"Estrutura, serviço ou experiência de visitação qualificada e disponibilizada",ENT-SOC-022,RI; CV
+SEDE_V4,SED-VIS-003,Visitação,Instrumento de delegação de serviço de apoio à visitação estruturado ou contratado,ENT-SOC-031,RI; CV; DFT
+SEDE_V4,SED-VIS-004,Visitação,"Visitação, serviço delegado ou experiência do visitante monitorados e avaliados",ENT-SOC-064,RI; CV; DFT
+SEDE_V4,SED-BEC-001,Bioeconomia,"Mecanismo, projeto ou instrumento de serviços ambientais estruturado",ENT-SOC-039,RI; CV; DFT
+SEDE_V4,SED-BEC-002,Bioeconomia,Projeto ou mecanismo de serviços ambientais monitorado e avaliado,ENT-SOC-053,RI; CV
+SEDE_V4,SED-BEC-003,Bioeconomia,Negócio florestal em unidade de conservação estruturado ou contratado,ENT-SOC-042,RI; CV
+SEDE_V4,SED-BEC-004,Bioeconomia,Negócio florestal em unidade de conservação monitorado e avaliado,ENT-SOC-043,RI; CV; DFT
+SEDE_V4,SED-TER-001,Consolidação territorial das UCs,Ação de demarcação ou sinalização de limite de unidade de conservação executada ou apoiada,ENT-PLG-001,RI; CV; DFT
+SEDE_V4,SED-TER-002,Consolidação territorial das UCs,"Informação, análise ou base de dados fundiários de unidade de conservação produzida ou atualizada",ENT-PLG-013,RI; CV; DFT
+SEDE_V4,SED-TER-003,Consolidação territorial das UCs,Processo de desapropriação ou indenização de imóvel em unidade de conservação instruído,ENT-PLG-025,RI; CV; DFT
+SEDE_V4,SED-TER-004,Consolidação territorial das UCs,Processo de incorporação não onerosa de imóvel ou terra pública em unidade de conservação instruído ou concluído,ENT-PLG-026,RI; CV; DFT
+SEDE_V4,SED-SOC-001,Gestão Socioambiental,"Conselho de unidade de conservação criado, renovado ou formalizado",ENT-SOC-018,RI; CV
+SEDE_V4,SED-SOC-002,Gestão Socioambiental,Ação de fortalecimento ou apoio ao funcionamento de conselho realizada,ENT-SOC-002,RI; CV; DFT
+SEDE_V4,SED-SOC-003,Gestão Socioambiental,"Programa, edital ou instrumento de voluntariado elaborado ou atualizado",ENT-SOC-052,RI; CV; DFT
+SEDE_V4,SED-SOC-004,Gestão Socioambiental,"Ação ou ciclo de voluntariado apoiado, executado ou avaliado",ENT-SOC-004,RI; CV
+SEDE_V4,SED-SOC-005,Gestão Socioambiental,Caracterização de povos e comunidades tradicionais elaborada ou atualizada,ENT-SOC-015,RI; CV; DFT
+SEDE_V4,SED-SOC-006,Gestão Socioambiental,Acordo ou instrumento de compatibilização de direitos em território sobreposto elaborado ou atualizado,ENT-SOC-008,RI; CV; DFT
+SEDE_V4,SED-SOC-007,Gestão Socioambiental,Acordo ou direito em território sobreposto monitorado e acompanhado,ENT-SOC-007,RI; CV
+SEDE_V4,SED-SOC-008,Gestão Socioambiental,"Instrumento, material ou estratégia de educação ambiental elaborado",ENT-SOC-034,RI; CV; DFT
+SEDE_V4,SED-SOC-009,Gestão Socioambiental,Ação de educação ambiental na gestão da biodiversidade realizada,ENT-SOC-001,RI; CV; DFT
+SEDE_V4,SED-PCT-001,Políticas públicas para povos e comun. tradicionais,Cadastro ou base de informações sobre famílias beneficiárias atualizado e qualificado,ENT-SOC-013,RI; CV; DFT
+SEDE_V4,SED-PCT-002,Políticas públicas para povos e comun. tradicionais,Iniciativa de articulação de política pública para povos e comunidades tradicionais estruturada ou implementada,ENT-SOC-028,RI; CV; DFT
+SEDE_V4,SED-ESB-001,Economias da Sociobiodiversidade,"Estratégia, projeto ou parceria de inclusão social e produtiva estruturado",ENT-SOC-020,RI; CV; DFT
+SEDE_V4,SED-ESB-002,Economias da Sociobiodiversidade,Ação de inclusão social e produtiva apoiada ou executada,ENT-SOC-003,RI; CV; DFT
+SEDE_V4,SED-ESB-003,Economias da Sociobiodiversidade,Instrumento de manejo e uso sustentável da sociobiodiversidade elaborado ou atualizado,ENT-SOC-032,RI; CV; DFT
+SEDE_V4,SED-ESB-004,Economias da Sociobiodiversidade,Manejo e uso da sociobiodiversidade monitorado e avaliado,ENT-SOC-036,RI; CV; DFT
+SEDE_V4,SED-ESB-005,Economias da Sociobiodiversidade,Plano ou projeto de manejo florestal comunitário elaborado ou aprovado,ENT-SOC-049,RI; CV; DFT
+SEDE_V4,SED-ESB-006,Economias da Sociobiodiversidade,Manejo florestal comunitário monitorado e avaliado,ENT-SOC-037,RI; CV; DFT
+SEDE_V4,SED-ESB-007,Economias da Sociobiodiversidade,Instrumento de ordenamento ou manejo da pesca artesanal elaborado ou atualizado,ENT-SOC-033,RI; CV; DFT
+SEDE_V4,SED-ESB-008,Economias da Sociobiodiversidade,Cadeia produtiva ou iniciativa de fortalecimento da pesca artesanal estruturada,ENT-SOC-014,RI; CV
+SEDE_V4,SED-ESB-009,Economias da Sociobiodiversidade,Uso de recursos pesqueiros ou atividade de pesca artesanal monitorado,ENT-SOC-063,RI; CV
+SEDE_V4,SED-CON-001,Estratégias para conservação de espécies e habitats,"Avaliação do risco de extinção de espécie da fauna elaborada, revisada ou publicada",ENT-CON-007,RI; CV; DFT
+SEDE_V4,SED-CON-002,Estratégias para conservação de espécies e habitats,"Plano de Ação Nacional para conservação de espécies ameaçadas elaborado, revisado ou publicado",ENT-CON-026,RI; CV; DFT
+SEDE_V4,SED-CON-003,Estratégias para conservação de espécies e habitats,Implementação de Plano de Ação Nacional monitorada e avaliada,ENT-CON-012,RI; CV
+SEDE_V4,SED-CON-004,Estratégias para conservação de espécies e habitats,Programa de manejo populacional de espécie ameaçada elaborado ou atualizado,ENT-CON-032,RI; CV
+SEDE_V4,SED-CON-005,Estratégias para conservação de espécies e habitats,Programa de manejo populacional de espécie ameaçada monitorado e avaliado,ENT-CON-033,RI; CV
+SEDE_V4,SED-CON-006,Estratégias para conservação de espécies e habitats,Análise ou planejamento para redução de impacto sobre a biodiversidade elaborado,ENT-CON-005,RI; CV; DFT
+SEDE_V4,SED-CON-007,Estratégias para conservação de espécies e habitats,Plano ou protocolo de manejo de espécie exótica invasora elaborado ou atualizado,ENT-CON-029,RI; CV; DFT
+SEDE_V4,SED-CON-008,Estratégias para conservação de espécies e habitats,"Ação de prevenção, controle ou erradicação de espécie exótica invasora apoiada ou executada",ENT-CON-003,RI; CV; DFT
+SEDE_V4,SED-CON-009,Estratégias para conservação de espécies e habitats,Ocorrência ou manejo de espécie exótica invasora monitorado e avaliado,ENT-CON-020,RI; CV; DFT
+SEDE_V4,SED-CON-010,Estratégias para conservação de espécies e habitats,"Plano, projeto ou protocolo de restauração ecológica elaborado ou aprovado",ENT-CON-030,RI; CV; DFT
+SEDE_V4,SED-CON-011,Estratégias para conservação de espécies e habitats,Ação de restauração ecológica apoiada ou executada,ENT-CON-004,RI; CV; DFT
+SEDE_V4,SED-CON-012,Estratégias para conservação de espécies e habitats,Área ou ação de restauração ecológica monitorada e avaliada,ENT-CON-006,RI; CV; DFT
+SEDE_V4,SED-IMP-001,Avaliação de impactos ambientais,"Base, sistema ou produto de informação para o licenciamento ambiental atualizado e disponibilizado",ENT-IMP-003,RI; CV; DFT
+SEDE_V4,SED-IMP-002,Avaliação de impactos ambientais,Análise ou estudo de impacto ambiental sobre unidade de conservação elaborado,ENT-IMP-001,RI; CV
+SEDE_V4,SED-IMP-003,Avaliação de impactos ambientais,Manifestação técnica em processo de licenciamento ambiental emitida,ENT-IMP-008,RI; CV; DFT
+SEDE_V4,SED-IMP-004,Avaliação de impactos ambientais,Autorização Direta ou manifestação técnica correlata instruída e emitida,ENT-IMP-002,RI; CV
+SEDE_V4,SED-PMB-001,Pesquisa e monitoramento da biodiversidade,"Autorização, licença ou demanda de pesquisa sobre biodiversidade analisada e processada",ENT-PCI-001,RI; CV; DFT
+SEDE_V4,SED-PMB-002,Pesquisa e monitoramento da biodiversidade,Produto ou base de informação científica sobre biodiversidade sistematizado e disponibilizado,ENT-PCI-041,RI; CV; DFT
+SEDE_V4,SED-PMB-003,Pesquisa e monitoramento da biodiversidade,"Solução, ativo ou instrumento de inovação tecnológica para conservação desenvolvido ou gerido",ENT-PCI-047,RI; CV; DFT
+SEDE_V4,SED-PMB-004,Pesquisa e monitoramento da biodiversidade,"Componente, protocolo ou instrumento do Programa Monitora estruturado ou atualizado",ENT-PCI-004,RI; CV; DFT
+SEDE_V4,SED-PMB-005,Pesquisa e monitoramento da biodiversidade,"Dados do Programa Monitora coletados, validados, analisados ou disponibilizados",ENT-PCI-007,RI; CV; DFT
+SEDE_V4,SED-PMB-006,Pesquisa e monitoramento da biodiversidade,"Plano, protocolo ou instrumento de prevenção e resposta a emergência climática ou epizootia elaborado",ENT-PCI-040,RI; CV; DFT
+SEDE_V4,SED-PMB-007,Pesquisa e monitoramento da biodiversidade,Resposta a emergência climática ou epizootia coordenada ou apoiada,ENT-PCI-042,RI; CV; DFT
+SEDE_V4,SED-PMB-008,Pesquisa e monitoramento da biodiversidade,"Evento, risco ou resposta a emergência climática ou epizootia monitorado",ENT-PCI-014,RI; CV; DFT
+SEDE_V4,SED-TIC-001,Tecnologia da informação,Infraestrutura ou serviço de TI mantido e disponibilizado,ENT-TIC-020,RI; CV; DFT
+SEDE_V4,SED-TIC-002,Tecnologia da informação,Chamado ou incidente de infraestrutura e suporte de TI atendido,ENT-TIC-003,RI; CV; DFT
+SEDE_V4,SED-TIC-003,Tecnologia da informação,"Solução ou sistema digital desenvolvido, implantado ou evoluído",ENT-TIC-028,RI; CV; DFT
+SEDE_V4,SED-TIC-004,Tecnologia da informação,Demanda de manutenção ou suporte a solução digital atendida,ENT-TIC-010,RI; CV
+SEDE_V4,SED-TIC-005,Tecnologia da informação,"Instrumento de governança, planejamento ou segurança de TI elaborado ou atualizado",ENT-TIC-022,RI; CV; DFT
+SEDE_V4,SED-TIC-006,Tecnologia da informação,"Risco, serviço ou desempenho estratégico de TI monitorado",ENT-TIC-027,RI; CV; DFT
+SEDE_V4,SED-TIC-007,Tecnologia da informação,"Iniciativa de inovação, dados ou transformação digital apoiada e implementada",ENT-TIC-021,RI; CV; DFT
+SEDE_V4,SED-TIC-008,Tecnologia da informação,"Contratação ou aquisição de TI planejada, instruída ou concluída",ENT-TIC-006,RI; CV; DFT
+SEDE_V4,SED-TIC-009,Tecnologia da informação,Contrato de TI fiscalizado e monitorado,ENT-TIC-007,RI; CV; DFT
+SEDE_V4,SED-ADM-003,Gestão administrativa,"Bem patrimonial recebido, registrado, movimentado ou inventariado",ENT-ADM-015,RI; CV; DFT
+SEDE_V4,SED-ADM-004,Gestão administrativa,"Demanda de frota, transporte, combustível ou manutenção veicular atendida",ENT-ADM-024,RI; CV; DFT
+SEDE_V4,SED-ADM-005,Gestão administrativa,"Demanda logística de bens, serviços, viagens ou apoio operacional atendida",ENT-ADM-026,RI; CV; DFT
+SEDE_V4,SED-ADM-006,Gestão administrativa,"Projeto de engenharia ou arquitetura elaborado, analisado ou aprovado",ENT-ADM-054,RI; CV; DFT
+SEDE_V4,SED-ADM-007,Gestão administrativa,Obra ou serviço de engenharia executado ou recebido,ENT-ADM-043,RI; CV
+SEDE_V4,SED-ADM-008,Gestão administrativa,"Obra, serviço ou contrato de engenharia fiscalizado e monitorado",ENT-ADM-044,RI; CV; DFT
+SEDE_V4,SED-ADM-009,Gestão administrativa,"Contratação, licitação ou aquisição administrativa instruída e concluída",ENT-ADM-017,RI; CV; DFT
+SEDE_V4,SED-ADM-010,Gestão administrativa,Contrato administrativo fiscalizado e monitorado,ENT-ADM-018,RI; CV; DFT
+SEDE_V4,SED-ADM-011,Gestão administrativa,Convênio ou instrumento de parceria administrativa instruído e formalizado,ENT-ADM-022,RI; CV; DFT
+SEDE_V4,SED-FIN-001,Finanças e arrecadação,"Crédito ou receita institucional arrecadado, cobrado ou regularizado",ENT-FIN-006,RI; CV; DFT
+SEDE_V4,SED-FIN-002,Finanças e arrecadação,Certidão de débito ou regularidade fiscal emitida,ENT-FIN-002,RI; CV; DFT
+SEDE_V4,SED-FIN-003,Finanças e arrecadação,Proposta ou programação orçamentária elaborada e detalhada,ENT-FIN-033,RI; CV; DFT
+SEDE_V4,SED-FIN-004,Finanças e arrecadação,Execução orçamentária ou financeira processada,ENT-FIN-015,RI; CV; DFT
+SEDE_V4,SED-FIN-005,Finanças e arrecadação,Execução e disponibilidade orçamentária ou financeira monitorada,ENT-FIN-012,RI; CV; DFT
+SEDE_V4,SED-FIN-006,Finanças e arrecadação,"Registro, conciliação ou análise contábil realizado",ENT-FIN-034,RI; CV; DFT
+SEDE_V4,SED-FIN-007,Finanças e arrecadação,"Demonstração, nota ou relatório contábil elaborado",ENT-FIN-007,RI; CV; DFT
+SEDE_V4,SED-ATA-001,Assessoramento técnico e administrativo,Subsídio técnico ou administrativo para decisão institucional elaborado,ENT-GOV-045,RI
+SEDE_V4,SED-ATA-002,Assessoramento técnico e administrativo,"Orientação técnica, normativa ou metodológica elaborada ou atualizada",ENT-GOV-026,RI
+SEDE_V4,SED-GII-001,Gestão da informação institucional,Dados ou informações institucionais sistematizados e disponibilizados,ENT-TIC-008,RI
+SEDE_V4,SED-DIN-001,Desenvolvimento institucional,Capacitação técnica vinculada a processo organizacional realizada,ENT-GOV-007,RI
+SEDE_V4,SED-GOV-013,Governança e gestão estratégica,"Instrumento de melhoria regulatória elaborado, revisado ou atualizado",ENT-GOV-024,RI; DFT
+SEDE_V4,SED-GOV-014,Governança e gestão estratégica,Programa de Gestão e Desempenho ou Programa de Gestão para Resultados implementado,ENT-GOV-035,RI; DFT
+SEDE_V4,SED-GOV-015,Governança e gestão estratégica,Programa de Gestão e Desempenho ou Programa de Gestão para Resultados monitorado e avaliado,ENT-GOV-036,RI; DFT
+SEDE_V4,SED-REX-011,Planejamento e gestão de recursos externos,Planejamento ou orientação para gestão de recursos externos elaborado,ENT-FIN-025,RI
+CNPC_V4,ADM-001,"Administração, logística e apoio institucional",Contrato administrativo gerido ou fiscalizado,ENT-ADM-019,qtd_alocacoes=4
+CNPC_V4,ADM-002,"Administração, logística e apoio institucional",Gestão patrimonial da ACADEBio realizada,ENT-ADM-035,qtd_alocacoes=0
+CNPC_V4,ADM-003,"Administração, logística e apoio institucional",Logística de eventos da ACADEBio gerenciada,ENT-ADM-041,qtd_alocacoes=4
+CNPC_V4,ADM-004,"Administração, logística e apoio institucional","Gestão da frota, dos materiais e insumos e da manutenção predial da ACADEBio realizada",ENT-ADM-031,qtd_alocacoes=8
+CNPC_V4,CAP-001,Educação corporativa e desenvolvimento de pessoas,Trilha de aprendizagem para capacitação de servidores elaborada ou atualizada,ENT-PES-070,qtd_alocacoes=5
+CNPC_V4,CMP-001,Avaliação de impactos e licenciamento ambiental,Subsídio técnico-científico à definição de medida compensatória por impacto ao patrimônio espeleológico prestado,ENT-IMP-016,qtd_alocacoes=0
+CNPC_V4,CON-001,"Conservação, manejo e recuperação da biodiversidade",Subsídio técnico-científico à prevenção ou solução de conflito socioambiental prestado,ENT-CON-042,qtd_alocacoes=1
+CNPC_V4,DOC-001,"Assessoramento técnico, normativo e autorizações",Guia de Licenciamento para Áreas de Ocorrência de Tartarugas Marinhas atualizado,ENT-IMP-004,qtd_alocacoes=0
+CNPC_V4,EDU-002,Educação corporativa e desenvolvimento de pessoas,"Plano de Desenvolvimento de Pessoas elaborado, coordenado, implementado e monitorado",ENT-PES-050,qtd_alocacoes=4
+CNPC_V4,EDU-004,Educação corporativa e desenvolvimento de pessoas,Ação formativa coordenada e registrada,ENT-PES-010,qtd_alocacoes=2
+CNPC_V4,EDU-006,Educação corporativa e desenvolvimento de pessoas,Execução de recursos destinados a ações da Política de Desenvolvimento de Pessoas realizada ou monitorada,ENT-PES-029,qtd_alocacoes=0
+CNPC_V4,EDU-009,Educação corporativa e desenvolvimento de pessoas,Suporte pedagógico à iniciativa de capacitação prestado,ENT-PES-069,qtd_alocacoes=0
+CNPC_V4,EDU-010,Educação corporativa e desenvolvimento de pessoas,Avaliação do PDP ou de ação de desenvolvimento promovida ou monitorada,ENT-PES-017,qtd_alocacoes=2
+CNPC_V4,EDU-011,Educação corporativa e desenvolvimento de pessoas,Diretriz ou política de educação corporativa proposta ou atualizada,ENT-PES-027,qtd_alocacoes=4
+CNPC_V4,EDU-012,Educação corporativa e desenvolvimento de pessoas,Inovação metodológica ou tecnológica em ensino planejada ou implementada,ENT-PES-034,qtd_alocacoes=0
+CNPC_V4,EDU-013,Educação corporativa e desenvolvimento de pessoas,Gestão do conhecimento em sociobiodiversidade ou do acervo bibliográfico apoiada,ENT-PES-031,qtd_alocacoes=0
+CNPC_V4,EDU-014,Educação corporativa e desenvolvimento de pessoas,Curso de pós-graduação prospectado junto às áreas técnicas demandantes,ENT-PES-022,qtd_alocacoes=0
+CNPC_V4,EDU-015,Educação corporativa e desenvolvimento de pessoas,Atividade educacional gerenciada e registrada,ENT-PES-015,qtd_alocacoes=4
+CNPC_V4,EDU-016,Educação corporativa e desenvolvimento de pessoas,Pesquisa acadêmica vinculada ao desenvolvimento de pessoas e às políticas formativas e educacionais apoiada,ENT-PES-046,qtd_alocacoes=0
+CNPC_V4,EDU-018,Educação corporativa e desenvolvimento de pessoas,Ação de formação acadêmica de servidores planejada ou executada,ENT-PES-007,qtd_alocacoes=0
+CNPC_V4,EDU-019,Educação corporativa e desenvolvimento de pessoas,Ação de formação acadêmica de servidores monitorada,ENT-PES-006,qtd_alocacoes=0
+CNPC_V4,EDU-020,Educação corporativa e desenvolvimento de pessoas,Projeto Político-Pedagógico implantado ou atualizado,ENT-PES-057,qtd_alocacoes=0
+CNPC_V4,EDU-021,Educação corporativa e desenvolvimento de pessoas,Projeto Político-Pedagógico monitorado ou avaliado,ENT-PES-058,qtd_alocacoes=0
+CNPC_V4,EDU-022,Educação corporativa e desenvolvimento de pessoas,Subsídio técnico-pedagógico para ação formativa elaborado,ENT-PES-064,qtd_alocacoes=0
+CNPC_V4,EDU-023,Educação corporativa e desenvolvimento de pessoas,Projeto pedagógico ou modelo curricular de curso de pós-graduação elaborado com a área demandante,ENT-PES-056,qtd_alocacoes=4
+CNPC_V4,EDU-024,Educação corporativa e desenvolvimento de pessoas,"Ação de gestão do conhecimento no âmbito da PDP planejada, executada ou monitorada",ENT-PES-008,qtd_alocacoes=0
+CNPC_V4,EDU-025,Educação corporativa e desenvolvimento de pessoas,Curadoria técnico-pedagógica de conteúdo de curso de pós-graduação realizada,ENT-PES-021,qtd_alocacoes=0
+CNPC_V4,EDU-026,Educação corporativa e desenvolvimento de pessoas,Resultado pedagógico de curso de pós-graduação sistematizado,ENT-PES-060,qtd_alocacoes=0
+CNPC_V4,EDU-027,Educação corporativa e desenvolvimento de pessoas,Sistema acadêmico operado com informações integradas e processos qualificados,ENT-PES-062,qtd_alocacoes=0
+CNPC_V4,EDU-028,Educação corporativa e desenvolvimento de pessoas,Ação de educação a distância ou ambiente virtual de aprendizagem supervisionado,ENT-PES-004,qtd_alocacoes=0
+CNPC_V4,EDU-029,Educação corporativa e desenvolvimento de pessoas,Certificado ou declaração de ação de desenvolvimento emitido,ENT-PES-018,qtd_alocacoes=0
+CNPC_V4,EDU-030,Educação corporativa e desenvolvimento de pessoas,Processo de Gratificação por Encargo de Curso ou Concurso cadastrado ou acompanhado,ENT-PES-054,qtd_alocacoes=0
+CNPC_V4,EDU-031,Educação corporativa e desenvolvimento de pessoas,Solicitação de afastamento ou concessão para desenvolvimento de pessoas analisada ou monitorada,ENT-PES-063,qtd_alocacoes=0
+CNPC_V4,EDU-032,Educação corporativa e desenvolvimento de pessoas,Ação de educação a distância monitorada e avaliada,ENT-PES-003,qtd_alocacoes=0
+CNPC_V4,EDU-033,Educação corporativa e desenvolvimento de pessoas,Ambiente Virtual de Aprendizagem estruturado ou atualizado nos aspectos pedagógicos,ENT-PES-013,qtd_alocacoes=0
+CNPC_V4,EDU-034,Educação corporativa e desenvolvimento de pessoas,Ação de educação a distância planejada ou executada,ENT-PES-005,qtd_alocacoes=0
+CNPC_V4,EME-001,Vigilância em saúde e emergências ambientais,"Apoio operacional, técnico ou científico a emergência climática ou ambiental prestado",ENT-PRO-006,qtd_alocacoes=10
+CNPC_V4,EME-002,Vigilância em saúde e emergências ambientais,Apoio operacional a situação de epizootia prestado,ENT-PRO-005,qtd_alocacoes=0
+CNPC_V4,EME-003,Vigilância em saúde e emergências ambientais,Ação de prevenção ou mitigação de impactos de emergência climática sobre mamíferos aquáticos desenvolvida,ENT-PRO-002,qtd_alocacoes=0
+CNPC_V4,EXO-001,"Conservação, manejo e recuperação da biodiversidade",Manejo de espécie exótica invasora apoiado,ENT-CON-015,qtd_alocacoes=6
+CNPC_V4,GER-001,"Administração, logística e apoio institucional",Apoio técnico ou administrativo às atividades de Centro Nacional prestado,ENT-ADM-008,qtd_alocacoes=13
+CNPC_V4,GER-002,"Administração, logística e apoio institucional",Atividade de suporte a processo organizacional executada,ENT-ADM-013,qtd_alocacoes=32
+CNPC_V4,GER-003,"Administração, logística e apoio institucional","Dado, informação ou subsídio técnico-administrativo disponibilizado",ENT-ADM-023,qtd_alocacoes=3
+CNPC_V4,IMP-001,Avaliação de impactos e licenciamento ambiental,Impacto ou potencial impacto ambiental sobre a biodiversidade analisado,ENT-IMP-005,qtd_alocacoes=6
+CNPC_V4,IMP-002,Avaliação de impactos e licenciamento ambiental,Subsídio técnico ao licenciamento ambiental prestado,ENT-IMP-015,qtd_alocacoes=4
+CNPC_V4,INF-001,"Pesquisa, informação e comunicação técnico-científica","Sistema, cadastro ou banco de dados sobre biodiversidade gerido",ENT-PCI-046,qtd_alocacoes=15
+CNPC_V4,INF-002,"Pesquisa, informação e comunicação técnico-científica",Dados e informações sobre biodiversidade organizados ou sistematizados,ENT-PCI-009,qtd_alocacoes=5
+CNPC_V4,INF-003,"Pesquisa, informação e comunicação técnico-científica",Dados e informações sobre biodiversidade ou sociobiodiversidade analisados,ENT-PCI-010,qtd_alocacoes=1
+CNPC_V4,INF-004,"Pesquisa, informação e comunicação técnico-científica",Dados e informações institucionais disponibilizados ou divulgados,ENT-PCI-008,qtd_alocacoes=8
+CNPC_V4,INF-005,"Pesquisa, informação e comunicação técnico-científica",Disseminação de conhecimento técnico-científico coordenada,ENT-PCI-013,qtd_alocacoes=37
+CNPC_V4,INF-006,"Pesquisa, informação e comunicação técnico-científica",Dados e informações sobre biodiversidade ou sociobiodiversidade disponibilizados ou divulgados,ENT-PCI-011,qtd_alocacoes=2
+CNPC_V4,INF-007,"Pesquisa, informação e comunicação técnico-científica",Ferramenta ou sistema eletrônico de manejo integrado do fogo desenvolvido ou modernizado,ENT-PCI-015,qtd_alocacoes=0
+CNPC_V4,INF-008,"Pesquisa, informação e comunicação técnico-científica",Banco de dados de manejo integrado do fogo gerido,ENT-PCI-003,qtd_alocacoes=0
+CNPC_V4,INF-009,"Pesquisa, informação e comunicação técnico-científica",Dados e informações sobre manejo integrado do fogo disponibilizados ou divulgados,ENT-PCI-012,qtd_alocacoes=6
+CNPC_V4,INT-001,"Planejamento, projetos, parcerias e articulação institucional",Posicionamento técnico sobre acordo ou convenção internacional elaborado,ENT-GOV-031,qtd_alocacoes=8
+CNPC_V4,LEG-001,"Assessoramento técnico, normativo e autorizações",Subsídio técnico-científico à elaboração ou atualização de legislação sobre patrimônio espeleológico prestado,ENT-IMP-017,qtd_alocacoes=0
+CNPC_V4,MAN-001,"Conservação, manejo e recuperação da biodiversidade",Subsídio técnico-científico a ação de manejo para conservação ou controle populacional de espécie prestado,ENT-CON-038,qtd_alocacoes=8
+CNPC_V4,MAN-002,"Conservação, manejo e recuperação da biodiversidade",Ação de manejo para conservação de espécie executada,ENT-CON-001,qtd_alocacoes=10
+CNPC_V4,MAT-001,"Pesquisa, informação e comunicação técnico-científica",Material técnico-científico ou educativo produzido,ENT-PCI-021,qtd_alocacoes=5
+CNPC_V4,MIF-001,Manejo integrado do fogo,Ação de manejo integrado do fogo planejada,ENT-MIF-003,qtd_alocacoes=0
+CNPC_V4,MIF-002,Manejo integrado do fogo,Ação ou política de manejo integrado do fogo coordenada,ENT-MIF-004,qtd_alocacoes=0
+CNPC_V4,MIF-003,Manejo integrado do fogo,Ação de manejo integrado do fogo monitorada,ENT-MIF-002,qtd_alocacoes=3
+CNPC_V4,MIF-004,Manejo integrado do fogo,"Estratégia para planejamento, monitoramento ou avaliação do manejo integrado do fogo proposta",ENT-MIF-009,qtd_alocacoes=0
+CNPC_V4,MIF-005,Manejo integrado do fogo,Representação técnica em manejo integrado do fogo realizada,ENT-MIF-019,qtd_alocacoes=0
+CNPC_V4,MIF-006,Manejo integrado do fogo,Programa de Brigadas de Prevenção e Combate a Incêndios coordenado,ENT-MIF-017,qtd_alocacoes=0
+CNPC_V4,MIF-007,Manejo integrado do fogo,Orientação técnica para combate a incêndio florestal prestada,ENT-MIF-013,qtd_alocacoes=3
+CNPC_V4,MIF-008,Manejo integrado do fogo,Ação de combate ampliado ou operação de apoio a queima prescrita coordenada,ENT-MIF-001,qtd_alocacoes=6
+CNPC_V4,MIF-010,Manejo integrado do fogo,Provimento de meios para manejo integrado do fogo coordenado,ENT-MIF-018,qtd_alocacoes=6
+CNPC_V4,MIF-011,Manejo integrado do fogo,Contratação ou gestão operacional de brigada florestal realizada,ENT-MIF-007,qtd_alocacoes=0
+CNPC_V4,MIF-012,Manejo integrado do fogo,"Conhecimento sobre manejo integrado do fogo identificado, validado ou sistematizado",ENT-MIF-006,qtd_alocacoes=2
+CNPC_V4,MIF-013,Manejo integrado do fogo,Trilha de aprendizagem em manejo integrado do fogo coordenada,ENT-MIF-020,qtd_alocacoes=6
+CNPC_V4,MIF-014,Manejo integrado do fogo,Atividade educativa em manejo integrado do fogo promovida ou certificada,ENT-MIF-005,qtd_alocacoes=5
+CNPC_V4,MIF-016,Manejo integrado do fogo,"Ocorrência de fogo ou ação de manejo do fogo monitorada, analisada ou divulgada",ENT-MIF-011,qtd_alocacoes=1
+CNPC_V4,MIF-018,Manejo integrado do fogo,Processo de elaboração ou revisão de plano de manejo integrado do fogo apoiado e monitorado,ENT-MIF-016,qtd_alocacoes=2
+CNPC_V4,MIF-019,Manejo integrado do fogo,Plano de manejo integrado do fogo monitorado,ENT-MIF-015,qtd_alocacoes=0
+CNPC_V4,MON-001,Planejamento e gestão da conservação,"Subsídio técnico-científico ao desenvolvimento, à implementação ou à avaliação do Programa Monitora prestado",ENT-CON-043,qtd_alocacoes=48
+CNPC_V4,PAN-001,Planejamento e gestão da conservação,Plano de Ação Nacional para a Conservação de Espécies Ameaçadas de Extinção elaborado,ENT-CON-023,qtd_alocacoes=9
+CNPC_V4,PAN-002,Planejamento e gestão da conservação,Plano de Ação Nacional para a Conservação de Espécies Ameaçadas de Extinção implementado ou executado,ENT-CON-024,qtd_alocacoes=17
+CNPC_V4,PAN-003,Planejamento e gestão da conservação,Plano de Ação Nacional para a Conservação de Espécies Ameaçadas de Extinção monitorado ou avaliado,ENT-CON-025,qtd_alocacoes=15
+CNPC_V4,PEQ-001,"Pesquisa, informação e comunicação técnico-científica",Pesquisa técnico-científica realizada ou divulgada,ENT-PCI-038,qtd_alocacoes=25
+CNPC_V4,PEQ-002,"Pesquisa, informação e comunicação técnico-científica",Pesquisa técnico-científica coordenada ou apoiada,ENT-PCI-037,qtd_alocacoes=24
+CNPC_V4,PEQ-003,"Assessoramento técnico, normativo e autorizações",Parecer sobre solicitação de autorização no Sisbio emitido ou homologado,ENT-IMP-012,qtd_alocacoes=30
+CNPC_V4,PES-001,"Assessoramento técnico, normativo e autorizações",Subsídio técnico-científico ao ordenamento pesqueiro prestado,ENT-IMP-018,qtd_alocacoes=12
+CNPC_V4,PES-002,"Planejamento, projetos, parcerias e articulação institucional",Rede de Encalhes e Informações de Mamíferos Aquáticos do Brasil e ações associadas coordenadas,ENT-GOV-041,qtd_alocacoes=6
+CNPC_V4,PLA-001,"Planejamento, projetos, parcerias e articulação institucional",Projeto ou programa elaborado ou proposto,ENT-GOV-038,qtd_alocacoes=1
+CNPC_V4,PLA-002,"Planejamento, projetos, parcerias e articulação institucional",Projeto ou programa acompanhado,ENT-GOV-037,qtd_alocacoes=5
+CNPC_V4,PLA-003,"Planejamento, projetos, parcerias e articulação institucional",Parceria ou acordo elaborado,ENT-GOV-028,qtd_alocacoes=3
+CNPC_V4,PLA-004,"Planejamento, projetos, parcerias e articulação institucional",Parceria ou acordo acompanhado,ENT-GOV-027,qtd_alocacoes=0
+CNPC_V4,PRM-001,Avaliação de impactos e licenciamento ambiental,Plano de Redução de Impactos elaborado com apoio técnico-científico,ENT-IMP-013,qtd_alocacoes=1
+CNPC_V4,REC-001,"Conservação, manejo e recuperação da biodiversidade",Subsídio técnico-científico à prevenção e ao controle da degradação ou à recuperação de ecossistemas prestado,ENT-CON-041,qtd_alocacoes=4
+CNPC_V4,RES-001,"Conservação, manejo e recuperação da biodiversidade",Resgate de fauna realizado,ENT-CON-037,qtd_alocacoes=0
+CNPC_V4,RES-002,"Conservação, manejo e recuperação da biodiversidade",Reabilitação ou soltura de fauna realizada,ENT-CON-036,qtd_alocacoes=4
+CNPC_V4,RIS-001,Planejamento e gestão da conservação,Avaliação do risco de extinção de espécie realizada,ENT-CON-008,qtd_alocacoes=28
+CNPC_V4,RST-001,"Conservação, manejo e recuperação da biodiversidade",Processo de restauração ecológica de ecossistema coordenado,ENT-CON-031,qtd_alocacoes=2
+CNPC_V4,SAU-001,Vigilância em saúde e emergências ambientais,Subsídio técnico-científico a ação de vigilância em saúde em caso de epizootia prestado,ENT-PRO-029,qtd_alocacoes=2
+CNPC_V4,SAU-002,Vigilância em saúde e emergências ambientais,Ação de vigilância em saúde em caso de epizootia executada,ENT-PRO-003,qtd_alocacoes=0
+CNPC_V4,SAU-003,Vigilância em saúde e emergências ambientais,Subsídio técnico-científico a ação de vigilância em saúde envolvendo povos e comunidades tradicionais prestado,ENT-PRO-030,qtd_alocacoes=0
+CNPC_V4,TEC-001,"Assessoramento técnico, normativo e autorizações","Orientação técnica, normativa, boa prática ou inovação gerencial elaborada",ENT-IMP-011,qtd_alocacoes=2
+CNPC_V4,TEC-003,"Assessoramento técnico, normativo e autorizações","Subsídio à aplicação de norma, política ou acordo prestado",ENT-IMP-014,qtd_alocacoes=0
+CNPC_V4,UC-001,Planejamento e gestão da conservação,"Subsídio técnico-científico à criação, ao planejamento ou à gestão de Unidade de Conservação prestado",ENT-CON-039,qtd_alocacoes=12
+CNPC_V4,UC-002,Planejamento e gestão da conservação,Subsídio técnico-científico à elaboração ou revisão de plano de manejo ou ao planejamento temático de Unidade de Conservação prestado,ENT-CON-040,qtd_alocacoes=11
+UC_V5,UC-PLG-001,Planejamento e gestão da conservação,Plano operacional da UC/NGI elaborado,ENT-CON-028,Entrega
+UC_V5,UC-PLG-002,Planejamento e gestão da conservação,Planejamento das áreas temáticas da UC/NGI elaborado,ENT-CON-022,Entrega
+UC_V5,UC-PLG-003,Planejamento e gestão da conservação,Plano de Manejo implementado,ENT-CON-027,Entrega
+UC_V5,UC-PLG-004,Planejamento e gestão da conservação,Diagnóstico SAMGe registrado,ENT-CON-009,Serviço contínuo
+UC_V5,UC-PLG-005,Planejamento e gestão da conservação,Monitoramento da biodiversidade executada,ENT-CON-018,Entrega
+UC_V5,UC-PLG-006,Planejamento e gestão da conservação,Ação de Plano de Ação Nacional para Conservação de Espécies Ameaçadas de Extinção (PAN) implementada,ENT-CON-002,Entrega
+UC_V5,UC-PLG-007,Planejamento e gestão da conservação,Programa Monitora executado,ENT-CON-034,Entrega
+UC_V5,UC-PLG-008,Planejamento e gestão da conservação,Elaboração ou revisão do Plano de Manejo apoiada,ENT-CON-010,Entrega
+UC_V5,UC-PLG-011,Planejamento e gestão da conservação,"Programa, projeto ou iniciativa de interesse da UC ou do NGI gerido",ENT-CON-035,Serviço contínuo
+UC_V5,UC-SOC-001,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Conselho da UC em funcionamento,ENT-SOC-017,Serviço contínuo
+UC_V5,UC-SOC-002,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Apoio ao desenvolvimento socioeconômico de povos e comunidades tradicionais realizado,ENT-SOC-009,Entrega
+UC_V5,UC-SOC-003,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Serviço de educação ambiental prestado,ENT-SOC-058,Entrega
+UC_V5,UC-SOC-005,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Acesso de povos e comunidades tradicionais a políticas públicas e programas de garantia de direitos e desenvolvimento socioambiental promovido,ENT-SOC-005,Entrega
+UC_V5,UC-SOC-006,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Cadastro ou base de dados socioambientais de povos e comunidades tradicionais atualizado,ENT-SOC-012,Entrega
+UC_V5,UC-V5-SEMID-016,,Termo de Compromisso formalizado,ENT-SOC-062,Sem id_entrega na UC v5 (código provisório gerado)
+UC_V5,UC-SOC-007,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Conflito socioambiental mediado,ENT-SOC-016,Entrega
+UC_V5,UC-SOC-008,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Programa de voluntariado da UC ou do NGI gerido,ENT-SOC-051,Serviço contínuo
+UC_V5,UC-PRO-001,"Proteção, fiscalização e emergências ambientais",Operação de fiscalização ou prevenção de ilícitos ambientais executada,ENT-PRO-019,Entrega
+UC_V5,UC-PRO-002,"Proteção, fiscalização e emergências ambientais",Resposta a emergência ambiental realizada,ENT-PRO-027,Entrega
+UC_V5,UC-PRO-003,"Proteção, fiscalização e emergências ambientais",Processo administrativo de apuração de infração ambiental instruído,ENT-PRO-023,Entrega
+UC_V5,UC-MIF-001,Manejo integrado do fogo,Operação de manejo integrado do fogo executada,ENT-MIF-012,Entrega
+UC_V5,UC-BIO-001,"Conservação, manejo e recuperação da biodiversidade",Manejo de espécie exótica invasora realizado,ENT-CON-016,Entrega
+UC_V5,UC-BIO-002,"Conservação, manejo e recuperação da biodiversidade","Intervenção de conservação, manejo ou recuperação de ecossistema, espécie nativa ou recurso natural realizada",ENT-CON-014,Entrega
+UC_V5,UC-BIO-003,"Conservação, manejo e recuperação da biodiversidade",Ocorrência envolvendo fauna silvestre atendida,ENT-CON-019,Entrega
+UC_V5,UC-BIO-004,"Conservação, manejo e recuperação da biodiversidade",Monitoramento ambiental ou territorial realizado,ENT-CON-017,Entrega
+UC_V5,UC-PES-002,"Pesquisa, informação e comunicação técnico-científica",Pesquisa científica fomentada,ENT-PCI-036,Entrega
+UC_V5,UC-PES-003,"Pesquisa, informação e comunicação técnico-científica",Conteúdo de comunicação institucional disponibilizado,ENT-PCI-006,Entrega
+UC_V5,UC-PES-004,"Pesquisa, informação e comunicação técnico-científica",Plano ou agenda de pesquisa da UC ou do NGI elaborado,ENT-PCI-039,Entrega
+UC_V5,UC-TER-001,Regularização fundiária e consolidação territorial,Regularização fundiária promovida,ENT-PLG-027,Entrega
+UC_V5,UC-TER-002,Regularização fundiária e consolidação territorial,Consolidação territorial apoiada,ENT-PLG-009,Entrega
+UC_V5,UC-USO-001,"Uso público, serviços ambientais e negócios florestais",Serviço de apoio à visitação e ao uso público prestado,ENT-SOC-057,Entrega
+UC_V5,UC-USO-002,"Uso público, serviços ambientais e negócios florestais",Serviços ambientais apoiados,ENT-SOC-059,Entrega
+UC_V5,UC-USO-003,"Uso público, serviços ambientais e negócios florestais",Negócio florestal fomentado,ENT-SOC-044,Entrega
+UC_V5,UC-USO-004,"Uso público, serviços ambientais e negócios florestais",Atividade ou serviço de apoio à visitação e ao uso público monitorado,ENT-SOC-011,Serviço contínuo
+UC_V5,UC-USO-005,"Uso público, serviços ambientais e negócios florestais",Iniciativa relacionada a serviços ambientais monitorada,ENT-SOC-030,Serviço contínuo
+UC_V5,UC-USO-006,"Uso público, serviços ambientais e negócios florestais",Iniciativa de negócio florestal monitorada,ENT-SOC-029,Serviço contínuo
+UC_V5,UC-LIC-001,"Avaliação de impactos, licenciamento, autorizações e ordenamento territorial",Manifestação técnica em processo de autorização ou licenciamento ambiental incidente sobre UC emitida,ENT-IMP-007,Entrega
+UC_V5,UC-LIC-003,"Avaliação de impactos, licenciamento, autorizações e ordenamento territorial",Manifestação técnica em processo de ordenamento territorial incidente sobre UC emitida,ENT-IMP-009,Entrega
+UC_V5,UC-V5-SEMID-040,,Gestão administrativa realizada,ENT-FIN-016,Sem id_entrega na UC v5 (código provisório gerado)
+UC_V5,UC-V5-SEMID-041,,Gestão orçamentária realizada,ENT-FIN-017,Sem id_entrega na UC v5 (código provisório gerado)
+UC_V5,UC-V5-SEMID-042,,Gestão logística da UC ou do NGI realizada,ENT-PLG-011,Sem id_entrega na UC v5 (código provisório gerado)
+UC_V5,UC-ADM-001,"Administração, logística e apoio institucional",Gestão de pessoas da UC ou do NGI realizada,ENT-ADM-033,Serviço contínuo
+UC_V5,UC-ADM-003,"Administração, logística e apoio institucional","Parceria, acordo de cooperação ou representação institucional gerida",ENT-ADM-046,Entrega
+UC_V5,UC-ADM-004,"Administração, logística e apoio institucional",Capacitação e desenvolvimento de equipes promovida,ENT-ADM-016,Entrega
+UC_V5,UC-ADM-005,"Administração, logística e apoio institucional","Manifestação ou subsídio técnico a demanda judicial, ministerial, de controle ou de acesso à informação produzido",ENT-ADM-042,Entrega
+UC_V5,UC-ADM-006,"Administração, logística e apoio institucional",Atendimento institucional ou ao público realizado,ENT-ADM-012,Entrega
+UC_V5,UC-ADM-007,"Administração, logística e apoio institucional",Demanda institucional superveniente ou não prevista atendida,ENT-ADM-025,Entrega
+UC_V5,UC-ADM-008,"Administração, logística e apoio institucional",Evento institucional organizado ou apoiado,ENT-TIC-012,Entrega
+UC_V5,UC-ADM-009,"Administração, logística e apoio institucional",Apoio técnico ou administrativo a outra unidade organizacional prestado,ENT-ADM-007,Entrega
+GR_V4,GR-COAGR-001,,Informações orçamentárias consolidadas e disponibilizadas,ENT-FIN-020,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-002,,Monitoramento da execução orçamentária realizado,ENT-FIN-022,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-003,,Demandas administrativas de gestão de pessoas atendidas,ENT-PES-024,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-004,,Registros e informações funcionais consolidados e atualizados,ENT-PES-059,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-005,,Subsídios para gestão de pessoas elaborados,ENT-PES-065,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-006,,Demandas relacionadas a benefícios processadas,ENT-PES-025,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-007,,Monitoramento da concessão e manutenção de benefícios realizado,ENT-PES-037,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-008,,Ações de capacitação e desenvolvimento executadas,ENT-PES-011,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-009,,Monitoramento dos resultados das ações de desenvolvimento realizado,ENT-PES-044,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-010,,Planejamento das ações de desenvolvimento institucional realizado,ENT-PES-047,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-011,,Gestão de convênios realizada,ENT-ADM-032,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-012,,Aplicação de sanções administrativas realizada,ENT-ADM-003,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-013,,Execução logística regional coordenada,ENT-ADM-029,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-014,,Conformidade contratual monitorada,ENT-PCI-005,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-015,,Contratos administrativos executados,ENT-ADM-020,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-016,,Fiscalização contratual realizada,ENT-ADM-030,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-017,,Obras e serviços de infraestrutura acompanhados,ENT-ADM-045,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-018,,Planejamento da infraestrutura regional realizado,ENT-ADM-048,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-019,,Demandas de contratação direta instruídas,ENT-ADM-027,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-020,,Ciclos de acompanhamento funcional executados,ENT-PES-019,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-021,,Monitoramento do desempenho institucional realizado,ENT-PES-043,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-022,,Subsídios para gestão do desempenho consolidados,ENT-PES-066,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-023,,Concessão e acompanhamento de suprimento de fundos realizados,ENT-FIN-003,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-024,,Prestação de contas de suprimento de fundos analisada,ENT-FIN-027,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-025,,Implementação e acompanhamento do Programa de Gestão e Desempenho realizados,ENT-PES-032,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-026,,Monitoramento dos resultados do PGD realizado,ENT-PES-045,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-027,,Conformidade da execução financeira monitorada,ENT-FIN-005,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-028,,Execução financeira regional realizada,ENT-FIN-013,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-029,,Informações financeiras consolidadas para suporte à gestão,ENT-FIN-018,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-030,,Controle patrimonial executado,ENT-ADM-021,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-031,,Inventário patrimonial atualizado,ENT-ADM-040,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-032,,Execução dos recursos externos acompanhada,ENT-FIN-011,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-033,,Informações gerenciais sobre recursos externos consolidadas,ENT-FIN-019,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-034,,Planejamento da execução dos recursos externos realizado,ENT-FIN-023,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-035,,Informações territoriais consolidadas e disponibilizadas,ENT-PLG-016,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-036,,Monitoramento de indicadores territoriais realizado,ENT-PCI-031,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-037,,Subsídios gerenciais para tomada de decisão elaborados,ENT-PLG-028,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-038,,Planejamento anual de contratações elaborado,ENT-ADM-047,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-039,,Processos de aquisição instruídos,ENT-ADM-053,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-040,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-041,,Planejamento integrado de recursos territoriais elaborado,ENT-ADM-050,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-042,,Priorização e coordenação da alocação de recursos realizadas,ENT-ADM-052,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-043,,Conformidade administrativa e financeira monitorada,ENT-FIN-004,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-COAGR-044,,Prestação de contas consolidada e analisada,ENT-FIN-026,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-045,,Relatórios gerenciais elaborados para suporte à tomada de decisão,ENT-FIN-035,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-046,,Acompanhamento da execução orçamentária e financeira realizado,ENT-FIN-001,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-047,,Programação financeira regional elaborada,ENT-FIN-028,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-048,,Ações de promoção da qualidade de vida implementadas,ENT-PES-012,uorg=COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-COAGR-049,,Iniciativas de melhoria do ambiente organizacional apoiadas,ENT-PES-033,uorg=COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-COAGR-050,,Monitoramento das ações de qualidade de vida realizado,ENT-PES-040,uorg=COAGR; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-051,,Implementação de iniciativas sustentáveis acompanhada,ENT-SOC-025,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-052,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-053,,Planejamento das ações de desenvolvimento sustentável apoiado,ENT-SOC-047,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-054,,Monitoramento das ações territoriais realizado,ENT-PES-041,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-055,,Processos de ordenamento acompanhados,ENT-PES-055,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-056,,Subsídios para ordenamento territorial elaborados,ENT-PES-067,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-057,,Acompanhamento das ações de ordenamento territorial realizado,ENT-PLG-002,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-058,,Informações territoriais para apoio à gestão consolidadas,ENT-PLG-017,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-059,,Subsídios técnicos para ordenamento do uso produzidos,ENT-PLG-032,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-060,,Acompanhamento territorial das demandas fundiárias realizado,ENT-PLG-004,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-061,,Informações fundiárias consolidadas para apoio à gestão,ENT-PLG-014,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-062,,Subsídios técnicos para regularização fundiária elaborados,ENT-PLG-033,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-063,,Implementação das ações de restauração acompanhada,ENT-CON-011,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-064,,Planejamento das ações de restauração e recuperação apoiado,ENT-CON-021,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-065,,Resultados das ações de recuperação ambiental monitorados,ENT-PCI-044,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-066,,Estudos e análises territoriais elaborados,ENT-PES-028,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-067,,Monitoramento das informações territoriais realizado,ENT-PES-042,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-068,,Informações para apoio à tomada de decisão consolidadas,ENT-CON-013,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-069,,Monitoramento das ações para conservação realizado,ENT-PCI-027,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-070,,Subsídios técnicos para conservação da biodiversidade elaborados,ENT-CON-044,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-071,,Ações de educação ambiental apoiadas,ENT-ADM-002,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-072,,Estratégias de disseminação de conteúdo socioambiental implementadas,ENT-SOC-021,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-073,,Resultados das ações de educação ambiental monitorados,ENT-PCI-043,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-074,,Implementação das ações de uso sustentável acompanhada,ENT-SOC-024,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-075,,Planejamento das ações de uso sustentável apoiado,ENT-SOC-048,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-076,,Resultados das ações de uso sustentável monitorados,ENT-SOC-056,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-077,,Articulação territorial para compatibilização de interesses realizada,ENT-PLG-007,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-078,,Monitoramento das ações de gestão territorial realizado,ENT-PCI-025,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-079,,Subsídios técnicos para apoio à gestão participativa elaborados,ENT-PLG-030,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-080,,Informações para apoio à responsabilização ambiental consolidadas,ENT-PRO-011,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-081,,Subsídios técnicos para instrução processual elaborados,ENT-PRO-032,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-082,,Apoio às ações de inclusão social executado,ENT-ADM-006,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-083,,Articulação territorial para implementação de políticas públicas realizada,ENT-PLG-008,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-084,,Monitoramento dos resultados das ações territoriais realizado,ENT-PCI-033,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-085,,Monitoramento das ações de proteção ambiental realizado,ENT-PRO-016,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-086,,Planejamento e coordenação das ações de proteção ambiental realizados,ENT-PRO-021,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-087,,Subsídios técnicos para proteção territorial elaborados,ENT-PRO-033,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-088,,Ações de voluntariado coordenadas e apoiadas,ENT-SOC-006,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-089,,Participação social por meio do voluntariado promovida,ENT-SOC-045,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-090,,Coordenação territorial das ações de manejo do fogo realizada,ENT-MIF-008,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-091,,Monitoramento dos resultados das ações de manejo realizado,ENT-MIF-010,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-092,,Planejamento das ações de manejo integrado do fogo realizado,ENT-MIF-014,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-093,,Planejamento dos instrumentos de gestão apoiado,ENT-PES-048,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-094,,Subsídios técnicos para gestão das UCs elaborados,ENT-PES-068,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-095,,Demandas relacionadas ao uso público atendidas,ENT-SOC-019,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-096,,Estruturação das ações de visitação apoiada,ENT-SOC-023,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-097,,Informações sobre visitação sistematizadas,ENT-TIC-019,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-098,,Informações sobre biodiversidade consolidadas e disponibilizadas,ENT-PCI-020,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-099,,Monitoramento das informações territoriais para apoio à gestão realizado,ENT-PCI-029,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-100,,Subsídios técnicos para tomada de decisão elaborados,ENT-PCI-048,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-101,,Informações estratégicas para tomada de decisão disponibilizadas,ENT-PRO-009,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-102,,Informações territoriais para apoio à proteção consolidadas,ENT-PRO-012,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-103,,Inteligência territorial aplicada à proteção produzida,ENT-PRO-014,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-104,,Informações sociais territorializadas consolidadas,ENT-PLG-015,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-105,,Monitoramento das informações para apoio à gestão realizado,ENT-PCI-028,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-106,,Subsídios para tomada de decisão elaborados,ENT-PLG-029,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-107,,Informações territoriais sobre serviços ambientais consolidadas,ENT-PLG-018,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-108,,Planejamento das ações relacionadas aos serviços ambientais realizado,ENT-PLG-022,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-109,,Articulação e apoio às instâncias participativas realizados,ENT-SOC-010,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-110,,Processos de governança territorial acompanhados,ENT-SOC-050,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-111,,Subsídios para tomada de decisão colegiada elaborados,ENT-SOC-060,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-112,,Articulação entre unidades descentralizadas realizada,ENT-PES-014,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-113,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-114,,Monitoramento da integração territorial realizado,ENT-PES-039,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-115,,Informações para apoio à gestão das unidades consolidadas,ENT-PCI-018,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-116,,Monitoramento da biodiversidade realizado,ENT-PCI-022,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-117,,Resultados do monitoramento sistematizados e acompanhados,ENT-TIC-026,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-118,,Informações sobre visitação consolidadas,ENT-SOC-026,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-119,,Monitoramento das atividades de uso público realizado,ENT-SOC-041,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-120,,Relatórios de acompanhamento territorial elaborados,ENT-SOC-055,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-121,,Informações geoespaciais para apoio à fiscalização consolidadas,ENT-PRO-010,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-122,,Monitoramento territorial realizado,ENT-PRO-017,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-123,,Subsídios para direcionamento das ações de proteção elaborados,ENT-PRO-031,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-124,,Monitoramento da implementação do planejamento realizado,ENT-SOC-040,uorg=CT; cobertura=Alta; petrvs=0
+GR_V4,GR-CT-125,,Planejamento da visitação elaborado,ENT-SOC-046,uorg=CT; cobertura=Média; petrvs=0
+GR_V4,GR-CT-126,,Subsídios técnicos para ordenamento da visitação produzidos,ENT-SOC-061,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-127,,Implementação das ações de mitigação acompanhada,ENT-PLG-012,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-128,,Planejamento das ações para redução de impactos ambientais realizado,ENT-PLG-021,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-CT-129,,Resultados das ações territoriais monitorados,ENT-PCI-045,uorg=CT; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-130,,Demandas institucionais de comunicação atendidas,ENT-TIC-011,uorg=DAS; cobertura=Média; petrvs=0
+GR_V4,GR-DAS-131,,Informações institucionais consolidadas e divulgadas,ENT-TIC-017,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-132,,Atendimento às demandas dos órgãos de controle realizado,ENT-ADM-011,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-133,,Monitoramento das recomendações e encaminhamentos realizado,ENT-PCI-030,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-134,,Subsídios técnicos para respostas institucionais elaborados,ENT-ADM-055,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-135,,Demandas institucionais e de controle social atendidas,ENT-GOV-012,uorg=DAS; cobertura=Média; petrvs=0
+GR_V4,GR-DAS-136,,Informações institucionais consolidadas e disponibilizadas,ENT-GOV-017,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-137,,Monitoramento do atendimento institucional realizado,ENT-PCI-032,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-138,,Atendimento às demandas administrativas institucionais realizado,ENT-ADM-010,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-139,,Gestão documental e administrativa regional realizada,ENT-ADM-034,uorg=DAS; cobertura=Média; petrvs=0
+GR_V4,GR-DAS-140,,Informações gerenciais consolidadas para suporte à gestão,ENT-ADM-036,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-141,,Atualização dos instrumentos de transparência realizada,ENT-ADM-014,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-142,,Informações para transparência ativa disponibilizadas,ENT-ADM-038,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-DAS-143,,Monitoramento das ações de transparência realizado,ENT-PCI-026,uorg=DAS; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-144,,Implementação das diretrizes de governança de dados apoiada,ENT-GOV-014,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-145,,Informações institucionais consolidadas para suporte à governança,ENT-GOV-018,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-146,,Monitoramento da gestão de dados e informações realizado,ENT-PCI-024,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-147,,Apoio à cooperação institucional executado,ENT-ADM-005,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-148,,Articulação institucional para apoio às ações regionais realizada,ENT-ADM-009,uorg=GR; cobertura=Alta; petrvs=0
+GR_V4,GR-GR-149,,Implementação das diretrizes de proteção e governança de dados apoiada,ENT-PRO-008,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-150,,Monitoramento da conformidade no tratamento das informações realizado,ENT-PRO-015,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-151,,Acompanhamento da utilização dos serviços digitais realizado,ENT-TIC-002,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-152,,Implementação de soluções digitais apoiada,ENT-TIC-014,uorg=GR; cobertura=Alta; petrvs=0
+GR_V4,GR-GR-153,,Subsídios para aprimoramento dos processos digitais elaborados,ENT-TIC-029,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-154,,Aplicação de soluções inovadoras para apoio à gestão incentivada,ENT-ADM-004,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-155,,Ações de disseminação da inovação institucional apoiadas,ENT-ADM-001,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-156,,Identificação e monitoramento dos riscos institucionais realizados,ENT-PCI-016,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-157,,Implementação das ações de tratamento dos riscos acompanhada,ENT-PCI-017,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-158,,Informações para suporte à gestão de riscos consolidadas,ENT-PCI-019,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-159,,Implementação das diretrizes de governança da informação apoiada,ENT-TIC-013,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-160,,Informações institucionais consolidadas para suporte à decisão,ENT-TIC-018,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-161,,Monitoramento da gestão da informação realizado,ENT-TIC-024,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-162,,Ações de modernização institucional apoiadas,ENT-TIC-001,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-163,,Integração de soluções para suporte à gestão promovida,ENT-TIC-023,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-164,,Monitoramento das iniciativas de transformação institucional realizado,ENT-TIC-025,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-165,,Avaliação de desempenho das ações territoriais realizada,ENT-PCI-002,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-166,,Informações de resultados sistematizadas para suporte à gestão,ENT-TIC-015,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-167,,Monitoramento dos resultados institucionais realizado,ENT-PCI-035,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-168,,Informações gerenciais para apoio à tomada de decisão consolidadas,ENT-ADM-037,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-169,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-170,,Planejamento institucional regional elaborado,ENT-ADM-049,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-171,,Monitoramento da execução dos planejamentos realizado,ENT-PES-038,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-172,,Planejamentos temáticos coordenados,ENT-PES-049,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-173,,Informações gerenciais para prestação de contas sistematizadas,ENT-TIC-016,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-174,,Monitoramento dos resultados e encaminhamentos realizado,ENT-PCI-034,uorg=GR; cobertura=Média; petrvs=0
+GR_V4,GR-GR-175,,Prestação de contas gerencial consolidada,ENT-ADM-051,uorg=GR; cobertura=Gap; petrvs=0
+GR_V4,GR-GR-176,,Atendimento às demandas institucionais de apoio administrativo realizado,ENT-GOV-005,uorg=GR / DAS / COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-GR-177,,Informações administrativas consolidadas para suporte à tomada de decisão,ENT-GOV-016,uorg=GR / DAS / COAGR; cobertura=Alta; petrvs=0
+GR_V4,GR-GR-178,,Subsídios técnicos para instrução dos processos administrativos elaborados,ENT-GOV-046,uorg=GR / DAS / COAGR; cobertura=Média; petrvs=0
+GR_V4,GR-SAT-179,,Acompanhamento territorial das demandas ambientais realizado,ENT-PLG-003,uorg=SAT; cobertura=Média; petrvs=0
+GR_V4,GR-SAT-180,,Apoio técnico aos processos ambientais realizado,ENT-PLG-006,uorg=SAT; cobertura=Gap; petrvs=0
+GR_V4,GR-SAT-181,,Subsídios técnicos para avaliação de impactos ambientais produzidos,ENT-PLG-031,uorg=SAT; cobertura=Gap; petrvs=0
+GR_V4,GR-SAT-182,,Informações territoriais para subsidiar processos de licenciamento consolidadas,ENT-IMP-006,uorg=SAT; cobertura=Gap; petrvs=0
+GR_V4,GR-SAT-183,,Monitoramento das demandas relacionadas ao licenciamento realizado,ENT-IMP-010,uorg=SAT; cobertura=Média; petrvs=0
+GR_V4,GR-SAT-184,,Subsídios técnicos para instrução dos processos de licenciamento elaborados,ENT-IMP-019,uorg=SAT; cobertura=Gap; petrvs=0
+EQUALIZADOR,EQ-COAGR-001,,Execução logística regional coordenada,ENT-ADM-029,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-002,,Planejamento da infraestrutura regional realizado,ENT-ADM-048,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-003,,Obras e serviços de infraestrutura acompanhados,ENT-ADM-045,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-004,,Controle patrimonial executado,ENT-ADM-021,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-005,,Inventário patrimonial atualizado,ENT-ADM-040,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-006,,Contratos administrativos executados,ENT-ADM-020,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-007,,Fiscalização contratual realizada,ENT-ADM-030,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-008,,Conformidade contratual monitorada,ENT-PCI-005,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-009,,Planejamento anual de contratações elaborado,ENT-ADM-047,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-010,,Processos de aquisição instruídos,ENT-ADM-053,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-011,,Demandas de contratação direta instruídas,ENT-ADM-027,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-012,,Gestão de convênios realizada,ENT-ADM-032,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-013,,Aplicação de sanções administrativas realizada,ENT-ADM-003,uorg=COAGR; cg=CGADM
+EQUALIZADOR,EQ-COAGR-014,,Execução financeira regional realizada,ENT-FIN-013,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-015,,Conformidade da execução financeira monitorada,ENT-FIN-005,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-016,,Informações financeiras consolidadas para suporte à gestão,ENT-FIN-018,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-017,,Programação financeira regional elaborada,ENT-FIN-028,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-018,,Acompanhamento da execução orçamentária e financeira realizado,ENT-FIN-001,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-019,,Prestação de contas consolidada e analisada,ENT-FIN-026,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-020,,Conformidade administrativa e financeira monitorada,ENT-FIN-004,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-021,,Relatórios gerenciais elaborados para suporte à tomada de decisão,ENT-FIN-035,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-022,,Monitoramento da execução orçamentária realizado,ENT-FIN-022,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-023,,Informações orçamentárias consolidadas e disponibilizadas,ENT-FIN-020,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-024,,Concessão e acompanhamento de suprimento de fundos realizados,ENT-FIN-003,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-025,,Prestação de contas de suprimento de fundos analisada,ENT-FIN-027,uorg=COAGR; cg=CGFIN
+EQUALIZADOR,EQ-COAGR-026,,Planejamento das ações de desenvolvimento institucional realizado,ENT-PES-047,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-027,,Ações de capacitação e desenvolvimento executadas,ENT-PES-011,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-028,,Monitoramento dos resultados das ações de desenvolvimento realizado,ENT-PES-044,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-029,,Monitoramento do desempenho institucional realizado,ENT-PES-043,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-030,,Ciclos de acompanhamento funcional executados,ENT-PES-019,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-031,,Subsídios para gestão do desempenho consolidados,ENT-PES-066,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-032,,Implementação e acompanhamento do Programa de Gestão e Desempenho realizados,ENT-PES-032,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-033,,Monitoramento dos resultados do PGD realizado,ENT-PES-045,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-034,,Registros e informações funcionais consolidados e atualizados,ENT-PES-059,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-035,,Demandas administrativas de gestão de pessoas atendidas,ENT-PES-024,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-036,,Subsídios para gestão de pessoas elaborados,ENT-PES-065,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-037,,Demandas relacionadas a benefícios processadas,ENT-PES-025,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-038,,Monitoramento da concessão e manutenção de benefícios realizado,ENT-PES-037,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-039,,Ações de promoção da qualidade de vida implementadas,ENT-PES-012,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-040,,Monitoramento das ações de qualidade de vida realizado,ENT-PES-040,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-041,,Iniciativas de melhoria do ambiente organizacional apoiadas,ENT-PES-033,uorg=COAGR; cg=CGGP
+EQUALIZADOR,EQ-COAGR-042,,Planejamento integrado de recursos territoriais elaborado,ENT-ADM-050,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-043,,Priorização e coordenação da alocação de recursos realizadas,ENT-ADM-052,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-044,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-045,,Informações territoriais consolidadas e disponibilizadas,ENT-PLG-016,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-046,,Subsídios gerenciais para tomada de decisão elaborados,ENT-PLG-028,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-047,,Monitoramento de indicadores territoriais realizado,ENT-PCI-031,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-048,,Planejamento da execução dos recursos externos realizado,ENT-FIN-023,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-049,,Execução dos recursos externos acompanhada,ENT-FIN-011,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-COAGR-050,,Informações gerenciais sobre recursos externos consolidadas,ENT-FIN-019,uorg=COAGR; cg=CGPLAN
+EQUALIZADOR,EQ-CT-051,,Articulação entre unidades descentralizadas realizada,ENT-PES-014,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-052,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-053,,Monitoramento da integração territorial realizado,ENT-PES-039,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-054,,Estudos e análises territoriais elaborados,ENT-PES-028,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-055,,Monitoramento das informações territoriais realizado,ENT-PES-042,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-056,,Planejamento dos instrumentos de gestão apoiado,ENT-PES-048,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-057,,Subsídios técnicos para gestão das UCs elaborados,ENT-PES-068,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-058,,Subsídios para ordenamento territorial elaborados,ENT-PES-067,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-059,,Processos de ordenamento acompanhados,ENT-PES-055,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-060,,Monitoramento das ações territoriais realizado,ENT-PES-041,uorg=CT; cg=CGCAP
+EQUALIZADOR,EQ-CT-061,,Monitoramento das atividades de uso público realizado,ENT-SOC-041,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-062,,Informações sobre visitação consolidadas,ENT-SOC-026,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-063,,Relatórios de acompanhamento territorial elaborados,ENT-SOC-055,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-064,,Planejamento da visitação elaborado,ENT-SOC-046,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-065,,Subsídios técnicos para ordenamento da visitação produzidos,ENT-SOC-061,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-066,,Monitoramento da implementação do planejamento realizado,ENT-SOC-040,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-067,,Estruturação das ações de visitação apoiada,ENT-SOC-023,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-068,,Demandas relacionadas ao uso público atendidas,ENT-SOC-019,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-069,,Informações sobre visitação sistematizadas,ENT-TIC-019,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-070,,Planejamento das ações relacionadas aos serviços ambientais realizado,ENT-PLG-022,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-071,,Informações territoriais sobre serviços ambientais consolidadas,ENT-PLG-018,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-072,,Planejamento das ações de desenvolvimento sustentável apoiado,ENT-SOC-047,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-073,,Implementação de iniciativas sustentáveis acompanhada,ENT-SOC-025,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-074,,Informações territoriais consolidadas,ENT-SOC-027,uorg=CT; cg=CGEUP
+EQUALIZADOR,EQ-CT-075,,Informações sobre biodiversidade consolidadas e disponibilizadas,ENT-PCI-020,uorg=CT; cg=CGPEQ
+EQUALIZADOR,EQ-CT-076,,Monitoramento das informações territoriais para apoio à gestão realizado,ENT-PCI-029,uorg=CT; cg=CGPEQ
+EQUALIZADOR,EQ-CT-077,,Subsídios técnicos para tomada de decisão elaborados,ENT-PCI-048,uorg=CT; cg=CGPEQ
+EQUALIZADOR,EQ-CT-078,,Monitoramento da biodiversidade realizado,ENT-PCI-022,uorg=CT; cg=CGPEQ
+EQUALIZADOR,EQ-CT-079,,Informações para apoio à gestão das unidades consolidadas,ENT-PCI-018,uorg=CT; cg=CGPEQ
+EQUALIZADOR,EQ-CT-080,,Resultados do monitoramento sistematizados e acompanhados,ENT-TIC-026,uorg=CT; cg=CGPEQ
+EQUALIZADOR,EQ-CT-081,,Planejamento e coordenação das ações de proteção ambiental realizados,ENT-PRO-021,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-082,,Monitoramento das ações de proteção ambiental realizado,ENT-PRO-016,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-083,,Subsídios técnicos para proteção territorial elaborados,ENT-PRO-033,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-084,,Informações territoriais para apoio à proteção consolidadas,ENT-PRO-012,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-085,,Inteligência territorial aplicada à proteção produzida,ENT-PRO-014,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-086,,Informações estratégicas para tomada de decisão disponibilizadas,ENT-PRO-009,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-087,,Monitoramento territorial realizado,ENT-PRO-017,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-088,,Informações geoespaciais para apoio à fiscalização consolidadas,ENT-PRO-010,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-089,,Subsídios para direcionamento das ações de proteção elaborados,ENT-PRO-031,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-090,,Planejamento das ações de manejo integrado do fogo realizado,ENT-MIF-014,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-091,,Coordenação territorial das ações de manejo do fogo realizada,ENT-MIF-008,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-092,,Monitoramento dos resultados das ações de manejo realizado,ENT-MIF-010,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-093,,Subsídios técnicos para instrução processual elaborados,ENT-PRO-032,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-094,,Informações para apoio à responsabilização ambiental consolidadas,ENT-PRO-011,uorg=CT; cg=CGPRO
+EQUALIZADOR,EQ-CT-095,,Articulação territorial para implementação de políticas públicas realizada,ENT-PLG-008,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-096,,Apoio às ações de inclusão social executado,ENT-ADM-006,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-097,,Monitoramento dos resultados das ações territoriais realizado,ENT-PCI-033,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-098,,Subsídios técnicos para ordenamento do uso produzidos,ENT-PLG-032,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-099,,Acompanhamento das ações de ordenamento territorial realizado,ENT-PLG-002,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-100,,Informações territoriais para apoio à gestão consolidadas,ENT-PLG-017,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-101,,Informações sociais territorializadas consolidadas,ENT-PLG-015,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-102,,Monitoramento das informações para apoio à gestão realizado,ENT-PCI-028,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-103,,Subsídios para tomada de decisão elaborados,ENT-PLG-029,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-104,,Planejamento das ações de uso sustentável apoiado,ENT-SOC-048,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-105,,Implementação das ações de uso sustentável acompanhada,ENT-SOC-024,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-106,,Resultados das ações de uso sustentável monitorados,ENT-SOC-056,uorg=CT; cg=CGPT
+EQUALIZADOR,EQ-CT-107,,Articulação e apoio às instâncias participativas realizados,ENT-SOC-010,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-108,,Processos de governança territorial acompanhados,ENT-SOC-050,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-109,,Subsídios para tomada de decisão colegiada elaborados,ENT-SOC-060,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-110,,Ações de voluntariado coordenadas e apoiadas,ENT-SOC-006,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-111,,Participação social por meio do voluntariado promovida,ENT-SOC-045,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-112,,Ações de educação ambiental apoiadas,ENT-ADM-002,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-113,,Estratégias de disseminação de conteúdo socioambiental implementadas,ENT-SOC-021,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-114,,Resultados das ações de educação ambiental monitorados,ENT-PCI-043,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-115,,Articulação territorial para compatibilização de interesses realizada,ENT-PLG-007,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-116,,Subsídios técnicos para apoio à gestão participativa elaborados,ENT-PLG-030,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-117,,Monitoramento das ações de gestão territorial realizado,ENT-PCI-025,uorg=CT; cg=CGSAM
+EQUALIZADOR,EQ-CT-118,,Subsídios técnicos para regularização fundiária elaborados,ENT-PLG-033,uorg=CT; cg=CGTER
+EQUALIZADOR,EQ-CT-119,,Acompanhamento territorial das demandas fundiárias realizado,ENT-PLG-004,uorg=CT; cg=CGTER
+EQUALIZADOR,EQ-CT-120,,Informações fundiárias consolidadas para apoio à gestão,ENT-PLG-014,uorg=CT; cg=CGTER
+EQUALIZADOR,EQ-CT-121,,Subsídios técnicos para conservação da biodiversidade elaborados,ENT-CON-044,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-122,,Monitoramento das ações para conservação realizado,ENT-PCI-027,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-123,,Informações para apoio à tomada de decisão consolidadas,ENT-CON-013,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-124,,Planejamento das ações para redução de impactos ambientais realizado,ENT-PLG-021,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-125,,Implementação das ações de mitigação acompanhada,ENT-PLG-012,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-126,,Resultados das ações territoriais monitorados,ENT-PCI-045,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-127,,Planejamento das ações de restauração e recuperação apoiado,ENT-CON-021,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-128,,Implementação das ações de restauração acompanhada,ENT-CON-011,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-CT-129,,Resultados das ações de recuperação ambiental monitorados,ENT-PCI-044,uorg=CT; cg=CGCON
+EQUALIZADOR,EQ-DAS-130,,Informações institucionais consolidadas e divulgadas,ENT-TIC-017,uorg=DAS; cg=CGCS
+EQUALIZADOR,EQ-DAS-131,,Demandas institucionais de comunicação atendidas,ENT-TIC-011,uorg=DAS; cg=CGCS
+EQUALIZADOR,EQ-DAS-132,,Demandas institucionais e de controle social atendidas,ENT-GOV-012,uorg=DAS; cg=OUV
+EQUALIZADOR,EQ-DAS-133,,Informações institucionais consolidadas e disponibilizadas,ENT-GOV-017,uorg=DAS; cg=OUV
+EQUALIZADOR,EQ-DAS-134,,Monitoramento do atendimento institucional realizado,ENT-PCI-032,uorg=DAS; cg=OUV
+EQUALIZADOR,EQ-DAS-135,,Informações para transparência ativa disponibilizadas,ENT-ADM-038,uorg=DAS; cg=OUV
+EQUALIZADOR,EQ-DAS-136,,Atualização dos instrumentos de transparência realizada,ENT-ADM-014,uorg=DAS; cg=OUV
+EQUALIZADOR,EQ-DAS-137,,Monitoramento das ações de transparência realizado,ENT-PCI-026,uorg=DAS; cg=OUV
+EQUALIZADOR,EQ-DAS-138,,Atendimento às demandas dos órgãos de controle realizado,ENT-ADM-011,uorg=DAS; cg=AUDIT
+EQUALIZADOR,EQ-DAS-139,,Subsídios técnicos para respostas institucionais elaborados,ENT-ADM-055,uorg=DAS; cg=AUDIT
+EQUALIZADOR,EQ-DAS-140,,Monitoramento das recomendações e encaminhamentos realizado,ENT-PCI-030,uorg=DAS; cg=AUDIT
+EQUALIZADOR,EQ-DAS-141,,Gestão documental e administrativa regional realizada,ENT-ADM-034,uorg=DAS; cg=GABIN
+EQUALIZADOR,EQ-DAS-142,,Informações gerenciais consolidadas para suporte à gestão,ENT-ADM-036,uorg=DAS; cg=GABIN
+EQUALIZADOR,EQ-DAS-143,,Atendimento às demandas administrativas institucionais realizado,ENT-ADM-010,uorg=DAS; cg=GABIN
+EQUALIZADOR,EQ-GR-144,,Planejamentos temáticos coordenados,ENT-PES-049,uorg=GR; cg=CGCAP
+EQUALIZADOR,EQ-GR-145,,Monitoramento da execução dos planejamentos realizado,ENT-PES-038,uorg=GR; cg=CGCAP
+EQUALIZADOR,EQ-GR-146,,Ações de disseminação da inovação institucional apoiadas,ENT-ADM-001,uorg=GR; cg=CGPEQ
+EQUALIZADOR,EQ-GR-147,,Aplicação de soluções inovadoras para apoio à gestão incentivada,ENT-ADM-004,uorg=GR; cg=CGPEQ
+EQUALIZADOR,EQ-GR-148,,Monitoramento dos resultados institucionais realizado,ENT-PCI-035,uorg=GR; cg=CGPLAN
+EQUALIZADOR,EQ-GR-149,,Avaliação de desempenho das ações territoriais realizada,ENT-PCI-002,uorg=GR; cg=CGPLAN
+EQUALIZADOR,EQ-GR-150,,Informações de resultados sistematizadas para suporte à gestão,ENT-TIC-015,uorg=GR; cg=CGPLAN
+EQUALIZADOR,EQ-GR-151,,Implementação das diretrizes de governança da informação apoiada,ENT-TIC-013,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-152,,Monitoramento da gestão da informação realizado,ENT-TIC-024,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-153,,Informações institucionais consolidadas para suporte à decisão,ENT-TIC-018,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-154,,Implementação de soluções digitais apoiada,ENT-TIC-014,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-155,,Acompanhamento da utilização dos serviços digitais realizado,ENT-TIC-002,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-156,,Subsídios para aprimoramento dos processos digitais elaborados,ENT-TIC-029,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-157,,Ações de modernização institucional apoiadas,ENT-TIC-001,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-158,,Integração de soluções para suporte à gestão promovida,ENT-TIC-023,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-159,,Monitoramento das iniciativas de transformação institucional realizado,ENT-TIC-025,uorg=GR; cg=CGTI
+EQUALIZADOR,EQ-GR-160,,Implementação das diretrizes de proteção e governança de dados apoiada,ENT-PRO-008,uorg=GR; cg=OUV
+EQUALIZADOR,EQ-GR-161,,Monitoramento da conformidade no tratamento das informações realizado,ENT-PRO-015,uorg=GR; cg=OUV
+EQUALIZADOR,EQ-GR-162,,Planejamento institucional regional elaborado,ENT-ADM-049,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-163,,Monitoramento da execução do planejamento realizado,ENT-PCI-023,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-164,,Informações gerenciais para apoio à tomada de decisão consolidadas,ENT-ADM-037,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-165,,Identificação e monitoramento dos riscos institucionais realizados,ENT-PCI-016,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-166,,Implementação das ações de tratamento dos riscos acompanhada,ENT-PCI-017,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-167,,Informações para suporte à gestão de riscos consolidadas,ENT-PCI-019,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-168,,Implementação das diretrizes de governança de dados apoiada,ENT-GOV-014,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-169,,Monitoramento da gestão de dados e informações realizado,ENT-PCI-024,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-170,,Informações institucionais consolidadas para suporte à governança,ENT-GOV-018,uorg=GR; cg=CGGE
+EQUALIZADOR,EQ-GR-171,,Prestação de contas gerencial consolidada,ENT-ADM-051,uorg=GR; cg=AUDIT
+EQUALIZADOR,EQ-GR-172,,Informações gerenciais para prestação de contas sistematizadas,ENT-TIC-016,uorg=GR; cg=AUDIT
+EQUALIZADOR,EQ-GR-173,,Monitoramento dos resultados e encaminhamentos realizado,ENT-PCI-034,uorg=GR; cg=AUDIT
+EQUALIZADOR,EQ-GR-174,,Articulação institucional para apoio às ações regionais realizada,ENT-ADM-009,uorg=GR; cg=GABIN
+EQUALIZADOR,EQ-GR-175,,Apoio à cooperação institucional executado,ENT-ADM-005,uorg=GR; cg=GABIN
+EQUALIZADOR,EQ-GR-176,,Subsídios técnicos para instrução dos processos administrativos elaborados,ENT-GOV-046,uorg=GR / DAS / COAGR; cg=PFE
+EQUALIZADOR,EQ-GR-177,,Informações administrativas consolidadas para suporte à tomada de decisão,ENT-GOV-016,uorg=GR / DAS / COAGR; cg=PFE
+EQUALIZADOR,EQ-GR-178,,Atendimento às demandas institucionais de apoio administrativo realizado,ENT-GOV-005,uorg=GR / DAS / COAGR; cg=PFE
+EQUALIZADOR,EQ-SAT-179,,Informações territoriais para subsidiar processos de licenciamento consolidadas,ENT-IMP-006,uorg=SAT; cg=CGIMP
+EQUALIZADOR,EQ-SAT-180,,Subsídios técnicos para instrução dos processos de licenciamento elaborados,ENT-IMP-019,uorg=SAT; cg=CGIMP
+EQUALIZADOR,EQ-SAT-181,,Monitoramento das demandas relacionadas ao licenciamento realizado,ENT-IMP-010,uorg=SAT; cg=CGIMP
+EQUALIZADOR,EQ-SAT-182,,Apoio técnico aos processos ambientais realizado,ENT-PLG-006,uorg=SAT; cg=CGIMP
+EQUALIZADOR,EQ-SAT-183,,Subsídios técnicos para avaliação de impactos ambientais produzidos,ENT-PLG-031,uorg=SAT; cg=CGIMP
+EQUALIZADOR,EQ-SAT-184,,Acompanhamento territorial das demandas ambientais realizado,ENT-PLG-003,uorg=SAT; cg=CGIMP

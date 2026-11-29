@@ -1,0 +1,780 @@
+﻿id_entrega,tipologia_uorg,bloco_origem,detalhe_uorg
+ENT-ADM-001,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-001,gr_das_sat,GR_V4,GR
+ENT-ADM-002,ct_sap_ct,EQUALIZADOR,CT
+ENT-ADM-002,ct_sap_ct,GR_V4,CT
+ENT-ADM-003,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-003,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-004,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-004,gr_das_sat,GR_V4,GR
+ENT-ADM-005,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-005,gr_das_sat,GR_V4,GR
+ENT-ADM-006,ct_sap_ct,EQUALIZADOR,CT
+ENT-ADM-006,ct_sap_ct,GR_V4,CT
+ENT-ADM-007,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-008,cnpc_bases,CNPC_V4,BAV/MC Minas Gerais; BAV-MC Florianópolis; CBC - BAV CBC Norte; CBC - BAV CBC Sul; CECAV - BAV Rio Grande do Norte; CEPSUL - BAV Rio Grande; CMA - BAV Itamaracá; CMA - BAV Porto de
+ENT-ADM-008,sede_diretorias,CNPC_V4,BAV/MC Minas Gerais; BAV-MC Florianópolis; CBC - BAV CBC Norte; CBC - BAV CBC Sul; CECAV - BAV Rio Grande do Norte; CEPSUL - BAV Rio Grande; CMA - BAV Itamaracá; CMA - BAV Porto de
+ENT-ADM-009,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-009,gr_das_sat,GR_V4,GR
+ENT-ADM-010,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-010,gr_das_sat,GR_V4,DAS
+ENT-ADM-011,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-011,gr_das_sat,GR_V4,DAS
+ENT-ADM-012,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-013,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. Aérea; Div. de Admissibilidade e Prevenção; Div. de Apoio à Implementação de
+ENT-ADM-013,sede_diretorias,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. Aérea; Div. de Admissibilidade e Prevenção; Div. de Apoio à Implementação de
+ENT-ADM-014,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-014,gr_das_sat,GR_V4,DAS
+ENT-ADM-015,sede_diretorias,SEDE_V4,CGA; CGADM; CLOG; COASA-DIPL; DAP-COASA; DIFROT; DIPAT; DIPLAN; DPAT; DFROT
+ENT-ADM-015,sede_presidencia_seccionais,SEDE_V4,CGA; CGADM; CLOG; COASA-DIPL; DAP-COASA; DIFROT; DIPAT; DIPLAN; DPAT; DFROT
+ENT-ADM-016,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-017,sede_diretorias,SEDE_V4,CGADM; COASA-DIPL; COLIC; DAP-COASA; DCAD; DCONV; DFIS; DIPLAN; DLIC
+ENT-ADM-018,sede_diretorias,SEDE_V4,CGADM; COASA-DIPL; COLIC; DAP-COASA; DCAD; DCONV; DFIS; DIPLAN; DLIC
+ENT-ADM-019,acadebio,CNPC_V4,ACADEBio - Div. de Gestão Administrativa
+ENT-ADM-020,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-020,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-021,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-021,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-022,sede_diretorias,SEDE_V4,CGADM; COASA-DIPL; COLIC; DAP-COASA; DCAD; DCONV; DFIS; DIPLAN; DLIC
+ENT-ADM-023,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. Aérea; Div. de Admissibilidade e Prevenção; Div. de Apoio à Implementação de
+ENT-ADM-023,sede_diretorias,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. Aérea; Div. de Admissibilidade e Prevenção; Div. de Apoio à Implementação de
+ENT-ADM-024,sede_diretorias,SEDE_V4,CGA; CGADM; CLOG; COASA-DIPL; DAP-COASA; DIFROT; DIPAT; DIPLAN; DPAT; DFROT
+ENT-ADM-024,sede_presidencia_seccionais,SEDE_V4,CGA; CGADM; CLOG; COASA-DIPL; DAP-COASA; DIFROT; DIPAT; DIPLAN; DPAT; DFROT
+ENT-ADM-025,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-026,sede_diretorias,SEDE_V4,CGA; CGADM; CLOG; COASA-DIPL; DAP-COASA; DIFROT; DIPAT; DIPLAN; DPAT; DFROT
+ENT-ADM-026,sede_presidencia_seccionais,SEDE_V4,CGA; CGADM; CLOG; COASA-DIPL; DAP-COASA; DIFROT; DIPAT; DIPLAN; DPAT; DFROT
+ENT-ADM-027,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-027,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-028,sede_diretorias,SEDE_V4,CGA; GABIN; DIPLAN; CGADM; CLOG
+ENT-ADM-028,sede_presidencia_seccionais,SEDE_V4,CGA; GABIN; DIPLAN; CGADM; CLOG
+ENT-ADM-029,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-029,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-030,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-030,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-031,acadebio,CNPC_V4,ACADEBio - Setor de Infraestrutura
+ENT-ADM-032,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-032,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-033,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-034,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-034,gr_das_sat,GR_V4,DAS
+ENT-ADM-035,acadebio,CNPC_V4,ACADEBio - Div. de Gestão Administrativa
+ENT-ADM-036,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-036,gr_das_sat,GR_V4,DAS
+ENT-ADM-037,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-037,gr_das_sat,GR_V4,GR
+ENT-ADM-038,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-038,gr_das_sat,GR_V4,DAS
+ENT-ADM-039,sede_presidencia_seccionais,SEDE_V4,CGA; GABIN
+ENT-ADM-040,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-040,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-041,acadebio,CNPC_V4,ACADEBio - Setor de Infraestrutura
+ENT-ADM-042,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-043,sede_diretorias,SEDE_V4,CGADM; COASA-DIPL; COPEA; DAP-COASA; DIPLAN; DPEA
+ENT-ADM-044,sede_diretorias,SEDE_V4,CGADM; COASA-DIPL; COPEA; DAP-COASA; DIPLAN; DPEA
+ENT-ADM-045,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-045,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-046,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-ADM-047,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-047,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-048,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-048,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-049,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-049,gr_das_sat,GR_V4,GR
+ENT-ADM-050,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-050,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-051,gr_das_sat,EQUALIZADOR,GR
+ENT-ADM-051,gr_das_sat,GR_V4,GR
+ENT-ADM-052,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-052,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-053,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-ADM-053,coagr_diloc_sefin,GR_V4,COAGR
+ENT-ADM-054,sede_diretorias,SEDE_V4,CGADM; COASA-DIPL; COPEA; DAP-COASA; DIPLAN; DPEA
+ENT-ADM-055,gr_das_sat,EQUALIZADOR,DAS
+ENT-ADM-055,gr_das_sat,GR_V4,DAS
+ENT-CON-001,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-CON-001,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-CON-002,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-003,sede_diretorias,SEDE_V4,CGCON; CMEEI; COTAB; DAT-COTAB; DIBIO
+ENT-CON-004,sede_diretorias,SEDE_V4,CBC; CGCON; COTAB; DAT-COTAB; DIBIO
+ENT-CON-005,sede_diretorias,SEDE_V4,CGCON; COESP; COTAB; DAT-COTAB; DIBIO
+ENT-CON-006,sede_diretorias,SEDE_V4,CBC; CGCON; COTAB; DAT-COTAB; DIBIO
+ENT-CON-007,sede_diretorias,SEDE_V4,CGCON; COFAU; COTAB; DAT-COTAB; DIBIO; COESP
+ENT-CON-008,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-008,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-009,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-010,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-011,ct_sap_ct,EQUALIZADOR,CT
+ENT-CON-011,ct_sap_ct,GR_V4,CT
+ENT-CON-012,sede_diretorias,SEDE_V4,CGCON; COPAN; COPESC; COTAB; DAT-COTAB; DIBIO; DICON
+ENT-CON-013,ct_sap_ct,EQUALIZADOR,CT
+ENT-CON-013,ct_sap_ct,GR_V4,CT
+ENT-CON-014,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-015,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-015,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-016,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-017,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-018,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-019,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-020,sede_diretorias,SEDE_V4,CGCON; CMEEI; COTAB; DAT-COTAB; DIBIO
+ENT-CON-021,ct_sap_ct,EQUALIZADOR,CT
+ENT-CON-021,ct_sap_ct,GR_V4,CT
+ENT-CON-022,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-023,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-023,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-024,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-024,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-025,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-025,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-026,sede_diretorias,SEDE_V4,CGCON; COPAN; COPESC; COTAB; DAT-COTAB; DIBIO; DICON
+ENT-CON-027,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-028,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-029,sede_diretorias,SEDE_V4,CGCON; CMEEI; COTAB; DAT-COTAB; DIBIO
+ENT-CON-030,sede_diretorias,SEDE_V4,CBC; CGCON; COTAB; DAT-COTAB; DIBIO
+ENT-CON-031,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica
+ENT-CON-031,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica
+ENT-CON-032,sede_diretorias,SEDE_V4,CGCON; COTAB; DAT-COTAB; DIBIO; DICON
+ENT-CON-033,sede_diretorias,SEDE_V4,CGCON; COTAB; DAT-COTAB; DIBIO; DICON
+ENT-CON-034,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-035,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-CON-036,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-CON-036,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-CON-037,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-CON-037,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-CON-038,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-038,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-039,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-039,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-040,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-040,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-041,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-041,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-042,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-042,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-043,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-043,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-CON-044,ct_sap_ct,EQUALIZADOR,CT
+ENT-CON-044,ct_sap_ct,GR_V4,CT
+ENT-FIN-001,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-001,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-002,sede_diretorias,SEDE_V4,CGFIN; COASA-DIPL; COFIN; DAP-COASA; DIARR; DIPLAN
+ENT-FIN-003,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-003,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-004,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-004,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-005,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-005,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-006,sede_diretorias,SEDE_V4,CGFIN; COASA-DIPL; COFIN; DAP-COASA; DIARR; DIPLAN
+ENT-FIN-007,sede_diretorias,SEDE_V4,CGFIN; COASA-DIPL; CONT; DAP-COASA; DIPLAN; SEACON
+ENT-FIN-008,sede_diretorias,SEDE_V4,CGA; CGPLAN; COASA-DIPL; COCAM; COGEP; DAP-COASA; DCECAM; DECAM; DIPLAN; SEPREX
+ENT-FIN-008,sede_presidencia_seccionais,SEDE_V4,CGA; CGPLAN; COASA-DIPL; COCAM; COGEP; DAP-COASA; DCECAM; DECAM; DIPLAN; SEPREX
+ENT-FIN-009,sede_diretorias,SEDE_V4,CGPLAN; COASA-DIPL; COCAM; COMAG; DAP-COASA; DIPLAN
+ENT-FIN-010,sede_diretorias,SEDE_V4,CGPLAN; COASA-DIPL; COMAG; DAP-COASA; DIPLAN
+ENT-FIN-011,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-011,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-012,sede_diretorias,SEDE_V4,CGA; CGFIN; COASA-DIPL; COFIN; COOR; DAP-COASA; DEOR; DIPLAN; COOR; COFIN
+ENT-FIN-012,sede_presidencia_seccionais,SEDE_V4,CGA; CGFIN; COASA-DIPL; COFIN; COOR; DAP-COASA; DEOR; DIPLAN; COOR; COFIN
+ENT-FIN-013,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-013,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-014,sede_diretorias,SEDE_V4,CGA; CGPLAN; COASA-DIPL; COCAM; COGEP; DAP-COASA; DCECAM; DECAM; DIPLAN; SEPREX
+ENT-FIN-014,sede_presidencia_seccionais,SEDE_V4,CGA; CGPLAN; COASA-DIPL; COCAM; COGEP; DAP-COASA; DCECAM; DECAM; DIPLAN; SEPREX
+ENT-FIN-015,sede_diretorias,SEDE_V4,CGA; CGFIN; COASA-DIPL; COFIN; COOR; DAP-COASA; DEOR; DIPLAN; COOR; COFIN
+ENT-FIN-015,sede_presidencia_seccionais,SEDE_V4,CGA; CGFIN; COASA-DIPL; COFIN; COOR; DAP-COASA; DEOR; DIPLAN; COOR; COFIN
+ENT-FIN-016,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-FIN-017,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-FIN-018,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-018,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-019,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-019,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-020,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-020,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-021,sede_diretorias,SEDE_V4,CGPLAN; COASA-DIPL; COGEP; DAP-COASA; DIPLAN; SEPREX
+ENT-FIN-022,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-022,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-023,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-023,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-024,sede_diretorias,SEDE_V4,CGPLAN; COASA-DIPL; COMAG; DAP-COASA; DIPLAN
+ENT-FIN-025,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-FIN-026,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-026,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-027,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-027,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-028,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-028,coagr_diloc_sefin,GR_V4,COAGR
+ENT-FIN-029,sede_diretorias,SEDE_V4,CGPLAN; COASA-DIPL; COGEP; COMAG; DAP-COASA; DIPLAN
+ENT-FIN-030,sede_diretorias,SEDE_V4,CGPLAN; COASA-DIPL; COGEP; COMAG; DAP-COASA; DIPLAN
+ENT-FIN-031,sede_diretorias,SEDE_V4,CGGE; CGPLAN; CGSAM; COASA-DIPL; COGEP; DAP-COASA; DIPLAN; DPAR; SEPREX; DECAM; DCECAM
+ENT-FIN-031,sede_presidencia_seccionais,SEDE_V4,CGGE; CGPLAN; CGSAM; COASA-DIPL; COGEP; DAP-COASA; DIPLAN; DPAR; SEPREX; DECAM; DCECAM
+ENT-FIN-032,sede_diretorias,SEDE_V4,CGGE; CGPLAN; CGSAM; COASA-DIPL; COGEP; DAP-COASA; DIPLAN; DPAR; SEPREX; DECAM; DCECAM
+ENT-FIN-032,sede_presidencia_seccionais,SEDE_V4,CGGE; CGPLAN; CGSAM; COASA-DIPL; COGEP; DAP-COASA; DIPLAN; DPAR; SEPREX; DECAM; DCECAM
+ENT-FIN-033,sede_diretorias,SEDE_V4,CGA; CGFIN; COASA-DIPL; COFIN; COOR; DAP-COASA; DEOR; DIPLAN; COOR; COFIN
+ENT-FIN-033,sede_presidencia_seccionais,SEDE_V4,CGA; CGFIN; COASA-DIPL; COFIN; COOR; DAP-COASA; DEOR; DIPLAN; COOR; COFIN
+ENT-FIN-034,sede_diretorias,SEDE_V4,CGFIN; COASA-DIPL; CONT; DAP-COASA; DIPLAN; SEACON; COFIN
+ENT-FIN-035,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-FIN-035,coagr_diloc_sefin,GR_V4,COAGR
+ENT-GOV-001,sede_diretorias,SEDE_V4,CORR; CORREGED; DAPREV; GABIN; DIAP; PRESID
+ENT-GOV-001,sede_presidencia_seccionais,SEDE_V4,CORR; CORREGED; DAPREV; GABIN; DIAP; PRESID
+ENT-GOV-002,sede_presidencia_seccionais,SEDE_V4,CGGE; CGOV; PRESID
+ENT-GOV-003,sede_presidencia_seccionais,SEDE_V4,DAI; PRESID; GABIN
+ENT-GOV-004,sede_diretorias,SEDE_V4,CGA; GABIN; DIMAN; CGPRO; COPRO; DIBIO
+ENT-GOV-004,sede_presidencia_seccionais,SEDE_V4,CGA; GABIN; DIMAN; CGPRO; COPRO; DIBIO
+ENT-GOV-005,coagr_diloc_sefin,EQUALIZADOR,GR / DAS / COAGR
+ENT-GOV-005,coagr_diloc_sefin,GR_V4,GR / DAS / COAGR
+ENT-GOV-005,gr_das_sat,EQUALIZADOR,GR / DAS / COAGR
+ENT-GOV-005,gr_das_sat,GR_V4,GR / DAS / COAGR
+ENT-GOV-006,sede_diretorias,SEDE_V4,CGGE; CGOV; PRESID; DIPLAN; CGGP; DGEFT
+ENT-GOV-006,sede_presidencia_seccionais,SEDE_V4,CGGE; CGOV; PRESID; DIPLAN; CGGP; DGEFT
+ENT-GOV-007,acadebio,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-007,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-007,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-008,sede_presidencia_seccionais,SEDE_V4,GABIN; SECET
+ENT-GOV-009,sede_presidencia_seccionais,SEDE_V4,GABIN; SECET
+ENT-GOV-010,sede_diretorias,SEDE_V4,GABIN; PFE; PRESID; DIMAN; DIBIO
+ENT-GOV-010,sede_presidencia_seccionais,SEDE_V4,GABIN; PFE; PRESID; DIMAN; DIBIO
+ENT-GOV-011,sede_presidencia_seccionais,SEDE_V4,DPL; PRESID; GABIN
+ENT-GOV-012,gr_das_sat,EQUALIZADOR,DAS
+ENT-GOV-012,gr_das_sat,GR_V4,DAS
+ENT-GOV-013,sede_presidencia_seccionais,SEDE_V4,CGOV; PRESID; CGGE
+ENT-GOV-014,gr_das_sat,EQUALIZADOR,GR
+ENT-GOV-014,gr_das_sat,GR_V4,GR
+ENT-GOV-015,sede_presidencia_seccionais,SEDE_V4,DPAE; PRESID; CGGE
+ENT-GOV-016,coagr_diloc_sefin,EQUALIZADOR,GR / DAS / COAGR
+ENT-GOV-016,coagr_diloc_sefin,GR_V4,GR / DAS / COAGR
+ENT-GOV-016,gr_das_sat,EQUALIZADOR,GR / DAS / COAGR
+ENT-GOV-016,gr_das_sat,GR_V4,GR / DAS / COAGR
+ENT-GOV-017,gr_das_sat,EQUALIZADOR,DAS
+ENT-GOV-017,gr_das_sat,GR_V4,DAS
+ENT-GOV-018,gr_das_sat,EQUALIZADOR,GR
+ENT-GOV-018,gr_das_sat,GR_V4,GR
+ENT-GOV-019,sede_presidencia_seccionais,SEDE_V4,DINFI; DNOVA; PRESID; CGGE
+ENT-GOV-020,sede_presidencia_seccionais,SEDE_V4,DAI; PRESID; GABIN
+ENT-GOV-021,sede_presidencia_seccionais,SEDE_V4,CGOV; PRESID; CGGE
+ENT-GOV-022,sede_presidencia_seccionais,SEDE_V4,DINFI; DNOVA; PRESID; CGGE
+ENT-GOV-023,sede_presidencia_seccionais,SEDE_V4,CGGE; CGOV; PRESID
+ENT-GOV-024,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual; PRESID; CGGE; CGOV"
+ENT-GOV-025,sede_presidencia_seccionais,SEDE_V4,DPAE; PRESID; GABIN; Assessoria; CGGE
+ENT-GOV-026,acadebio,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-026,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-026,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-027,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-027,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-028,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-028,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-029,sede_presidencia_seccionais,SEDE_V4,GABIN; SECET
+ENT-GOV-030,sede_diretorias,SEDE_V4,AUDIT; DAPREV; DPA; PRESID
+ENT-GOV-030,sede_presidencia_seccionais,SEDE_V4,AUDIT; DAPREV; DPA; PRESID
+ENT-GOV-031,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-031,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-032,sede_diretorias,SEDE_V4,CORR; CORREGED; DAPREV; GABIN; DIAP; PRESID
+ENT-GOV-032,sede_presidencia_seccionais,SEDE_V4,CORR; CORREGED; DAPREV; GABIN; DIAP; PRESID
+ENT-GOV-033,sede_presidencia_seccionais,SEDE_V4,CGOV; PRESID; CGGE
+ENT-GOV-034,sede_presidencia_seccionais,SEDE_V4,DINFI; DNOVA; PRESID; CGGE
+ENT-GOV-035,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual; PRESID; CGGE; CGOV; DPAE; DIPLAN; CGGP; COCAGE"
+ENT-GOV-035,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual; PRESID; CGGE; CGOV; DPAE; DIPLAN; CGGP; COCAGE"
+ENT-GOV-036,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual; PRESID; CGGE; CGOV; DPAE; DIPLAN; CGGP; COCAGE"
+ENT-GOV-036,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual; PRESID; CGGE; CGOV; DPAE; DIPLAN; CGGP; COCAGE"
+ENT-GOV-037,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-037,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-038,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-038,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-GOV-039,sede_presidencia_seccionais,SEDE_V4,CGGE; CGOV; PRESID; DNOVA
+ENT-GOV-040,sede_diretorias,SEDE_V4,AUDIT; DAPREV; DPA; PRESID
+ENT-GOV-040,sede_presidencia_seccionais,SEDE_V4,AUDIT; DAPREV; DPA; PRESID
+ENT-GOV-041,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-GOV-041,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-GOV-042,sede_presidencia_seccionais,SEDE_V4,CGOV; PRESID; CGGE
+ENT-GOV-043,sede_diretorias,SEDE_V4,AUDIT; DAPREV; DPA; PRESID
+ENT-GOV-043,sede_presidencia_seccionais,SEDE_V4,AUDIT; DAPREV; DPA; PRESID
+ENT-GOV-044,sede_presidencia_seccionais,SEDE_V4,DINFI; DNOVA; PRESID; CGGE
+ENT-GOV-045,acadebio,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-045,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-045,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-GOV-046,coagr_diloc_sefin,EQUALIZADOR,GR / DAS / COAGR
+ENT-GOV-046,coagr_diloc_sefin,GR_V4,GR / DAS / COAGR
+ENT-GOV-046,gr_das_sat,EQUALIZADOR,GR / DAS / COAGR
+ENT-GOV-046,gr_das_sat,GR_V4,GR / DAS / COAGR
+ENT-IMP-001,sede_diretorias,SEDE_V4,CGIMP; COMALI; COTAB; DAT-COTAB; DIBIO
+ENT-IMP-002,sede_diretorias,SEDE_V4,CGIMP; COAD; COTAB; DAT-COTAB; DIBIO
+ENT-IMP-003,sede_diretorias,SEDE_V4,CGIMP; COGINF; COTAB; DAT-COTAB; DIBIO
+ENT-IMP-004,cnpc_bases,CNPC_V4,TAMAR - CNPC das Tartarugas Marinhas e da Biodiv. Marinha do Leste
+ENT-IMP-004,sede_diretorias,CNPC_V4,TAMAR - CNPC das Tartarugas Marinhas e da Biodiv. Marinha do Leste
+ENT-IMP-005,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-005,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-006,gr_das_sat,EQUALIZADOR,SAT
+ENT-IMP-006,gr_das_sat,GR_V4,SAT
+ENT-IMP-007,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-IMP-008,sede_diretorias,SEDE_V4,CGIMP; COMALI; COTAB; DAT-COTAB; DIBIO
+ENT-IMP-009,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-IMP-010,gr_das_sat,EQUALIZADOR,SAT
+ENT-IMP-010,gr_das_sat,GR_V4,SAT
+ENT-IMP-011,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-011,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-012,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-012,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-013,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-013,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-IMP-014,cnpc_bases,CNPC_V4,CNPT - CNPC da Sociobiodiv. Assoc. a Povos e Comun. Tradicionais
+ENT-IMP-014,sede_diretorias,CNPC_V4,CNPT - CNPC da Sociobiodiv. Assoc. a Povos e Comun. Tradicionais
+ENT-IMP-015,cnpc_bases,CNPC_V4,TAMAR - CNPC das Tartarugas Marinhas e da Biodiv. Marinha do Leste; CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP
+ENT-IMP-015,sede_diretorias,CNPC_V4,TAMAR - CNPC das Tartarugas Marinhas e da Biodiv. Marinha do Leste; CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP
+ENT-IMP-016,cnpc_bases,CNPC_V4,CECAV - CNPC de Cavernas
+ENT-IMP-016,sede_diretorias,CNPC_V4,CECAV - CNPC de Cavernas
+ENT-IMP-017,cnpc_bases,CNPC_V4,CECAV - CNPC de Cavernas
+ENT-IMP-017,sede_diretorias,CNPC_V4,CECAV - CNPC de Cavernas
+ENT-IMP-018,cnpc_bases,CNPC_V4,CEPNOR - CNPC da Biodiversidade Marinha do Norte; CNPT - CNPC da Sociobiodiv. Assoc. a Povos e Comun. Tradicionais
+ENT-IMP-018,sede_diretorias,CNPC_V4,CEPNOR - CNPC da Biodiversidade Marinha do Norte; CNPT - CNPC da Sociobiodiv. Assoc. a Povos e Comun. Tradicionais
+ENT-IMP-019,gr_das_sat,EQUALIZADOR,SAT
+ENT-IMP-019,gr_das_sat,GR_V4,SAT
+ENT-MIF-001,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-002,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-003,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-004,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-005,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-006,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo; Div. de Gestão do Conhecimento em MIF
+ENT-MIF-007,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-008,ct_sap_ct,EQUALIZADOR,CT
+ENT-MIF-008,ct_sap_ct,GR_V4,CT
+ENT-MIF-009,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-010,ct_sap_ct,EQUALIZADOR,CT
+ENT-MIF-010,ct_sap_ct,GR_V4,CT
+ENT-MIF-011,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-012,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-MIF-013,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-014,ct_sap_ct,EQUALIZADOR,CT
+ENT-MIF-014,ct_sap_ct,GR_V4,CT
+ENT-MIF-015,sede_diretorias,CNPC_V4,Div. de Gestão do Conhecimento em MIF
+ENT-MIF-016,sede_diretorias,CNPC_V4,Div. de Gestão do Conhecimento em MIF
+ENT-MIF-017,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-018,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-019,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-MIF-020,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo; Div. de Gestão do Conhecimento em MIF
+ENT-PCI-001,sede_diretorias,SEDE_V4,CGPEQ; COPEG; COTAB; DAT-COTAB; DIBIO
+ENT-PCI-002,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-002,gr_das_sat,GR_V4,GR
+ENT-PCI-003,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-PCI-004,sede_diretorias,SEDE_V4,CGPEQ; COMOB; COTAB; DAT-COTAB; DIBIO
+ENT-PCI-005,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PCI-005,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PCI-006,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PCI-007,sede_diretorias,SEDE_V4,CGPEQ; COMOB; COTAB; DAT-COTAB; DIBIO
+ENT-PCI-008,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. de Gestão do Conhecimento em MIF; CBC - CNPC em Biodiv. e Restauração Ecológ
+ENT-PCI-008,cnpc_bases,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. de Gestão do Conhecimento em MIF; CBC - CNPC em Biodiv. e Restauração Ecológ
+ENT-PCI-008,sede_diretorias,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas; ACADEBio - Div. de Gestão Administrativa; Div. de Gestão do Conhecimento em MIF; CBC - CNPC em Biodiv. e Restauração Ecológ
+ENT-PCI-009,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PCI-009,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PCI-010,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PCI-010,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PCI-011,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PCI-011,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PCI-012,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-PCI-013,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PCI-014,sede_diretorias,SEDE_V4,CGPEQ; COECE; COTAB; DAT-COTAB; DIBIO
+ENT-PCI-015,sede_diretorias,CNPC_V4,CEMIF - Centro Especial. em Manejo Integ. do Fogo
+ENT-PCI-016,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-016,gr_das_sat,GR_V4,GR
+ENT-PCI-017,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-017,gr_das_sat,GR_V4,GR
+ENT-PCI-018,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-018,ct_sap_ct,GR_V4,CT
+ENT-PCI-019,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-019,gr_das_sat,GR_V4,GR
+ENT-PCI-020,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-020,ct_sap_ct,GR_V4,CT
+ENT-PCI-021,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-PCI-021,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-PCI-022,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-022,ct_sap_ct,GR_V4,CT
+ENT-PCI-023,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PCI-023,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PCI-023,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-023,gr_das_sat,GR_V4,GR
+ENT-PCI-024,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-024,gr_das_sat,GR_V4,GR
+ENT-PCI-025,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-025,ct_sap_ct,GR_V4,CT
+ENT-PCI-026,gr_das_sat,EQUALIZADOR,DAS
+ENT-PCI-026,gr_das_sat,GR_V4,DAS
+ENT-PCI-027,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-027,ct_sap_ct,GR_V4,CT
+ENT-PCI-028,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-028,ct_sap_ct,GR_V4,CT
+ENT-PCI-029,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-029,ct_sap_ct,GR_V4,CT
+ENT-PCI-030,gr_das_sat,EQUALIZADOR,DAS
+ENT-PCI-030,gr_das_sat,GR_V4,DAS
+ENT-PCI-031,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PCI-031,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PCI-032,gr_das_sat,EQUALIZADOR,DAS
+ENT-PCI-032,gr_das_sat,GR_V4,DAS
+ENT-PCI-033,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-033,ct_sap_ct,GR_V4,CT
+ENT-PCI-034,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-034,gr_das_sat,GR_V4,GR
+ENT-PCI-035,gr_das_sat,EQUALIZADOR,GR
+ENT-PCI-035,gr_das_sat,GR_V4,GR
+ENT-PCI-036,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PCI-037,cnpc_bases,CNPC_V4,Div. de Gestão do Conhecimento em MIF; CEMAVE - CNPC de Aves Silvestres; RAN - CNPC de Répteis e Anfíbios; CENAP - CNPC de Mamíferos Carnívoros; CPB - CNPC de Primatas e Xenartros;
+ENT-PCI-037,sede_diretorias,CNPC_V4,Div. de Gestão do Conhecimento em MIF; CEMAVE - CNPC de Aves Silvestres; RAN - CNPC de Répteis e Anfíbios; CENAP - CNPC de Mamíferos Carnívoros; CPB - CNPC de Primatas e Xenartros;
+ENT-PCI-038,cnpc_bases,CNPC_V4,Div. de Gestão do Conhecimento em MIF; CEMAVE - CNPC de Aves Silvestres; RAN - CNPC de Répteis e Anfíbios; CENAP - CNPC de Mamíferos Carnívoros; CPB - CNPC de Primatas e Xenartros;
+ENT-PCI-038,sede_diretorias,CNPC_V4,Div. de Gestão do Conhecimento em MIF; CEMAVE - CNPC de Aves Silvestres; RAN - CNPC de Répteis e Anfíbios; CENAP - CNPC de Mamíferos Carnívoros; CPB - CNPC de Primatas e Xenartros;
+ENT-PCI-039,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PCI-040,sede_diretorias,SEDE_V4,CGPEQ; COECE; COTAB; DAT-COTAB; DIBIO
+ENT-PCI-041,sede_diretorias,SEDE_V4,CGPEQ; COPEG; COTAB; DAT-COTAB; DIBIO; Revista BioBrasil
+ENT-PCI-042,sede_diretorias,SEDE_V4,CGPEQ; COECE; COTAB; DAT-COTAB; DIBIO
+ENT-PCI-043,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-043,ct_sap_ct,GR_V4,CT
+ENT-PCI-044,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-044,ct_sap_ct,GR_V4,CT
+ENT-PCI-045,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-045,ct_sap_ct,GR_V4,CT
+ENT-PCI-046,cnpc_bases,CNPC_V4,CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CPB - CNPC de Primatas e Xenartros; CECAV - CNPC de Cavernas; TAMAR - CNPC das Tartarugas Marinhas e da Biod
+ENT-PCI-046,sede_diretorias,CNPC_V4,CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CPB - CNPC de Primatas e Xenartros; CECAV - CNPC de Cavernas; TAMAR - CNPC das Tartarugas Marinhas e da Biod
+ENT-PCI-047,sede_diretorias,SEDE_V4,CGPEQ; COPEG; COTAB; DAT-COTAB; DIBIO; DIT-COPEG; DIT/COPEG; COECE
+ENT-PCI-048,ct_sap_ct,EQUALIZADOR,CT
+ENT-PCI-048,ct_sap_ct,GR_V4,CT
+ENT-PES-001,acadebio,SEDE_V4,ACADEBio; CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; DEAPE; DGADM; SEAD; DICAPE/COAPE
+ENT-PES-001,sede_diretorias,SEDE_V4,ACADEBio; CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; DEAPE; DGADM; SEAD; DICAPE/COAPE
+ENT-PES-002,sede_diretorias,SEDE_V4,CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN
+ENT-PES-003,acadebio,CNPC_V4,ACADEBio - Setor de Educ. à Distância
+ENT-PES-004,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-005,acadebio,CNPC_V4,ACADEBio - Setor de Educ. à Distância
+ENT-PES-006,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-007,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-008,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-009,sede_diretorias,SEDE_V4,CGGP; COASA-DIPL; DAP-COASA; DGEFT; DIPLAN; SEQVT; DIATA
+ENT-PES-010,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-011,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-011,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-012,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-012,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-013,acadebio,CNPC_V4,ACADEBio - Setor de Educ. à Distância
+ENT-PES-014,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-014,ct_sap_ct,GR_V4,CT
+ENT-PES-015,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-016,acadebio,SEDE_V4,CGGP; COAPE; COASA-DIPL; COCAGE; DAP-COASA; DIATA; DICAPE; DIPAG; DIPLAN; DICAPE/COAPE; ACADEBio
+ENT-PES-016,sede_diretorias,SEDE_V4,CGGP; COAPE; COASA-DIPL; COCAGE; DAP-COASA; DIATA; DICAPE; DIPAG; DIPLAN; DICAPE/COAPE; ACADEBio
+ENT-PES-017,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-018,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-019,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-019,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-020,sede_diretorias,SEDE_V4,CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN
+ENT-PES-021,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-022,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-023,sede_diretorias,SEDE_V4,CGGP; COASA-DIPL; DAP-COASA; DGEFT; DIPLAN; SEQVT
+ENT-PES-024,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-024,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-025,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-025,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-026,sede_diretorias,SEDE_V4,CGGP; CGOV; COASA-DIPL; COCAGE; COGEP; DAP-COASA; DIPLAN
+ENT-PES-026,sede_presidencia_seccionais,SEDE_V4,CGGP; CGOV; COASA-DIPL; COCAGE; COGEP; DAP-COASA; DIPLAN
+ENT-PES-027,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-028,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-028,ct_sap_ct,GR_V4,CT
+ENT-PES-029,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-030,sede_diretorias,SEDE_V4,CGGP; COAPE; COASA-DIPL; COCAGE; DAP-COASA; DIATA; DICAPE; DIPAG; DIPLAN; DICAPE/COAPE
+ENT-PES-031,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-032,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-032,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-033,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-033,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-034,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade; ACADEBio - Setor de Educ. à Distância
+ENT-PES-035,sede_diretorias,SEDE_V4,CGGP; CGOV; COASA-DIPL; COCAGE; COGEP; DAP-COASA; DIPLAN
+ENT-PES-035,sede_presidencia_seccionais,SEDE_V4,CGGP; CGOV; COASA-DIPL; COCAGE; COGEP; DAP-COASA; DIPLAN
+ENT-PES-036,sede_diretorias,SEDE_V4,CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; SEQVT
+ENT-PES-037,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-037,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-038,gr_das_sat,EQUALIZADOR,GR
+ENT-PES-038,gr_das_sat,GR_V4,GR
+ENT-PES-039,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-039,ct_sap_ct,GR_V4,CT
+ENT-PES-040,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-040,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-041,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-041,ct_sap_ct,GR_V4,CT
+ENT-PES-042,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-042,ct_sap_ct,GR_V4,CT
+ENT-PES-043,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-043,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-044,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-044,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-045,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-045,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-046,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-047,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-047,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-048,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-048,ct_sap_ct,GR_V4,CT
+ENT-PES-049,gr_das_sat,EQUALIZADOR,GR
+ENT-PES-049,gr_das_sat,GR_V4,GR
+ENT-PES-050,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-051,acadebio,SEDE_V4,ACADEBio; CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; DEAPE; DGADM; SEAD
+ENT-PES-051,sede_diretorias,SEDE_V4,ACADEBio; CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; DEAPE; DGADM; SEAD
+ENT-PES-052,acadebio,SEDE_V4,ACADEBio; CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; DEAPE; DGADM; SEAD
+ENT-PES-052,sede_diretorias,SEDE_V4,ACADEBio; CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; DEAPE; DGADM; SEAD
+ENT-PES-053,sede_diretorias,SEDE_V4,CGGP; COASA-DIPL; COCAGE; DAP-COASA; DIPLAN; SEQVT
+ENT-PES-054,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-055,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-055,ct_sap_ct,GR_V4,CT
+ENT-PES-056,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-057,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-058,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-059,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-059,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-060,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-061,sede_diretorias,SEDE_V4,CGGP; COAPE; COASA-DIPL; COCAGE; DAP-COASA; DIATA; DICAPE; DIPAG; DIPLAN
+ENT-PES-062,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-063,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-064,acadebio,CNPC_V4,ACADEBio - Div. de Educ. Corporat. e Desenv. de Pessoas
+ENT-PES-065,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-065,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-066,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PES-066,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PES-067,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-067,ct_sap_ct,GR_V4,CT
+ENT-PES-068,ct_sap_ct,EQUALIZADOR,CT
+ENT-PES-068,ct_sap_ct,GR_V4,CT
+ENT-PES-069,acadebio,CNPC_V4,ACADEBio - Centro de Form. em Conserv. da Biodiversidade
+ENT-PES-070,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PES-070,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PLG-001,sede_diretorias,SEDE_V4,CCOL; CGTER; COTAT; DAT-COTAT; DISAT; SOP-CGTER
+ENT-PLG-002,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-002,ct_sap_ct,GR_V4,CT
+ENT-PLG-003,gr_das_sat,EQUALIZADOR,SAT
+ENT-PLG-003,gr_das_sat,GR_V4,SAT
+ENT-PLG-004,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-004,ct_sap_ct,GR_V4,CT
+ENT-PLG-005,sede_diretorias,SEDE_V4,COTAM; DAT-CGCAP; DAT-COTAM; DIMAN; CGCAP; DAT
+ENT-PLG-006,gr_das_sat,EQUALIZADOR,SAT
+ENT-PLG-006,gr_das_sat,GR_V4,SAT
+ENT-PLG-007,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-007,ct_sap_ct,GR_V4,CT
+ENT-PLG-008,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-008,ct_sap_ct,GR_V4,CT
+ENT-PLG-009,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PLG-010,sede_diretorias,SEDE_V4,COCUC; COTAM; DAT-COTAM; DIMAN; CGCAP; DAT
+ENT-PLG-011,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PLG-012,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-012,ct_sap_ct,GR_V4,CT
+ENT-PLG-013,sede_diretorias,SEDE_V4,CGTER; COGEF; COTAT; DAT-COTAT; DISAT; SOP-CGTER
+ENT-PLG-014,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-014,ct_sap_ct,GR_V4,CT
+ENT-PLG-015,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-015,ct_sap_ct,GR_V4,CT
+ENT-PLG-016,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PLG-016,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PLG-017,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-017,ct_sap_ct,GR_V4,CT
+ENT-PLG-018,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-018,ct_sap_ct,GR_V4,CT
+ENT-PLG-019,sede_diretorias,SEDE_V4,COTAM; DAT-COTAM; DGTI; DIMAN; CGCAP
+ENT-PLG-020,sede_diretorias,SEDE_V4,COTAM; DAT-COTAM; DGTI; DIMAN
+ENT-PLG-021,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-021,ct_sap_ct,GR_V4,CT
+ENT-PLG-022,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-022,ct_sap_ct,GR_V4,CT
+ENT-PLG-023,sede_diretorias,SEDE_V4,COMAN; COTAM; DAT-COTAM; DIMAN; DMOP; CGCAP
+ENT-PLG-024,sede_diretorias,SEDE_V4,COMAN; COTAM; DAT-COTAM; DIMAN; CGCAP
+ENT-PLG-025,sede_diretorias,SEDE_V4,CGTER; CODIM; COTAT; DAT-COTAT; DISAT; SOP-CGTER
+ENT-PLG-026,sede_diretorias,SEDE_V4,CGTER; COINI; COTAT; DAT-COTAT; DISAT; DITER; SOP-CGTER; COGEF
+ENT-PLG-027,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PLG-028,coagr_diloc_sefin,EQUALIZADOR,COAGR
+ENT-PLG-028,coagr_diloc_sefin,GR_V4,COAGR
+ENT-PLG-029,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-029,ct_sap_ct,GR_V4,CT
+ENT-PLG-030,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-030,ct_sap_ct,GR_V4,CT
+ENT-PLG-031,gr_das_sat,EQUALIZADOR,SAT
+ENT-PLG-031,gr_das_sat,GR_V4,SAT
+ENT-PLG-032,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-032,ct_sap_ct,GR_V4,CT
+ENT-PLG-033,ct_sap_ct,EQUALIZADOR,CT
+ENT-PLG-033,ct_sap_ct,GR_V4,CT
+ENT-PLG-034,sede_diretorias,SEDE_V4,COMAN; COTAM; DAT-COTAM; DIMAN; CGCAP; DAT
+ENT-PRO-001,sede_diretorias,SEDE_V4,CEMIF; CGPRO; COPRO; COTAM; DAT-COTAM; DIMAN; SEPRO; DICO
+ENT-PRO-002,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-PRO-002,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-PRO-003,cnpc_bases,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-PRO-003,sede_diretorias,CNPC_V4,CMA - CNPC de Mamíferos Aquáticos
+ENT-PRO-004,sede_diretorias,SEDE_V4,CGPRO; COFIS; COPRO; COTAM; DAT-COTAM; DIMAN; SEPRO
+ENT-PRO-005,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PRO-005,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PRO-006,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PRO-006,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PRO-007,sede_diretorias,SEDE_V4,CGPRO; CIAM; COTAM; DAT-COTAM; DIMAN; DJAI
+ENT-PRO-008,gr_das_sat,EQUALIZADOR,GR
+ENT-PRO-008,gr_das_sat,GR_V4,GR
+ENT-PRO-009,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-009,ct_sap_ct,GR_V4,CT
+ENT-PRO-010,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-010,ct_sap_ct,GR_V4,CT
+ENT-PRO-011,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-011,ct_sap_ct,GR_V4,CT
+ENT-PRO-012,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-012,ct_sap_ct,GR_V4,CT
+ENT-PRO-013,sede_diretorias,SEDE_V4,CGPRO; COFIS; COPRO; COTAM; DAT-COTAM; DIMAN; SEPRO
+ENT-PRO-014,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-014,ct_sap_ct,GR_V4,CT
+ENT-PRO-015,gr_das_sat,EQUALIZADOR,GR
+ENT-PRO-015,gr_das_sat,GR_V4,GR
+ENT-PRO-016,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-016,ct_sap_ct,GR_V4,CT
+ENT-PRO-017,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-017,ct_sap_ct,GR_V4,CT
+ENT-PRO-018,sede_diretorias,SEDE_V4,CEMIF; CGPRO; COPRO; COTAM; DAT-COTAM; DIMAN; SEPRO; DICO
+ENT-PRO-019,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PRO-020,sede_diretorias,SEDE_V4,CGPRO; COPRO; COTAM; DAT-COTAM; DIMAN; DIVA; SEPRO
+ENT-PRO-021,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-021,ct_sap_ct,GR_V4,CT
+ENT-PRO-022,sede_diretorias,SEDE_V4,CEMIF; CGPRO; COPRO; COTAM; DAT-COTAM; DIMAN; SEPRO; DICO
+ENT-PRO-023,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PRO-024,sede_diretorias,SEDE_V4,CGPRO; CIAM; COTAM; DAT-COTAM; DIMAN; DJAI
+ENT-PRO-025,sede_diretorias,SEDE_V4,CGPRO; COFIS; COTAM; DAT-COTAM; DIMAN; DINT
+ENT-PRO-026,sede_diretorias,SEDE_V4,CGPRO; COFIS; COTAM; DAT-COTAM; DGEO; DIMAN
+ENT-PRO-027,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-PRO-028,sede_diretorias,SEDE_V4,CGPRO; COFIS; COPRO; COTAM; DAT-COTAM; DIMAN; SEPRO
+ENT-PRO-029,cnpc_bases,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PRO-029,sede_diretorias,CNPC_V4,CBC - CNPC em Biodiv. e Restauração Ecológica; CECAV - CNPC de Cavernas; CEMAVE - CNPC de Aves Silvestres; CENAP - CNPC de Mamíferos Carnívoros; CEPAM - CNPC da Biodiversidade Amaz
+ENT-PRO-030,cnpc_bases,CNPC_V4,CNPT - CNPC da Sociobiodiv. Assoc. a Povos e Comun. Tradicionais
+ENT-PRO-030,sede_diretorias,CNPC_V4,CNPT - CNPC da Sociobiodiv. Assoc. a Povos e Comun. Tradicionais
+ENT-PRO-031,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-031,ct_sap_ct,GR_V4,CT
+ENT-PRO-032,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-032,ct_sap_ct,GR_V4,CT
+ENT-PRO-033,ct_sap_ct,EQUALIZADOR,CT
+ENT-PRO-033,ct_sap_ct,GR_V4,CT
+ENT-SOC-001,sede_diretorias,SEDE_V4,CGSAM; COEDU; COTAT; DAT-COTAT; DISAT
+ENT-SOC-002,sede_diretorias,SEDE_V4,CGSAM; COPAR; COTAT; DAT-COTAT; DISAT
+ENT-SOC-003,sede_diretorias,SEDE_V4,CGPT; COECOS; COPESC; COTAT; DAT-COTAT; DISAT; COECOS; COPESC
+ENT-SOC-004,sede_diretorias,SEDE_V4,CGSAM; COPAR; COTAT; DAT-COTAT; DISAT; DIVOL
+ENT-SOC-005,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-006,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-006,ct_sap_ct,GR_V4,CT
+ENT-SOC-007,sede_diretorias,SEDE_V4,CGSAM; COGCOT; COTAT; DAT-COTAT; DIMOA; DISAT
+ENT-SOC-008,sede_diretorias,SEDE_V4,CGSAM; COGCOT; COTAT; DAT-COTAT; DIMOA; DISAT
+ENT-SOC-009,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-010,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-010,ct_sap_ct,GR_V4,CT
+ENT-SOC-011,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-012,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-013,sede_diretorias,SEDE_V4,CGPT; COBEM; COTAT; DAT-COTAT; DISAT
+ENT-SOC-014,sede_diretorias,SEDE_V4,CGPT; COPESC; COTAT; DAT-COTAT; DISAT
+ENT-SOC-015,sede_diretorias,SEDE_V4,CGSAM; COCAR; COTAT; DAT-COTAT; DISAT; CGPT; COPCT
+ENT-SOC-016,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-017,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-018,sede_diretorias,SEDE_V4,CGSAM; COPAR; COTAT; DAT-COTAT; DISAT
+ENT-SOC-019,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-019,ct_sap_ct,GR_V4,CT
+ENT-SOC-020,sede_diretorias,SEDE_V4,CGPT; COECOS; COPESC; COTAT; DAT-COTAT; DISAT; COECOS; COPESC
+ENT-SOC-021,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-021,ct_sap_ct,GR_V4,CT
+ENT-SOC-022,sede_diretorias,SEDE_V4,CGEUP; CODEL; COEST; COVIS; COGED; COTAM; DAT-COTAM; DGINF; DIMAN; COEST; COVIS; COGED
+ENT-SOC-023,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-023,ct_sap_ct,GR_V4,CT
+ENT-SOC-024,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-024,ct_sap_ct,GR_V4,CT
+ENT-SOC-025,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-025,ct_sap_ct,GR_V4,CT
+ENT-SOC-026,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-026,ct_sap_ct,GR_V4,CT
+ENT-SOC-027,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-027,ct_sap_ct,GR_V4,CT
+ENT-SOC-028,sede_diretorias,SEDE_V4,CGPT; COPCT; COTAT; DAT-COTAT; DISAT
+ENT-SOC-029,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-030,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-031,sede_diretorias,SEDE_V4,CGEUP; CODEL; COEST; COVIS; COGED; COTAM; DAT-COTAM; DGINF; DIMAN; COEST; COVIS; COGED; DTUC
+ENT-SOC-032,sede_diretorias,SEDE_V4,CGPT; COECOS; COTAT; DAT-COTAT; DISAT
+ENT-SOC-033,sede_diretorias,SEDE_V4,CGPT; COPESC; COTAT; DAT-COTAT; DISAT
+ENT-SOC-034,sede_diretorias,SEDE_V4,CGSAM; COEDU; COTAT; DAT-COTAT; DISAT
+ENT-SOC-035,sede_diretorias,SEDE_V4,CGEUP; CODEL; COEST; COTAM; COVIS; DTUC; DAT-COTAM; DGINF; DIMAN; COVIS; COEST; CODEL; DTUC
+ENT-SOC-036,sede_diretorias,SEDE_V4,CGPT; COECOS; COTAT; DAT-COTAT; DISAT
+ENT-SOC-037,sede_diretorias,SEDE_V4,CGPT; COECOS; COTAT; DAT-COTAT; DIMACO; DISAT
+ENT-SOC-038,sede_diretorias,SEDE_V4,OUV; DIC; PRESID; DIMAN; DIBIO
+ENT-SOC-038,sede_presidencia_seccionais,SEDE_V4,OUV; DIC; PRESID; DIMAN; DIBIO
+ENT-SOC-039,sede_diretorias,SEDE_V4,CGEUP; COTAM; DAT-COTAM; DGINF; DIMAN; DSAM
+ENT-SOC-040,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-040,ct_sap_ct,GR_V4,CT
+ENT-SOC-041,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-041,ct_sap_ct,GR_V4,CT
+ENT-SOC-042,sede_diretorias,SEDE_V4,CGEUP; COTAM; DAT-COTAM; DFLO; DGINF; DIMAN
+ENT-SOC-043,sede_diretorias,SEDE_V4,CGEUP; COTAM; DAT-COTAM; DFLO; DGINF; DIMAN
+ENT-SOC-044,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-045,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-045,ct_sap_ct,GR_V4,CT
+ENT-SOC-046,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-046,ct_sap_ct,GR_V4,CT
+ENT-SOC-047,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-047,ct_sap_ct,GR_V4,CT
+ENT-SOC-048,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-048,ct_sap_ct,GR_V4,CT
+ENT-SOC-049,sede_diretorias,SEDE_V4,CGPT; COECOS; COTAT; DAT-COTAT; DIMACO; DISAT
+ENT-SOC-050,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-050,ct_sap_ct,GR_V4,CT
+ENT-SOC-051,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-052,sede_diretorias,SEDE_V4,CGSAM; COPAR; COTAT; DAT-COTAT; DISAT; DIVOL
+ENT-SOC-053,sede_diretorias,SEDE_V4,CGEUP; COTAM; DAT-COTAM; DGINF; DIMAN; DSAM
+ENT-SOC-054,sede_diretorias,SEDE_V4,OUV; DIC; PRESID
+ENT-SOC-054,sede_presidencia_seccionais,SEDE_V4,OUV; DIC; PRESID
+ENT-SOC-055,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-055,ct_sap_ct,GR_V4,CT
+ENT-SOC-056,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-056,ct_sap_ct,GR_V4,CT
+ENT-SOC-057,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-058,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-059,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-060,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-060,ct_sap_ct,GR_V4,CT
+ENT-SOC-061,ct_sap_ct,EQUALIZADOR,CT
+ENT-SOC-061,ct_sap_ct,GR_V4,CT
+ENT-SOC-062,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-SOC-063,sede_diretorias,SEDE_V4,CGPT; COPESC; COTAT; DAT-COTAT; DISAT
+ENT-SOC-064,sede_diretorias,SEDE_V4,CGEUP; COEST; COGED; COTAM; DAT-COTAM; DGINF; DIMAN; COEST; COGED
+ENT-TIC-001,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-001,gr_das_sat,GR_V4,GR
+ENT-TIC-002,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-002,gr_das_sat,GR_V4,GR
+ENT-TIC-003,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; COOP; DAP-COASA; DIPLAN; SISUP
+ENT-TIC-004,sede_diretorias,SEDE_V4,CCOM; CGCOM; PRESID; CGCS
+ENT-TIC-004,sede_presidencia_seccionais,SEDE_V4,CCOM; CGCOM; PRESID; CGCS
+ENT-TIC-005,sede_diretorias,SEDE_V4,CCOM; CGCOM; PRESID; CGCS
+ENT-TIC-005,sede_presidencia_seccionais,SEDE_V4,CCOM; CGCOM; PRESID; CGCS
+ENT-TIC-006,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; DAP-COASA; DIPLAN
+ENT-TIC-007,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; DAP-COASA; DIPLAN
+ENT-TIC-008,acadebio,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-TIC-008,sede_diretorias,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-TIC-008,sede_presidencia_seccionais,SEDE_V4,"UORGs da Sede, em caráter residual"
+ENT-TIC-009,sede_diretorias,SEDE_V4,CCOM; CGCOM; CGCS; DPAR; PRESID
+ENT-TIC-009,sede_presidencia_seccionais,SEDE_V4,CCOM; CGCOM; CGCS; DPAR; PRESID
+ENT-TIC-010,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; COSD; DAP-COASA; DIPLAN; SINF
+ENT-TIC-011,gr_das_sat,EQUALIZADOR,DAS
+ENT-TIC-011,gr_das_sat,GR_V4,DAS
+ENT-TIC-012,sede_diretorias,SEDE_V4,CCOM; CGCOM; CGCS; PRESID
+ENT-TIC-012,sede_presidencia_seccionais,SEDE_V4,CCOM; CGCOM; CGCS; PRESID
+ENT-TIC-012,uc_ngi_bases,UC_V5,UCs e NGIs
+ENT-TIC-013,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-013,gr_das_sat,GR_V4,GR
+ENT-TIC-014,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-014,gr_das_sat,GR_V4,GR
+ENT-TIC-015,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-015,gr_das_sat,GR_V4,GR
+ENT-TIC-016,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-016,gr_das_sat,GR_V4,GR
+ENT-TIC-017,gr_das_sat,EQUALIZADOR,DAS
+ENT-TIC-017,gr_das_sat,GR_V4,DAS
+ENT-TIC-018,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-018,gr_das_sat,GR_V4,GR
+ENT-TIC-019,ct_sap_ct,EQUALIZADOR,CT
+ENT-TIC-019,ct_sap_ct,GR_V4,CT
+ENT-TIC-020,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; COOP; DAP-COASA; DIPLAN; SISUP
+ENT-TIC-021,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; DAP-COASA; DIPLAN
+ENT-TIC-022,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; DAP-COASA; DIPLAN; COOP
+ENT-TIC-023,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-023,gr_das_sat,GR_V4,GR
+ENT-TIC-024,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-024,gr_das_sat,GR_V4,GR
+ENT-TIC-025,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-025,gr_das_sat,GR_V4,GR
+ENT-TIC-026,ct_sap_ct,EQUALIZADOR,CT
+ENT-TIC-026,ct_sap_ct,GR_V4,CT
+ENT-TIC-027,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; DAP-COASA; DIPLAN; COOP
+ENT-TIC-028,sede_diretorias,SEDE_V4,CGTI; COASA-DIPL; COSD; DAP-COASA; DIPLAN; SINF
+ENT-TIC-029,gr_das_sat,EQUALIZADOR,GR
+ENT-TIC-029,gr_das_sat,GR_V4,GR
