@@ -1,8 +1,8 @@
-# Plano Estruturado de Desenvolvimento — Projeto Catálogo de Entregas e Serviços do ICMBio
+# Plano Estruturado de Desenvolvimento — Projeto Catálogo de Produtos e Serviços do ICMBio
 
 **Unidade líder:** Coordenação de Governança (CGOV/CGGE/ICMBio)  
 **Data de referência:** 29/11/2026  
-**Status:** ✅ Decisões arquiteturais alinhadas via `/grill-me` (pendente apenas confirmação final para disparo da Fase 0)  
+**Status:** ✅ Em execução (Fases 0 a 4 concluídas; Fase 5 — Formalização em Nota Técnica em andamento)  
 **Entrega PGD vinculada:** `CGOV_03` — *Catálogo de Produtos e Serviços do Instituto Chico Mendes revisado*  
 
 ### Resumo das Decisões Fechadas no Alinhamento (`/grill-me`)
@@ -51,9 +51,9 @@ Com base no texto verificado em [20251211_Art_37_Portaria_5592-2025_texto_verifi
 - **Art. 37, parágrafo único, inciso VII:** planejar, coordenar e monitorar, em conjunto com a CGGP, a operacionalização do **PGD** (IN ICMBio nº 14/2025), com enfoque nos Planos de Entregas e sua relação com o Planejamento Estratégico (Portaria ICMBio nº 1.164/2025) e a Cadeia de Valor.
 - **Carta de Serviços ao Usuário (Lei nº 13.460/2017, art. 7º; Decreto nº 9.094/2017, art. 11):** tratada pela CGOV como **desdobramento operacional** do Catálogo de Produtos e Serviços (decisão D53), sem afirmar que o inciso VI do Art. 37 menciona a Carta expressamente.
 
-### 1.3 Inventário Consolidado das Bases Existentes (Legado v4)
+### 1.3 Inventário Consolidado das Bases Elaboradas pela CGOV (Maio a Setembro de 2026 — Versões `v4`/`v5`)
 
-A inspeção estrutural das planilhas em `01_catalogo-mestre/_catalogo-entregas/` mostra que o projeto não parte do zero, mas sofre com **esquemas heterogêneos entre blocos** e **ausência de consolidação automatizada**:
+As planilhas de trabalho em `data/raw/catalogo_v4` (originalmente centralizadas em `01_catalogo-mestre/_catalogo-entregas/`) foram **desenvolvidas pela própria equipe da CGOV a partir de maio de 2026** (iniciando na Oficina COAGR/GRs de 19/05/2026 e evoluindo pelas NTs nº 01–03/2026/CGOV, pelo relatório interno de 07/08/2026 e pelas atualizações de 04/09/2026). O projeto não parte do zero, mas precisava superar os **esquemas heterogêneos entre blocos** e a **ausência de consolidação automatizada**:
 
 | Artefato-fonte | Abas principais | Volumetria observada | Lacuna / Inconsistência estrutural |
 |---|---|---|---|

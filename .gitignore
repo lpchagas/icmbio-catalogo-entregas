@@ -28,3 +28,10 @@ data/out/
 ~$*.docx
 Thumbs.db
 .DS_Store
+
+# Pastas locais de ferramentas/agentes (não versionar)
+.claude/
+.copilot/
+.obsidian/
+.opencode/
+copilot/
