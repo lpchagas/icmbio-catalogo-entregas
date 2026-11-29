@@ -554,6 +554,12 @@ def construir_ssot_e_cadernos(
         id_entrega = f"ENT-{sigla_fam}-{seq_por_familia[id_fam]:03d}"
         chave_para_id[chave] = id_entrega
 
+        tipologias_item = list(item["tipologias"])
+        # Deliberação D1 (29/11/2026): estender aplicabilidade de Voluntariado (ENT-SOC-004) a CNPC_BASES
+        if id_entrega == "ENT-SOC-004" and TipologiaUORG.CNPC_BASES not in tipologias_item:
+            tipologias_item.append(TipologiaUORG.CNPC_BASES)
+            tipologias_item.sort(key=lambda t: t.value)
+
         modelo = EntregaMestre(
             id_entrega=id_entrega,
             id_familia=id_fam,
@@ -563,7 +569,7 @@ def construir_ssot_e_cadernos(
             natureza=item["natureza"],
             proc_id_cv=item["proc_id_cv"],
             entrega_dft_associada=item["entrega_dft_associada"],
-            tipologias_aplicaveis=item["tipologias"],
+            tipologias_aplicaveis=tipologias_item,
             destinatario_tipo=item["destinatario_tipo"],
             candidato_carta_servicos=item["candidato_carta_servicos"],
             status_carta=item["status_carta"],
@@ -587,6 +593,19 @@ def construir_ssot_e_cadernos(
                     "tipologia_uorg": a["tipologia_uorg"],
                     "bloco_origem": a["bloco_origem"],
                     "detalhe_uorg": a["detalhe_uorg"],
+                }
+            )
+    # Deliberação D1 (29/11/2026): registrar aplicabilidade M:N de ENT-SOC-004 para CNPC_BASES
+    if any(e.id_entrega == "ENT-SOC-004" for e in entregas_validadas):
+        k_d1 = ("ENT-SOC-004", TipologiaUORG.CNPC_BASES.value, "DELIBERACAO_D1")
+        if k_d1 not in vistos_apl:
+            vistos_apl.add(k_d1)
+            aplicabilidades_unicas.append(
+                {
+                    "id_entrega": "ENT-SOC-004",
+                    "tipologia_uorg": TipologiaUORG.CNPC_BASES.value,
+                    "bloco_origem": "DELIBERACAO_D1",
+                    "detalhe_uorg": "CNPC / Bases Avançadas (Deliberação D1 — 29/11/2026)",
                 }
             )
     aplicabilidades_unicas.sort(key=lambda x: (x["id_entrega"], x["tipologia_uorg"], x["bloco_origem"]))
