@@ -8,6 +8,13 @@ from pathlib import Path
 
 from catalogo_icmbio import __version__
 from catalogo_icmbio.config import ProjectPaths
+from catalogo_icmbio.export import (
+    carregar_alocacoes_jsonl,
+    exportar_pacote_cadeia_valor_dft,
+    exportar_planilha_cgov_xlsx,
+    exportar_ponte_carta_servicos,
+    exportar_visao_pgd_gr,
+)
 from catalogo_icmbio.ingest import (
     carregar_fontes_fase1,
     construir_ssot_e_cadernos,
@@ -180,6 +187,110 @@ def cmd_run_semantic(bloco: str, modo: str, lote_respostas: str | None) -> int:
     return 0 if relatorio.reconciliacao_aprovada else 1
 
 
+def _localizar_cps_2024(data_raw: Path) -> Path | None:
+    candidato = (
+        data_raw
+        / "carta_servicos"
+        / "Fontes_de_Dados_CPS"
+        / "ICMBio_Carta de Serviços_CPS"
+        / "20240822_CPS - Dados BI_080221_v3.xlsx"
+    )
+    return candidato if candidato.exists() else None
+
+
+def cmd_export_cgov_xlsx(bloco: str, paths: ProjectPaths | None = None) -> int:
+    paths = paths or ProjectPaths.default()
+    _, total_linhas, casos, tipologia = _preparar_bloco(bloco, paths)
+    catalogo = carregar_catalogo_ssot(paths.data_catalog)
+    arq_jsonl = paths.data_out / "auditoria" / f"alocacoes_{bloco}.jsonl"
+    if not arq_jsonl.exists():
+        raise FileNotFoundError(
+            f"Arquivo de alocações não encontrado: {arq_jsonl}. Execute 'catalogo run-semantic --bloco {bloco}' primeiro."
+        )
+    alocacoes = carregar_alocacoes_jsonl(arq_jsonl)
+    destino = paths.data_out / "export" / "cgov" / f"alocacao_{bloco}_padrao_cgov.xlsx"
+    res = exportar_planilha_cgov_xlsx(
+        bloco=bloco,
+        tipologia=tipologia,
+        casos=casos,
+        alocacoes=alocacoes,
+        catalogo=catalogo,
+        destino_xlsx=destino,
+        total_linhas_fonte=total_linhas,
+    )
+    print(f"=== Exportação Planilha CGOV 8 Abas ({bloco.upper()}) ===")
+    print(f"  Arquivo .xlsx             : {res.caminho_xlsx}")
+    print(f"  Registros / Casos únicos  : {res.total_registros} / {res.total_casos_unicos}")
+    print(f"  Abas / Fórmulas válidas   : {len(res.validacao.abas_encontradas)} / {res.validacao.total_formulas}")
+    print(f"  LGPD / Validação          : {'APROVADA' if res.validacao.aprovado else 'FALHA'}")
+    return 0 if res.validacao.aprovado else 1
+
+
+def cmd_export_pgd_gr(tipologia_str: str | None = None, paths: ProjectPaths | None = None) -> int:
+    paths = paths or ProjectPaths.default()
+    tipologia = TipologiaUORG(tipologia_str) if tipologia_str else None
+    res = exportar_visao_pgd_gr(
+        paths.data_catalog,
+        paths.data_out / "export" / "pgd_gr",
+        tipologia=tipologia,
+    )
+    print("=== Exportação Visão PGD / Gerências Regionais (ADR-006 / D4) ===")
+    print(f"  Tipologias                : {', '.join(res.tipologias_exportadas)}")
+    print(f"  Entregas regionais únicas : {res.total_entregas_regionais}")
+    if tipologia is None:
+        print(f"  SAT-GR atual / propostas  : {res.total_sat_atual} / {res.total_propostas_ampliacao_sat}")
+        print(f"  De-Para Equalizador/GR    : {res.total_de_para_equalizador}")
+    print(f"  Planilha .xlsx            : {res.caminho_xlsx} ({res.validacao.total_formulas} fórmulas)")
+    print(f"  Resumo .md                : {res.caminho_md}")
+    return 0 if res.validacao.aprovado else 1
+
+
+def cmd_export_carta_servicos(paths: ProjectPaths | None = None) -> int:
+    paths = paths or ProjectPaths.default()
+    res = exportar_ponte_carta_servicos(
+        paths.data_catalog,
+        paths.data_out / "export" / "carta_servicos",
+        caminho_cps_2024=_localizar_cps_2024(paths.data_raw),
+    )
+    print("=== Exportação Ponte Carta de Serviços (ADR-007 / D8) ===")
+    print(f"  Candidatos (não confirm.) : {res.total_candidatos}")
+    print(f"  Triagem externo_orgao     : {res.total_externo_orgao}")
+    print(f"  Base CPS 2024 sanitizada  : {res.total_registros_cps_2024}")
+    print(f"  Planilha .xlsx            : {res.caminho_xlsx} ({res.validacao.total_formulas} fórmulas)")
+    print(f"  CSVs (|)                  : {res.caminho_csv_candidatos.name}, {res.caminho_csv_fichas.name}")
+    print(f"  Caderno SEI .md           : {res.caminho_md_sei}")
+    return 0 if res.validacao.aprovado else 1
+
+
+def cmd_export_cv_dft(paths: ProjectPaths | None = None) -> int:
+    paths = paths or ProjectPaths.default()
+    pacote = carregar_fontes_fase1(paths.data_raw)
+    res = exportar_pacote_cadeia_valor_dft(
+        paths.data_catalog,
+        pacote.cadeia_valor,
+        paths.data_out / "export" / "cv_dft",
+    )
+    print("=== Exportação Pacote Cadeia de Valor / DFT (RF-12) ===")
+    print(f"  Entregas SSOT             : {res.total_entregas}")
+    print(f"  Com proc_id_cv / com DFT  : {res.total_com_cv} / {res.total_com_dft}")
+    print(f"  Processos CV cobertos     : {res.processos_cv_cobertos}/{res.total_processos_cv}")
+    print(f"  Planilha .xlsx            : {res.caminho_xlsx} ({res.validacao.total_formulas} fórmulas)")
+    print(f"  CSV / Resumo .md          : {res.caminho_csv.name}, {res.caminho_md.name}")
+    return 0 if res.validacao.aprovado else 1
+
+
+def cmd_export_all() -> int:
+    paths = ProjectPaths.default()
+    rc = 0
+    for bloco in ("cnpc", "uc"):
+        if (paths.data_out / "auditoria" / f"alocacoes_{bloco}.jsonl").exists():
+            rc |= cmd_export_cgov_xlsx(bloco, paths)
+    rc |= cmd_export_pgd_gr(None, paths)
+    rc |= cmd_export_carta_servicos(paths)
+    rc |= cmd_export_cv_dft(paths)
+    return rc
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="catalogo",
@@ -209,6 +320,26 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--modo", choices=["baseline", "jsonl", "api"], default="baseline")
     p_run.add_argument("--lote-respostas", default=None, help="Arquivo JSONL de respostas (modo jsonl)")
 
+    p_export = sub.add_parser(
+        "export",
+        help="Gera produtos institucionais da Fase 3 (RF-11 e RF-12)",
+    )
+    exp_sub = p_export.add_subparsers(dest="export_target", required=True)
+    p_cgov = exp_sub.add_parser("cgov-xlsx", help="Planilha .xlsx padrão CGOV (8 abas + fórmulas)")
+    p_cgov.add_argument("--bloco", choices=["cnpc", "uc"], required=True)
+
+    p_pgd = exp_sub.add_parser("pgd-gr", help="Visão PGD / Gerências Regionais (ADR-006 / D4)")
+    p_pgd.add_argument(
+        "--tipologia",
+        choices=[t.value for t in TipologiaUORG],
+        default=None,
+        help="Opcional: filtra uma única tipologia das 8 do RI em vez do pacote regional completo",
+    )
+
+    exp_sub.add_parser("carta-servicos", help="Ponte Carta de Serviços (ADR-007 / D8)")
+    exp_sub.add_parser("cv-dft", help="Pacote Cadeia de Valor / DFT (RF-12)")
+    exp_sub.add_parser("all", help="Executa todos os exportadores institucionais da Fase 3")
+
     args = parser.parse_args(argv)
     if args.command == "info":
         return cmd_info()
@@ -222,6 +353,17 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_export_batch(args.bloco, args.saida)
     if args.command == "run-semantic":
         return cmd_run_semantic(args.bloco, args.modo, args.lote_respostas)
+    if args.command == "export":
+        if args.export_target == "cgov-xlsx":
+            return cmd_export_cgov_xlsx(args.bloco)
+        if args.export_target == "pgd-gr":
+            return cmd_export_pgd_gr(args.tipologia)
+        if args.export_target == "carta-servicos":
+            return cmd_export_carta_servicos()
+        if args.export_target == "cv-dft":
+            return cmd_export_cv_dft()
+        if args.export_target == "all":
+            return cmd_export_all()
     return 1
 
 

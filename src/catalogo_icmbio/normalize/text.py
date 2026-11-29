@@ -27,7 +27,7 @@ COLUNAS_LGPD_PROIBIDAS = frozenset(
     }
 )
 
-_RE_CPF = re.compile(r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b")
+_RE_CPF = re.compile(r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b(?!\s*/\s*\d{4}-\d{2})")
 _RE_EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 _RE_SEI = re.compile(r"\b\d{5}\.\d{6}/\d{4}-\d{2}\b")
 _RE_PONTUACAO = re.compile(r"[^a-z0-9\s]")
