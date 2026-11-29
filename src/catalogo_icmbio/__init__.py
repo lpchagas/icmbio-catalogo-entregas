@@ -1,3 +1,3 @@
-"""Catálogo Mestre de Entregas e Serviços do ICMBio (CGOV/CGGE)."""
+"""Catálogo de Produtos e Serviços do ICMBio (CGOV/CGGE)."""
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"

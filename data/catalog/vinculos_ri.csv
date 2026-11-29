@@ -754,6 +754,10 @@ ENT-FIN-015,"Art. 87, Parágrafo único, item III",87,sede_diretorias,SEDE_V4
 ENT-FIN-015,"Art. 87, Parágrafo único, item III",87,sede_presidencia_seccionais,SEDE_V4
 ENT-FIN-015,"Art. 87, Parágrafo único, item VI",87,sede_diretorias,SEDE_V4
 ENT-FIN-015,"Art. 87, Parágrafo único, item VI",87,sede_presidencia_seccionais,SEDE_V4
+ENT-FIN-016,"Art. 18, § 1º, X",18,uc_ngi_bases,UC_V5
+ENT-FIN-016,"Art. 19, § 1º, X",19,uc_ngi_bases,UC_V5
+ENT-FIN-017,"Art. 18, § 1º, X",18,uc_ngi_bases,UC_V5
+ENT-FIN-017,"Art. 19, § 1º, X",19,uc_ngi_bases,UC_V5
 ENT-FIN-018,"Art. 15, V",15,coagr_diloc_sefin,GR_V4
 ENT-FIN-018,"Art. 192, V",192,coagr_diloc_sefin,GR_V4
 ENT-FIN-019,"Art. 13, §1º, IX e XI",13,coagr_diloc_sefin,GR_V4
@@ -1954,6 +1958,8 @@ ENT-PLG-010,"Art. 96, Parágrafo único, item I",96,sede_diretorias,SEDE_V4
 ENT-PLG-010,"Art. 96, Parágrafo único, item II",96,sede_diretorias,SEDE_V4
 ENT-PLG-010,"Art. 96, Parágrafo único, item III",96,sede_diretorias,SEDE_V4
 ENT-PLG-010,"Art. 96, Parágrafo único, item V",96,sede_diretorias,SEDE_V4
+ENT-PLG-011,"Art. 18, § 1º, X",18,uc_ngi_bases,UC_V5
+ENT-PLG-011,"Art. 19, § 1º, X",19,uc_ngi_bases,UC_V5
 ENT-PLG-012,"Art. 16, p.ú., III e VII",16,ct_sap_ct,GR_V4
 ENT-PLG-013,Art. 123,123,sede_diretorias,SEDE_V4
 ENT-PLG-013,"Art. 123, Parágrafo único, item V",123,sede_diretorias,SEDE_V4
@@ -2519,6 +2525,10 @@ ENT-SOC-059,"Art. 18, § 1º, item VI",18,uc_ngi_bases,UC_V5
 ENT-SOC-059,"Art. 19, § 1º, item VI",19,uc_ngi_bases,UC_V5
 ENT-SOC-060,"Art. 16, p.ú., IV e VI",16,ct_sap_ct,GR_V4
 ENT-SOC-061,"Art. 16, p.ú., IV e VI, b",16,ct_sap_ct,GR_V4
+ENT-SOC-062,"Art. 18, § 1º, V",18,uc_ngi_bases,UC_V5
+ENT-SOC-062,"Art. 18, § 1º, VIII",18,uc_ngi_bases,UC_V5
+ENT-SOC-062,"Art. 19, § 1º, V",19,uc_ngi_bases,UC_V5
+ENT-SOC-062,"Art. 19, § 1º, VIII",19,uc_ngi_bases,UC_V5
 ENT-SOC-063,"Art. 121, Parágrafo único, item VI",121,sede_diretorias,SEDE_V4
 ENT-SOC-063,Art. 137,137,sede_diretorias,SEDE_V4
 ENT-SOC-063,"Art. 137, Parágrafo único, item VI",137,sede_diretorias,SEDE_V4

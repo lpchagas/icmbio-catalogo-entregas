@@ -280,7 +280,7 @@ UC_V5,UC-SOC-002,"Gestão participativa, educação ambiental e desenvolvimento 
 UC_V5,UC-SOC-003,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Serviço de educação ambiental prestado,ENT-SOC-058,Entrega
 UC_V5,UC-SOC-005,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Acesso de povos e comunidades tradicionais a políticas públicas e programas de garantia de direitos e desenvolvimento socioambiental promovido,ENT-SOC-005,Entrega
 UC_V5,UC-SOC-006,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Cadastro ou base de dados socioambientais de povos e comunidades tradicionais atualizado,ENT-SOC-012,Entrega
-UC_V5,UC-V5-SEMID-016,,Termo de Compromisso formalizado,ENT-SOC-062,Sem id_entrega na UC v5 (código provisório gerado)
+UC_V5,UC-V5-SEMID-016,,Termo de Compromisso formalizado,ENT-SOC-062,Complementado na promoção v1.0.0 (Recomendação nº 6)
 UC_V5,UC-SOC-007,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Conflito socioambiental mediado,ENT-SOC-016,Entrega
 UC_V5,UC-SOC-008,"Gestão participativa, educação ambiental e desenvolvimento socioambiental",Programa de voluntariado da UC ou do NGI gerido,ENT-SOC-051,Serviço contínuo
 UC_V5,UC-PRO-001,"Proteção, fiscalização e emergências ambientais",Operação de fiscalização ou prevenção de ilícitos ambientais executada,ENT-PRO-019,Entrega
@@ -304,9 +304,9 @@ UC_V5,UC-USO-005,"Uso público, serviços ambientais e negócios florestais",Ini
 UC_V5,UC-USO-006,"Uso público, serviços ambientais e negócios florestais",Iniciativa de negócio florestal monitorada,ENT-SOC-029,Serviço contínuo
 UC_V5,UC-LIC-001,"Avaliação de impactos, licenciamento, autorizações e ordenamento territorial",Manifestação técnica em processo de autorização ou licenciamento ambiental incidente sobre UC emitida,ENT-IMP-007,Entrega
 UC_V5,UC-LIC-003,"Avaliação de impactos, licenciamento, autorizações e ordenamento territorial",Manifestação técnica em processo de ordenamento territorial incidente sobre UC emitida,ENT-IMP-009,Entrega
-UC_V5,UC-V5-SEMID-040,,Gestão administrativa realizada,ENT-FIN-016,Sem id_entrega na UC v5 (código provisório gerado)
-UC_V5,UC-V5-SEMID-041,,Gestão orçamentária realizada,ENT-FIN-017,Sem id_entrega na UC v5 (código provisório gerado)
-UC_V5,UC-V5-SEMID-042,,Gestão logística da UC ou do NGI realizada,ENT-PLG-011,Sem id_entrega na UC v5 (código provisório gerado)
+UC_V5,UC-V5-SEMID-040,,Gestão administrativa realizada,ENT-FIN-016,Complementado na promoção v1.0.0 (Recomendação nº 6)
+UC_V5,UC-V5-SEMID-041,,Gestão orçamentária realizada,ENT-FIN-017,Complementado na promoção v1.0.0 (Recomendação nº 6)
+UC_V5,UC-V5-SEMID-042,,Gestão logística da UC ou do NGI realizada,ENT-PLG-011,Complementado na promoção v1.0.0 (Recomendação nº 6)
 UC_V5,UC-ADM-001,"Administração, logística e apoio institucional",Gestão de pessoas da UC ou do NGI realizada,ENT-ADM-033,Serviço contínuo
 UC_V5,UC-ADM-003,"Administração, logística e apoio institucional","Parceria, acordo de cooperação ou representação institucional gerida",ENT-ADM-046,Entrega
 UC_V5,UC-ADM-004,"Administração, logística e apoio institucional",Capacitação e desenvolvimento de equipes promovida,ENT-ADM-016,Entrega

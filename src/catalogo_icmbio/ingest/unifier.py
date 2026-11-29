@@ -470,25 +470,70 @@ def construir_ssot_e_cadernos(
             observacao_legado=f"qtd_alocacoes={e.qtd_alocacoes}",
         )
 
-    # 3. UC v5 (49 entregas — 45 com ID + 4 novas sem ID na v5)
+    # Complemento formal dos 4 itens da UC v5 sem ID original (Recomendação nº 6 / promoção v1.0.0)
+    # Referências verificadas contra Portaria ICMBio nº 5.592/2025 (Arts. 18 e 19)
+    complemento_rec06_uc_v5: dict[str, dict[str, str]] = {
+        "UC-V5-SEMID-016": {
+            "natureza": "produto",
+            "referencia_ri": "Art. 18, § 1º, V; Art. 18, § 1º, VIII; Art. 19, § 1º, V; Art. 19, § 1º, VIII",
+            "descricao": (
+                "Compreende a execução de reuniões participativas comunitárias, protocolos de consulta "
+                "e construção conjunta de acordos de compatibilização de usos em Unidades de Conservação e NGIs."
+            ),
+        },
+        "UC-V5-SEMID-040": {
+            "natureza": "resultado",
+            "referencia_ri": "Art. 18, § 1º, X; Art. 19, § 1º, X",
+            "descricao": (
+                "Execução das atividades de gestão administrativa no âmbito da Unidade de Conservação "
+                "ou do Núcleo de Gestão Integrada."
+            ),
+        },
+        "UC-V5-SEMID-041": {
+            "natureza": "resultado",
+            "referencia_ri": "Art. 18, § 1º, X; Art. 19, § 1º, X",
+            "descricao": (
+                "Execução das atividades de planejamento e gestão orçamentária no âmbito da Unidade de "
+                "Conservação ou do Núcleo de Gestão Integrada."
+            ),
+        },
+        "UC-V5-SEMID-042": {
+            "natureza": "resultado",
+            "referencia_ri": "Art. 18, § 1º, X; Art. 19, § 1º, X",
+            "descricao": (
+                "Execução das atividades de gestão logística de bens, frota, infraestrutura e serviços "
+                "de apoio no âmbito da Unidade de Conservação ou do Núcleo de Gestão Integrada."
+            ),
+        },
+    }
+
+    # 3. UC v5 (49 entregas — 45 com ID + 4 complementadas na promoção v1.0.0 / Recomendação nº 6)
     for e in pacote.entregas_uc:
         cv_match = cv_por_nome.get(normalizar_texto_auxiliar(e.processo))
         proc_id_final = cv_match.proc_id if cv_match else None
-        tips = mapear_tipologias_uc(e.aplicabilidade, e.referencia_ri)
-        obs = "Sem id_entrega na UC v5 (código provisório gerado)" if e.id_original_vazio else e.tipo_item
+        comp = complemento_rec06_uc_v5.get(e.id_entrega)
+        ref_ri_final = comp["referencia_ri"] if comp else e.referencia_ri
+        tips = mapear_tipologias_uc(e.aplicabilidade, ref_ri_final)
+        obs = (
+            "Complementado na promoção v1.0.0 (Recomendação nº 6)"
+            if comp
+            else ("Sem id_entrega na UC v5 (código provisório gerado)" if e.id_original_vazio else e.tipo_item)
+        )
         _registrar_item(
             bloco=f"UC_{pacote.versao_uc_utilizada.upper()}",
             codigo_legado=e.id_entrega,
             familia_legada=e.familia,
             nome_padronizado=e.entrega_padronizada,
-            descricao=e.descricao or e.observacao_aplicacao or f"Entrega de UC/NGI: {e.entrega_padronizada}.",
+            descricao=comp["descricao"]
+            if comp
+            else (e.descricao or e.observacao_aplicacao or f"Entrega de UC/NGI: {e.entrega_padronizada}."),
             unidade_medida=e.unidade_medida or "unidade",
-            natureza=_inferir_natureza(e.tipo, e.natureza, e.tipo_item),
+            natureza=comp["natureza"] if comp else _inferir_natureza(e.tipo, e.natureza, e.tipo_item),
             proc_id_cv=proc_id_final,
             entrega_dft=None,
             tipologias=tips,
             detalhe_uorg=e.aplicabilidade or "UCs e NGIs",
-            referencia_ri=e.referencia_ri,
+            referencia_ri=ref_ri_final,
             macro_ou_processo=e.processo,
             observacao_legado=obs,
         )
@@ -573,9 +618,9 @@ def construir_ssot_e_cadernos(
             destinatario_tipo=item["destinatario_tipo"],
             candidato_carta_servicos=item["candidato_carta_servicos"],
             status_carta=item["status_carta"],
-            status_homologacao=StatusHomologacao.PENDENTE_HOMOLOGACAO,
+            status_homologacao=StatusHomologacao.HOMOLOGADA,
             codigos_legados=item["codigos_legados"],
-            versao="1.0.0-rc1",
+            versao="1.0.0",
         )
         entregas_validadas.append(modelo)
 
