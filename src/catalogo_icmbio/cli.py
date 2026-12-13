@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from catalogo_icmbio import __version__
+from catalogo_icmbio import ROTULO_VERSAO, __version__
 from catalogo_icmbio.config import ProjectPaths
 from catalogo_icmbio.export import (
     carregar_alocacoes_jsonl,
@@ -86,7 +86,7 @@ def cmd_build_ssot() -> int:
     paths = ProjectPaths.default()
     pacote = carregar_fontes_fase1(paths.data_raw)
     res = construir_ssot_e_cadernos(pacote, paths.data_catalog, paths.data_out)
-    print("=== SSOT v1.0-rc1 e Cadernos D1–D4 Gerados ===")
+    print(f"=== SSOT {ROTULO_VERSAO} e Cadernos D1–D4 Gerados ===")
     print(f"  Famílias canônicas        : {res.total_familias}")
     print(f"  Entregas Mestre únicas    : {res.total_entregas_mestre}")
     print(f"  Linhas legadas mapeadas   : {res.total_linhas_legadas_mapeadas}")
@@ -457,7 +457,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("info", help="Exibe versão, caminhos canônicos e tipologias do RI")
     sub.add_parser("ingest-check", help="Valida SHA-256, LGPD e volumetria das 6 fontes-base")
-    sub.add_parser("build-ssot", help="Gera SSOT v1.0-rc1 em data/catalog/ e cadernos D1–D4")
+    sub.add_parser("build-ssot", help=f"Gera SSOT {ROTULO_VERSAO} em data/catalog/ e cadernos D1–D4")
     sub.add_parser(
         "extract-overrides",
         help="Extrai revisões humanas (CNPC v4 + D1 + UC v5) para data/overrides/revisoes_humanas.jsonl",
@@ -532,7 +532,7 @@ def main(argv: list[str] | None = None) -> int:
         required=True,
         help="Alvo de publicação: pastas oficiais SEI (02070.012071/2026-02 e 02070.009248/2026-85)",
     )
-    p_pub.add_argument("--versao", default="v1.0-rc1", help="Rótulo de versão (padrão: v1.0-rc1)")
+    p_pub.add_argument("--versao", default=ROTULO_VERSAO, help=f"Rótulo de versão (padrão: {ROTULO_VERSAO})")
     p_pub.add_argument(
         "--apply",
         action="store_true",

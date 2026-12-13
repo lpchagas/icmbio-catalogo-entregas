@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from catalogo_icmbio import ARQUIVO_DIAGNOSTICO_UNIFICACAO, ROTULO_VERSAO, __version__
 from catalogo_icmbio.audit import verificar_lgpd_em_textos
 from catalogo_icmbio.ingest.models_raw import PacoteIngestaoFase1
 from catalogo_icmbio.ingest.tipologia_mapper import (
@@ -28,7 +29,7 @@ from catalogo_icmbio.schemas import (
     TipologiaUORG,
 )
 
-# 12 Famílias Canônicas Unificadas do Catálogo Mestre v1.0-rc1
+# 12 Famílias Canônicas Unificadas do Catálogo Mestre
 FAMILIAS_CANONICAS: list[Familia] = [
     Familia(
         id_familia="FAM-ADM",
@@ -315,7 +316,7 @@ def construir_ssot_e_cadernos(
     data_catalog_dir: Path,
     data_out_dir: Path,
 ) -> ResultadoUnificacaoFase1:
-    """Constrói SSOT v1.0-rc1 em data/catalog/ e cadernos D1–D4 em data/out/decisoes/."""
+    """Constrói o SSOT em data/catalog/ e cadernos D1–D4 em data/out/decisoes/."""
     # Índice da Cadeia de Valor por proc_id_norm e por nome normalizado do processo
     cv_por_id_norm = {p.proc_id_norm: p for p in pacote.cadeia_valor if p.proc_id_norm}
     cv_por_nome = {normalizar_texto_auxiliar(p.processo): p for p in pacote.cadeia_valor}
@@ -620,7 +621,7 @@ def construir_ssot_e_cadernos(
             status_carta=item["status_carta"],
             status_homologacao=StatusHomologacao.HOMOLOGADA,
             codigos_legados=item["codigos_legados"],
-            versao="1.0.0",
+            versao=__version__,
         )
         entregas_validadas.append(modelo)
 
@@ -779,7 +780,7 @@ def construir_ssot_e_cadernos(
     dedup_count = len(registros_legados) - len(entregas_validadas)
     tipologias_cobertas = sorted({a["tipologia_uorg"] for a in aplicabilidades_unicas})
 
-    f_diag = decisoes_dir / "00_diagnostico_unificacao_v1rc1.md"
+    f_diag = decisoes_dir / ARQUIVO_DIAGNOSTICO_UNIFICACAO
     f_d1 = decisoes_dir / "D1_caderno_decisao_CNPC_36_casos.md"
     f_d2 = decisoes_dir / "D2_caderno_decisao_UC_v5_propostas.md"
     f_d3 = decisoes_dir / "D3_caderno_decisao_Sede_fechamento.md"
@@ -827,7 +828,7 @@ def _gerar_diagnostico_md(
     com_cv = sum(1 for e in entregas if e.proc_id_cv)
 
     linhas = [
-        "# Diagnóstico de Unificação — Catálogo Mestre `v1.0-rc1` (Fase 1)",
+        f"# Diagnóstico de Unificação — Catálogo Mestre `{ROTULO_VERSAO}` (Fase 1)",
         "",
         f"- **Versão UC utilizada:** `{pacote.versao_uc_utilizada}`",
         f"- **Famílias canônicas:** `{len(FAMILIAS_CANONICAS)}`",

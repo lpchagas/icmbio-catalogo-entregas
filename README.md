@@ -1,6 +1,6 @@
 # Catálogo de Produtos e Serviços do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio)
 
-Repositório técnico, metodológico e documental da **Coordenação de Governança (CGOV/CGGE/ICMBio)** para a construção, consolidação, auditoria e atualização contínua do **Catálogo de Produtos e Serviços do ICMBio (versão `v1.0-rc1`)**, fundamentado no Regimento Interno do Instituto (**Portaria ICMBio nº 5.592, de 11 de dezembro de 2025**, Art. 37, parágrafo único, inciso VI).
+Repositório técnico, metodológico e documental da **Coordenação de Governança (CGOV/CGGE/ICMBio)** para a construção, consolidação, auditoria e atualização contínua do **Catálogo de Produtos e Serviços do ICMBio (versão `v1.0.0`)**, fundamentado no Regimento Interno do Instituto (**Portaria ICMBio nº 5.592, de 11 de dezembro de 2025**, Art. 37, parágrafo único, inciso VI).
 
 Este repositório reúne o código-fonte, a documentação de planejamento do projeto (casos de uso, requisitos, modelos de dados e registros de decisão), o catálogo estruturado e os testes automatizados — aberto para fins de **transparência institucional, rastreabilidade metodológica e contribuições** das equipes do ICMBio.
 
@@ -21,12 +21,13 @@ Ele atende simultaneamente a quatro frentes institucionais:
 
 ## 2. Histórico do Trabalho da CGOV (Maio a Novembro de 2026)
 
-O Catálogo `v1.0-rc1` é resultado de um esforço contínuo conduzido pela própria equipe da **CGOV/CGGE** desde maio de 2026:
+O Catálogo `v1.0.0` é resultado de um esforço contínuo conduzido pela própria equipe da **CGOV/CGGE** desde maio de 2026:
 
 - **19/05/2026 — Oficina COAGR/GRs e NT nº 01/2026/CGOV:** início das extrações e análises semânticas das entregas registradas no PETRVS pela CGOV, acompanhadas da primeira referência regional (*Equalizador CGOV*, 184 entregas-tipo).
 - **Maio a setembro de 2026 — Construção por blocos organizacionais (`v1` a `v4`/`v5`):** a equipe da CGOV decompôs o Regimento Interno (Portaria nº 5.592/2025) e elaborou as planilhas consolidadas por bloco organizacional (Sede, Gerências Regionais, Centros Nacionais de Pesquisa e Conservação e Unidades de Conservação/NGIs), documentadas no relatório interno de **07/08/2026**, nas **NTs nº 02/2026/CGOV** (19/08/2026) e **nº 03/2026/CGOV** (rascunho v2, 10/09/2026 — piloto GR-2) e nas planilhas `v4`/`v5` (04/09/2026).
 - **14/09/2026 — Centralização do acervo:** unificação física das frentes de PGD/GRs, Catálogo por blocos e Carta de Serviços para superar a fragmentação entre planilhas paralelas.
 - **Novembro de 2026 — Unificação `v1.0-rc1`:** consolidação dos quatro blocos elaborados pela CGOV em um único **Catálogo de Produtos e Serviços do ICMBio (`v1.0-rc1`)**, cobrindo as **8 tipologias organizacionais do Regimento Interno** (497 entregas únicas, 12 famílias, 780 vínculos de aplicabilidade e 2.645 vínculos ao RI).
+- **29/11/2026 — Promoção a `v1.0.0`:** complementação dos 4 itens do bloco de UCs/NGIs que estavam sem identificador (tipo e referência ao RI). A versão vigente reúne 497 entregas, 12 famílias, 780 vínculos de aplicabilidade e 2.655 vínculos ao RI.
 
 ---
 

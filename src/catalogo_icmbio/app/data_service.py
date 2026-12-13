@@ -10,6 +10,7 @@ from typing import Any
 
 import openpyxl
 
+from catalogo_icmbio import __version__
 from catalogo_icmbio.audit import detectar_confusoes_recorrentes
 from catalogo_icmbio.export.cgov_xlsx import carregar_alocacoes_jsonl
 from catalogo_icmbio.normalize import normalizar_texto_auxiliar
@@ -56,7 +57,7 @@ def carregar_base_catalogo(data_catalog_dir: Path) -> BaseCatalogoApp:
 
     entregas: list[dict[str, str]] = []
     entregas_por_id: dict[str, dict[str, str]] = {}
-    versao = "1.0.0-rc1"
+    versao = __version__
     processos_cv: set[str] = set()
     with (data_catalog_dir / "entregas.csv").open("r", encoding="utf-8-sig", newline="") as fh:
         for row in csv.DictReader(fh):

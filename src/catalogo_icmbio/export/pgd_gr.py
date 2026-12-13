@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from catalogo_icmbio import ARQUIVO_VISAO_PGD_GRS, ROTULO_VERSAO
 from catalogo_icmbio.audit import verificar_lgpd_em_textos
 from catalogo_icmbio.export.xlsx_writer import (
     CellFormula,
@@ -143,7 +144,7 @@ def exportar_visao_pgd_gr(
         aba_port = f"Portfolio_{tipologia.value}"[:31]
         rows_res = [
             ["Tipologia RI", tipologia.value, "Portaria ICMBio nº 5.592/2025"],
-            ["Total de entregas aplicáveis", CellFormula(f"=COUNTA({aba_port}!A2:A{last_p})", number_format="integer"), "Fonte: SSOT v1.0-rc1"],
+            ["Total de entregas aplicáveis", CellFormula(f"=COUNTA({aba_port}!A2:A{last_p})", number_format="integer"), f"Fonte: SSOT {ROTULO_VERSAO}"],
             ["Entregas com proc_id_cv", CellFormula(f'=COUNTIF({aba_port}!J2:J{last_p},"<>")', number_format="integer"), "Vínculo Cadeia de Valor"],
         ]
         sheets = [
@@ -219,7 +220,7 @@ def exportar_visao_pgd_gr(
                 ssot["familias"].get(fam_id, {}).get("nome", ""),
                 ent.get("nome_padronizado", ""),
                 ent.get("unidade_medida", ""),
-                "Já vinculada a SAT-GR no SSOT v1.0-rc1",
+                f"Já vinculada a SAT-GR no SSOT {ROTULO_VERSAO}",
                 "manter_no_portfolio_sat",
             ]
         )
@@ -305,7 +306,7 @@ def exportar_visao_pgd_gr(
             name="Resumo_GR",
             banner_rows=[
                 [
-                    "VISÃO PGD / GERÊNCIAS REGIONAIS (ADR-006 / D4) — Substitui o Equalizador CGOV a partir do Catálogo Mestre v1.0-rc1",
+                    f"VISÃO PGD / GERÊNCIAS REGIONAIS (ADR-006 / D4) — Substitui o Equalizador CGOV a partir do Catálogo Mestre {ROTULO_VERSAO}",
                 ]
             ],
             headers=["Seção", "Indicador", "Quantidade", "Referência / Observação"],
@@ -346,7 +347,7 @@ def exportar_visao_pgd_gr(
         ),
     ]
 
-    destino_xlsx = pasta_saida / "visao_pgd_grs_v1rc1.xlsx"
+    destino_xlsx = pasta_saida / ARQUIVO_VISAO_PGD_GRS
     escrever_workbook_xlsx(sheets, destino_xlsx)
     validacao = validar_workbook_xlsx(destino_xlsx, abas_esperadas=abas_esperadas, exigir_formulas=True)
     if not validacao.aprovado:

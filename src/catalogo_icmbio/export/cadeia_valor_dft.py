@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from catalogo_icmbio import ROTULO_VERSAO
 from catalogo_icmbio.audit import verificar_lgpd_em_textos
 from catalogo_icmbio.export.xlsx_writer import (
     CellFormula,
@@ -162,7 +163,7 @@ def exportar_pacote_cadeia_valor_dft(
     last_back = max(2, len(rows_backlog) + 1)
 
     rows_resumo: list[list[Any]] = [
-        ["COBERTURA DO CATÁLOGO", "Total de entregas no SSOT v1.0-rc1", CellFormula(f"=COUNTA(Matriz_Entrega_CV_DFT!A2:A{last_mat})", number_format="integer"), CellFormula("=1", number_format="percent"), "Base completa"],
+        ["COBERTURA DO CATÁLOGO", f"Total de entregas no SSOT {ROTULO_VERSAO}", CellFormula(f"=COUNTA(Matriz_Entrega_CV_DFT!A2:A{last_mat})", number_format="integer"), CellFormula("=1", number_format="percent"), "Base completa"],
         ["COBERTURA DO CATÁLOGO", "Entregas com CV e DFT (CV_E_DFT)", CellFormula(f'=COUNTIF(Matriz_Entrega_CV_DFT!N2:N{last_mat},"CV_E_DFT")', number_format="integer"), CellFormula("=IFERROR(C3/$C$2,0)", number_format="percent"), "Alinhamento integral CV + DFT"],
         ["COBERTURA DO CATÁLOGO", "Entregas apenas com CV (APENAS_CV)", CellFormula(f'=COUNTIF(Matriz_Entrega_CV_DFT!N2:N{last_mat},"APENAS_CV")', number_format="integer"), CellFormula("=IFERROR(C4/$C$2,0)", number_format="percent"), "Falta vincular entrega DFT"],
         ["COBERTURA DO CATÁLOGO", "Entregas sem CV e sem DFT", CellFormula(f'=COUNTIF(Matriz_Entrega_CV_DFT!N2:N{last_mat},"SEM_CV_E_SEM_DFT")', number_format="integer"), CellFormula("=IFERROR(C5/$C$2,0)", number_format="percent"), "Backlog prioritário (GR/CNPC/UC/8 Sede D3)"],
@@ -226,7 +227,7 @@ def exportar_pacote_cadeia_valor_dft(
 
     sit_counts = Counter(r[13] for r in rows_matriz)
     md_lines = [
-        "# Pacote Cadeia de Valor & DFT — Extrato Cruzado do SSOT `v1.0-rc1`",
+        f"# Pacote Cadeia de Valor & DFT — Extrato Cruzado do SSOT `{ROTULO_VERSAO}`",
         "",
         "## Cobertura Consolidada",
         f"- **Total de entregas no SSOT:** {len(rows_matriz)}",

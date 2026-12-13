@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Literal
 
+from catalogo_icmbio import __version__
 from catalogo_icmbio.audit import detectar_confusoes_recorrentes
 from catalogo_icmbio.ingest.models_raw import PacoteIngestaoFase1
 from catalogo_icmbio.normalize import (
@@ -40,7 +41,7 @@ class CatalogoSSOT:
 def carregar_catalogo_ssot(data_catalog_dir: Path) -> CatalogoSSOT:
     """Lê os CSVs canônicos do SSOT em data/catalog/."""
     entregas_por_id: dict[str, dict[str, str]] = {}
-    versao = "1.0.0-rc1"
+    versao = __version__
     with (data_catalog_dir / "entregas.csv").open("r", encoding="utf-8-sig", newline="") as fh:
         for row in csv.DictReader(fh):
             entregas_por_id[row["id_entrega"].strip()] = row

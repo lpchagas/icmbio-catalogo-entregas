@@ -9,6 +9,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Literal
 
+from catalogo_icmbio import ARQUIVO_DIAGNOSTICO_UNIFICACAO, ARQUIVO_VISAO_PGD_GRS, ROTULO_VERSAO
 from catalogo_icmbio.config import ProjectPaths
 from catalogo_icmbio.export.xlsx_writer import validar_workbook_xlsx
 from catalogo_icmbio.ingest.manifest import calcular_sha256
@@ -94,8 +95,8 @@ def _mapa_artefatos_sei(
         (
             "SEI_02070.012071_2026-02",
             "visao_pgd_gr",
-            paths.data_out / "export" / "pgd_gr" / "visao_pgd_grs_v1rc1.xlsx",
-            dest_catalogo / "visao_pgd_grs_v1rc1.xlsx",
+            paths.data_out / "export" / "pgd_gr" / ARQUIVO_VISAO_PGD_GRS,
+            dest_catalogo / ARQUIVO_VISAO_PGD_GRS,
         ),
         (
             "SEI_02070.012071_2026-02",
@@ -124,8 +125,8 @@ def _mapa_artefatos_sei(
         (
             "SEI_02070.012071_2026-02",
             "cadernos_decisao",
-            paths.data_out / "decisoes" / "00_diagnostico_unificacao_v1rc1.md",
-            dest_catalogo / "decisoes" / "00_diagnostico_unificacao_v1rc1.md",
+            paths.data_out / "decisoes" / ARQUIVO_DIAGNOSTICO_UNIFICACAO,
+            dest_catalogo / "decisoes" / ARQUIVO_DIAGNOSTICO_UNIFICACAO,
         ),
         (
             "SEI_02070.012071_2026-02",
@@ -215,7 +216,7 @@ def _validar_artefato_antes_publicar(origem: Path) -> tuple[list[str], list[str]
 def planejar_publicacao_sei(
     paths: ProjectPaths,
     *,
-    versao: str = "v1.0-rc1",
+    versao: str = ROTULO_VERSAO,
     validar_conteudo: bool = True,
 ) -> ResultadoPublicacaoSEI:
     """Constrói o plano de publicação (dry-run) com SHA-256, status e guarda LGPD."""
@@ -275,7 +276,7 @@ def planejar_publicacao_sei(
 def executar_publicacao_sei(
     paths: ProjectPaths,
     *,
-    versao: str = "v1.0-rc1",
+    versao: str = ROTULO_VERSAO,
     aplicar: bool = False,
     sobrescrever: bool = False,
     validar_conteudo: bool = True,

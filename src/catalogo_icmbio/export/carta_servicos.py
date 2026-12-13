@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from catalogo_icmbio import ROTULO_VERSAO
 from catalogo_icmbio.audit import verificar_lgpd_em_textos
 from catalogo_icmbio.export.xlsx_writer import (
     CellFormula,
@@ -245,7 +246,7 @@ def exportar_ponte_carta_servicos(
                 eid,
                 "CANDIDATO — NÃO CONFIRMADO",
                 nome,
-                f"SSOT v1.0-rc1 ({eid}) / RI: {ri_txt}",
+                f"SSOT {ROTULO_VERSAO} ({eid}) / RI: {ri_txt}",
                 LACUNA_CONFIRMAR,  # Requisitos, documentos, formas e informações (Lei II / Dec II)
                 LACUNA_CONFIRMAR,  # fonte_requisitos
                 LACUNA_CONFIRMAR,  # Principais etapas do processamento (Lei III / Dec III)
@@ -309,10 +310,10 @@ def exportar_ponte_carta_servicos(
 
     rows_resumo: list[list[Any]] = [
         ["ENQUADRAMENTO NORMATIVO", "Apoio da Carta no Catálogo (D53)", "Art. 37, p.u., VI (Port. 5.592/2025) — Carta como desdobramento operacional", "Lei nº 13.460/2017, art. 7º; Decreto nº 9.094/2017, art. 11"],
-        ["CANDIDATOS SSOT v1.0-rc1", "Total de candidatos exportados", CellFormula(f"=COUNTA(Candidatos_Carta!A3:A{last_cand})", number_format="integer"), "Status inicial obrigatório: candidato (nunca confirmado automaticamente)"],
-        ["CANDIDATOS SSOT v1.0-rc1", "Destinatário: externo_cidadao", CellFormula(f'=COUNTIF(Candidatos_Carta!F3:F{last_cand},"externo_cidadao")', number_format="integer"), "Prioridade de consulta às unidades"],
-        ["CANDIDATOS SSOT v1.0-rc1", "Destinatário: misto", CellFormula(f'=COUNTIF(Candidatos_Carta!F3:F{last_cand},"misto")', number_format="integer"), "Verificar parcela voltada ao cidadão"],
-        ["CANDIDATOS SSOT v1.0-rc1", "Sinalizados como possível ato público de liberação", CellFormula(f'=COUNTIF(Candidatos_Carta!J3:J{last_cand},"Possível*")', number_format="integer"), "Decreto nº 9.094/2017, art. 11, § 4º (exige validação da unidade)"],
+        [f"CANDIDATOS SSOT {ROTULO_VERSAO}", "Total de candidatos exportados", CellFormula(f"=COUNTA(Candidatos_Carta!A3:A{last_cand})", number_format="integer"), "Status inicial obrigatório: candidato (nunca confirmado automaticamente)"],
+        [f"CANDIDATOS SSOT {ROTULO_VERSAO}", "Destinatário: externo_cidadao", CellFormula(f'=COUNTIF(Candidatos_Carta!F3:F{last_cand},"externo_cidadao")', number_format="integer"), "Prioridade de consulta às unidades"],
+        [f"CANDIDATOS SSOT {ROTULO_VERSAO}", "Destinatário: misto", CellFormula(f'=COUNTIF(Candidatos_Carta!F3:F{last_cand},"misto")', number_format="integer"), "Verificar parcela voltada ao cidadão"],
+        [f"CANDIDATOS SSOT {ROTULO_VERSAO}", "Sinalizados como possível ato público de liberação", CellFormula(f'=COUNTIF(Candidatos_Carta!J3:J{last_cand},"Possível*")', number_format="integer"), "Decreto nº 9.094/2017, art. 11, § 4º (exige validação da unidade)"],
         ["TRIAGEM COMPLEMENTAR", "Entregas externo_orgao (fora da lista principal)", CellFormula(f"=COUNTA(Triagem_Externo_Orgao!A2:A{last_ext})", number_format="integer"), "Verificação complementar com Ouvidoria/unidades"],
         ["DIAGNÓSTICO LEGADO", "Itens lidos da base CPS ago/2024 (sanitizados LGPD)", CellFormula(f"=COUNTA(Diagnostico_CPS_2024!A2:A{last_cps})", number_format="integer") if rows_cps else 0, "Fonte: 20240822_CPS - Dados BI_080221_v3.xlsx"],
     ]
@@ -425,7 +426,7 @@ def exportar_ponte_carta_servicos(
         "- A Carta de Serviços ao Usuário (Lei nº 13.460/2017, art. 7º; Decreto nº 9.094/2017, art. 11) é tratada pela CGOV como desdobramento operacional do Catálogo de Produtos e Serviços (Art. 37, parágrafo único, VI, da Portaria ICMBio nº 5.592/2025; decisão D53).",
         f"- **Regras invioláveis aplicadas:** (i) nenhum candidato foi promovido a serviço confirmado; (ii) todos os campos sem fonte verificada constam como `{LACUNA_CONFIRMAR}`; (iii) zero dados pessoais (LGPD).",
         "",
-        "## 2. Volumetria do Levantamento (SSOT `v1.0-rc1`)",
+        f"## 2. Volumetria do Levantamento (SSOT `{ROTULO_VERSAO}`)",
         f"- **Candidatos a serviços externos (`candidato_carta_servicos=True`):** {len(rows_cand)}",
         f"- **Entregas `externo_orgao` para triagem complementar:** {len(rows_ext_org)}",
         f"- **Itens legados lidos da base CPS ago/2024 (sanitizados LGPD):** {len(rows_cps)}",

@@ -8,6 +8,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, field_validator, model_validator
 
+from catalogo_icmbio import __version__
+
 
 class TipologiaUORG(str, Enum):
     """As 8 tipologias de estruturas organizacionais da Portaria ICMBio nº 5.592/2025."""
@@ -115,7 +117,7 @@ class EntregaMestre(BaseModel):
     status_carta: StatusCarta = StatusCarta.NAO_APLICAVEL
     status_homologacao: StatusHomologacao = StatusHomologacao.PENDENTE_HOMOLOGACAO
     codigos_legados: list[str] = Field(default_factory=list)
-    versao: str = "1.0.0-rc1"
+    versao: str = __version__
 
     @model_validator(mode="after")
     def validar_coerencia_carta(self) -> "EntregaMestre":
