@@ -65,6 +65,7 @@ class StatusCarta(str, Enum):
 class StatusHomologacao(str, Enum):
     RASCUNHO = "rascunho"
     PENDENTE_HOMOLOGACAO = "pendente_homologacao"
+    CONSOLIDADA_CGOV = "consolidada_cgov"
     HOMOLOGADA = "homologada"
     DESCONTINUADA = "descontinuada"
 

@@ -619,7 +619,7 @@ def construir_ssot_e_cadernos(
             destinatario_tipo=item["destinatario_tipo"],
             candidato_carta_servicos=item["candidato_carta_servicos"],
             status_carta=item["status_carta"],
-            status_homologacao=StatusHomologacao.HOMOLOGADA,
+            status_homologacao=StatusHomologacao.CONSOLIDADA_CGOV,
             codigos_legados=item["codigos_legados"],
             versao=__version__,
         )

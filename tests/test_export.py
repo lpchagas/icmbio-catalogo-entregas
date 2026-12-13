@@ -56,13 +56,13 @@ def _criar_ssot_sintetico(pasta: Path) -> Path:
             "ENT-PRO-001", "FAM-PRO", "Ação de fiscalização ambiental executada",
             "Operação de fiscalização ambiental executada em campo.", "operação", "servico",
             "1.01.1", "Auto de infração lavrado", "gr_das_sat;ct_sap_ct;uc_ngi_bases",
-            "interno", "False", "nao_aplicavel", "homologada", "EQUALIZADOR:EQ-GR-001", "1.0.0-rc1",
+            "interno", "False", "nao_aplicavel", "consolidada_cgov", "EQUALIZADOR:EQ-GR-001", "1.0.0-rc1",
         ])
         w.writerow([
             "ENT-SOC-004", "FAM-SOC", "Autorização de pesquisa ou voluntariado emitida",
             "Emissão de autorização para atividade de voluntariado em unidade.", "autorização", "servico",
             "1.05.2", "", "gr_das_sat;cnpc_bases;uc_ngi_bases",
-            "externo_cidadao", "True", "candidato", "homologada", "EQUALIZADOR:EQ-SAT-002", "1.0.0-rc1",
+            "externo_cidadao", "True", "candidato", "consolidada_cgov", "EQUALIZADOR:EQ-SAT-002", "1.0.0-rc1",
         ])
         w.writerow([
             "ENT-ADM-001", "FAM-ADM", "Contrato administrativo regional executado",
@@ -147,7 +147,7 @@ class TestExportadoresInstitucionais(unittest.TestCase):
                     "natureza": "servico",
                     "proc_id_cv": "1.05.2",
                     "tipologias_aplicaveis": "cnpc_bases",
-                    "status_homologacao": "homologada",
+                    "status_homologacao": "consolidada_cgov",
                 },
                 "ENT-PRO-001": {
                     "id_entrega": "ENT-PRO-001",
@@ -157,7 +157,7 @@ class TestExportadoresInstitucionais(unittest.TestCase):
                     "natureza": "servico",
                     "proc_id_cv": "1.01.1",
                     "tipologias_aplicaveis": "cnpc_bases",
-                    "status_homologacao": "homologada",
+                    "status_homologacao": "consolidada_cgov",
                 },
             },
             familias_por_id={
